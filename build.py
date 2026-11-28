@@ -107,6 +107,15 @@ AUTHOR_REF = {"@type": "Person", "@id": SITE_URL + "/about.html#chris", "name": 
 SPECULATION = ('<script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, '
                '{"not": {"href_matches": ["/*.txt", "/*.xml", "/*.opml"]}}]}, "eagerness": "moderate"}]}</script>')
 
+# AdSense (Chris' ruling, Nov 28 2026: TCAS and the weblog carry ads): the loader
+# script and account meta go into every page head via page() below, and ads.txt
+# is written beside robots.txt in main().
+ADSENSE_ID = "ca-pub-7310228388890295"
+ADSENSE = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" '
+           'crossorigin="anonymous"></script>\n'
+           f'<meta name="google-adsense-account" content="{ADSENSE_ID}">')
+ADS_TXT = "google.com, pub-7310228388890295, DIRECT, f08c47fec0942fa0\n"
+
 
 # ---------------------------------------------------------------- sources
 
@@ -452,6 +461,7 @@ def page(*, title, description, path, body, site, posts, schema=None,
 {extra_head}<style>{CSS}</style>
 {ld(schema) if schema else ""}
 {SPECULATION}
+{ADSENSE}
 {GA.replace("{id}", GA_ID) if GA_ID else ""}
 </head>
 <body>
@@ -1275,6 +1285,7 @@ def main():
         "</urlset>\n"]))
     write("/sitemap.txt", "".join(f"{SITE_URL}{path}\n" for path, _ in sitemap))
     write("/robots.txt", ROBOTS.replace("{SITE}", SITE_URL))
+    write("/ads.txt", ADS_TXT)
     # RFC 9116 security contact, the same file the sibling sites publish (2026-11-19); Expires renews on each build.
     write("/.well-known/security.txt",
           "Contact: mailto:cja@well.com\n"
