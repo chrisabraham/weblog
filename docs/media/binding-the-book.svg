@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+<title id="t">Boats rafted up on a river</title>
+<desc id="d">Small motor boats tied boat to boat with ropes, bumpers out, forming one island of boats on wavy water.</desc>
+<rect x="0" y="0" width="480" height="300" fill="#eaf3fb"/>
+<g stroke="#457b9d" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7">
+<path d="M10 246 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+<path d="M10 272 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+</g>
+<!-- sun -->
+<circle cx="424" cy="46" r="22" fill="#f2cc8f" stroke="#333" stroke-width="2.5"/>
+<!-- boats -->
+<g stroke="#333" stroke-width="3" stroke-linejoin="round">
+<g>
+<path d="M60 190 L180 190 L164 222 L78 222 Z" fill="#fff"/>
+<path d="M96 190 L104 162 L148 162 L156 190" fill="#e4572e"/>
+<rect x="116" y="168" width="18" height="14" fill="#fdf6e3"/>
+</g>
+<g>
+<path d="M196 196 L300 196 L288 224 L210 224 Z" fill="#fff"/>
+<path d="M224 196 L230 172 L272 172 L280 196" fill="#457b9d"/>
+<rect x="242" y="178" width="16" height="12" fill="#fdf6e3"/>
+</g>
+<g>
+<path d="M316 188 L428 188 L414 220 L332 220 Z" fill="#fff"/>
+<path d="M344 188 L352 160 L396 160 L404 188" fill="#9c6644"/>
+<rect x="364" y="166" width="18" height="14" fill="#fdf6e3"/>
+</g>
+<!-- bumpers -->
+<g fill="#e4572e">
+<circle cx="188" cy="200" r="7"/>
+<circle cx="308" cy="198" r="7"/>
+</g>
+<!-- ropes -->
+<g fill="none" stroke="#7f5539" stroke-width="3">
+<path d="M178 196 Q188 186 198 200"/>
+<path d="M298 202 Q308 192 318 194"/>
+<path d="M120 160 Q240 128 374 158"/>
+</g>
+<!-- flags -->
+<g stroke="#333" stroke-width="2.5">
+<path d="M126 162 L126 138"/>
+<path d="M252 172 L252 148"/>
+<path d="M374 160 L374 136"/>
+</g>
+<g fill="#e4572e" stroke="#333" stroke-width="2">
+<path d="M126 138 L146 142 L126 147 Z"/>
+<path d="M252 148 L272 152 L252 157 Z"/>
+<path d="M374 136 L394 140 L374 145 Z"/>
+</g>
+</g>
+<text x="24" y="286" font-family="Georgia, serif" font-size="16" fill="#333">little boats, one island, by ropes</text>
+</svg>

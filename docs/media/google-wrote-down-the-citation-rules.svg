@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+<title id="t">A geology dig in cross-section</title>
+<desc id="d">Layers of earth labeled 2026, 2009, and 1992, with a small house and a flag standing on the topsoil.</desc>
+<rect x="0" y="0" width="480" height="300" fill="#fdf6e3"/>
+<!-- house on topsoil -->
+<g stroke="#333" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M330 78 L362 48 L394 78" fill="#e4572e"/>
+<rect x="340" y="78" width="44" height="34" fill="#fff"/>
+<rect x="356" y="90" width="12" height="22" fill="#457b9d"/>
+<path d="M362 48 L362 26"/>
+<path d="M362 26 L384 32 L362 38" fill="#f2cc8f" stroke="#333"/>
+</g>
+<!-- shovel -->
+<g stroke="#333" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M120 60 L150 96"/>
+<path d="M150 96 L166 88 L158 112 L140 108 Z" fill="#adb5bd"/>
+<path d="M112 52 L128 68"/>
+</g>
+<!-- strata -->
+<rect x="20" y="112" width="440" height="52" fill="#f2cc8f" stroke="#333" stroke-width="3"/>
+<rect x="20" y="164" width="440" height="52" fill="#e09f3e" stroke="#333" stroke-width="3"/>
+<rect x="20" y="216" width="440" height="52" fill="#9c6644" stroke="#333" stroke-width="3"/>
+<g stroke="#7f5539" stroke-width="2" opacity="0.55">
+<path d="M40 138 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+<path d="M40 190 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+<path d="M40 242 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+</g>
+<g font-family="Georgia, serif" font-size="19" fill="#333">
+<text x="34" y="146">2026 — topsoil</text>
+<text x="34" y="198">2009</text>
+<text x="34" y="250">1992</text>
+</g>
+<circle cx="420" cy="240" r="9" fill="#fdf6e3" stroke="#333" stroke-width="2"/>
+<circle cx="96" cy="188" r="6" fill="#fdf6e3" stroke="#333" stroke-width="2"/>
+</svg>
