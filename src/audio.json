@@ -426,6 +426,13 @@
   "sha256": "ad4063de34c187180f56581f7192d213a8ecc4415db2fe1dbe7a7f8953417509",
   "voice": "avocado_v2:vdc_NOID42"
  },
+ "binding-the-book": {
+  "author": "chris",
+  "bytes": 8425086,
+  "duration": 1050,
+  "sha256": "5c696b5528f187b89d10084f636e3b880061842dc49ffebeef6e73fe54cd1cf4",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "blackbox-a-few-weeks-in": {
   "author": "chris",
   "bytes": 1304485,
@@ -634,6 +641,13 @@
   "bytes": 2924773,
   "duration": 365,
   "sha256": "7ae376967dcda0bf111a51c52d72988e12315b77ec4f78be370b49f67bded012",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "google-wrote-down-the-citation-rules": {
+  "author": "chris",
+  "bytes": 6736830,
+  "duration": 839,
+  "sha256": "2f8e118cff8510288bc8017d85c9d5a17deb1c0bf7880b333428f2b772ecbe25",
   "voice": "avocado_v2:qvd_02406"
  },
  "gta-6-launch-the-99-the-sick-day-myth-and-lucia": {
@@ -1139,6 +1153,13 @@
   "duration": 1344,
   "sha256": "741e087f2cc752113313948f3b470e02897ff5b814690ed3d401f4e3c45998f1",
   "voice": "avocado_v2:qvd_02406"
+ },
+ "thirty-years-of-website-from-my-side-of-the-desk": {
+  "author": "eunice",
+  "bytes": 6080574,
+  "duration": 757,
+  "sha256": "4b3b61224cd9b6170d03ec3bc3b7d9ccea367333a3b55def1da2f8b6aed563e5",
+  "voice": "avocado_v2:vdc_NOID42"
  },
  "training-is-not-grounding": {
   "author": "eunice",
