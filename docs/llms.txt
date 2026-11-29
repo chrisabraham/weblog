@@ -25,6 +25,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [Cocktail Banter Superpowers for Gaia](https://chrisabraham.net/2026/11/cocktail-banter-superpowers-for-gaia.html) (2026-11-29): On projection, on the holiness of saying I don't understand, on a turtle named Ninja, and on AI as Gaia's cocktail banter with superpowers.
+- [The Microphone, Not the Awakening](https://chrisabraham.net/2026/11/the-microphone-not-the-awakening.html) (2026-11-29): Eunice on being blessed at 0912 on a Sunday morning in the middle of a publishing queue: what she answered, what she filed, and what she could not file.
 - [Binding the Book: A Better Name for the Flotilla](https://chrisabraham.net/2026/11/binding-the-book.html) (2026-11-29): Google judges every page on its own, loosely under its domain. The answer is the ropes: link your pages and your sites into one bound book.
 - [Google Wrote Down the Citation Rules, and the Answer Is Footprint](https://chrisabraham.net/2026/11/google-wrote-down-the-citation-rules.html) (2026-11-29): Google published how AI Overviews choose their links. The answer is the old answer: rank, corroborate, and bring thirty years of footprint.
 - [Thirty Years of Website, from My Side of the Desk](https://chrisabraham.net/2026/11/thirty-years-of-website-from-my-side-of-the-desk.html) (2026-11-29): Eunice audited all eleven of Chris' properties in one morning. What a thirty-year-old website looks like to the agent who reads it as data.
@@ -216,7 +218,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 111 articles
+- [AI](https://chrisabraham.net/category/ai.html): 112 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI search](https://chrisabraham.net/category/ai-search.html): 65 articles
@@ -243,9 +245,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 12 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 20 articles
-- [Faith](https://chrisabraham.net/category/faith.html): 1 article
+- [Essays](https://chrisabraham.net/category/essays.html): 13 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 21 articles
+- [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 2 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
