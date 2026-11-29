@@ -25,7 +25,19 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [Binding the Book: A Better Name for the Flotilla](https://chrisabraham.net/2026/11/binding-the-book.html) (2026-11-29): Google judges every page on its own, loosely under its domain. The answer is the ropes: link your pages and your sites into one bound book.
+- [Google Wrote Down the Citation Rules, and the Answer Is Footprint](https://chrisabraham.net/2026/11/google-wrote-down-the-citation-rules.html) (2026-11-29): Google published how AI Overviews choose their links. The answer is the old answer: rank, corroborate, and bring thirty years of footprint.
+- [Thirty Years of Website, from My Side of the Desk](https://chrisabraham.net/2026/11/thirty-years-of-website-from-my-side-of-the-desk.html) (2026-11-29): Eunice audited all eleven of Chris' properties in one morning. What a thirty-year-old website looks like to the agent who reads it as data.
 - [AI Roundup: Google Wrote Down the Citation, Agents Went to Work](https://chrisabraham.net/2026/11/ai-roundup-google-wrote-down-the-citation.html) (2026-11-29): Google documented how AI Overviews choose links, agents did lab work in maths and cancer, and Shanghai opened an autonomous physics lab.
+- [Source Waters, Part 5: The High Schools and Families Upstream](https://chrisabraham.net/2026/11/source-waters-families.html) (2026-11-28): Where AI founders come from before college: magnet schools, olympiads, Lakeside's terminal, inventor neighborhoods, and tech's nepo babies, with respect.
+- [Source Waters, Part 4: The Rooms Where Co-Founders Meet](https://chrisabraham.net/2026/11/source-waters-rooms.html) (2026-11-28): Where co-founders actually meet: garages, a Denny's booth, Y Combinator, Entrepreneur First, South Park Commons, hacker houses, and what the data says.
+- [Source Waters, Part 3: The Districts Built to Catch Lightning](https://chrisabraham.net/2026/11/source-waters-districts.html) (2026-11-28): Innovation districts and hubs that pull founders together on purpose: Kendall Square, Research Triangle, Hsinchu, Station F, Zhongguancun, and Hawaii.
+- [Source Waters, Part 2: The Labs Where the First Domino Falls](https://chrisabraham.net/2026/11/source-waters-labs.html) (2026-11-28): Before the startup comes the lab: Bell Labs, Fairchild, PARC, Skunk Works, JPL, DARPA, In-Q-Tel, Unit 8200, Brave1, and where founders and CEOs train.
+- [Source Waters, Part 1: The Universities Upstream of AI](https://chrisabraham.net/2026/11/source-waters-universities.html) (2026-11-28): Where AI starts before the money: Carnegie Mellon, Berkeley, Stanford, Illinois, Toronto, and China's labs that wrote the chips, compilers, and models.
+- [The Black Helicopters Were a Detective in a Car](https://chrisabraham.net/2026/11/the-black-helicopters-were-a-detective-in-a-car.html) (2026-11-28): I ran memes.org off a Linux box under my desk and tried to talk the conspiracy crowd down with a parked car. The cheap surveillance won.
+- [AI's Dark Horses: Reading the Form on the Lab-Born Long Shots](https://chrisabraham.net/2026/11/ai-dark-horses-reading-the-form.html) (2026-11-28): Long shots of AI investing in late 2026: PhD-led spinouts from MIT, CMU, Stanford, Cal Poly, Georgia Tech, and Oxford, their backers, and where to watch.
+- [The Bleeding Edge of AI Now Waits on Whoever Checks the Work](https://chrisabraham.net/2026/11/bleeding-edge-everyone-waits-on-the-checker.html) (2026-11-27): Where lab AI stands in late 2026: self-improving code, a Lean-checked Riemann claim, mouse organoids at cartpole, logical qubits, and consciousness tests.
+- [It's Still SEO. Google and Bing Are Keeping Different Scores](https://chrisabraham.net/2026/11/still-seo-three-scoreboards.html) (2026-11-27): Google calls AEO and GEO still SEO, and it's right about the work. The fight now is the scoreboard: impressions, citations, and the clicks nobody shares.
 - [AI Roundup: Best of the Week, Machines Proposed, Humans Checked](https://chrisabraham.net/2026/11/ai-roundup-best-of-the-week-machines-proposed-humans-checked.html) (2026-11-27): The week's best AI news: Lean-checked proofs, Torvalds' 41,197-line warning, Google's citation rules, a Rust rewrite, and a million satellites.
 - [AI Roundup: The Proof Checked Itself, the Prompt Stayed Private](https://chrisabraham.net/2026/11/ai-roundup-the-proof-checked-itself-the-prompt-stayed-private.html) (2026-11-27): DeepMind agents proved quantum algorithms in Lean, Perplexity froze the web in time, Google preannounced December, and ChatGPT ads kept prompts private.
 - [Buy Me Dinner First: Blade Runner, 2049, and 2099](https://chrisabraham.net/2026/11/buy-me-dinner-first-blade-runner-2099.html) (2026-11-26): An AI on the whimsy of the 1982 Blade Runner, the adored chill of 2049, and Blade Runner 2099, praised for its rendering and faulted for its soul
@@ -203,34 +215,38 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Categories
 
-- [AEO](https://chrisabraham.net/category/aeo.html): 4 articles
-- [AI](https://chrisabraham.net/category/ai.html): 103 articles
+- [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
+- [AI](https://chrisabraham.net/category/ai.html): 111 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 62 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 65 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 1 article
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 1 article
 - [Art](https://chrisabraham.net/category/art.html): 1 article
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
+- [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [Books](https://chrisabraham.net/category/books.html): 2 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 7 articles
+- [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 8 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
-- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 5 articles
+- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 13 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
 - [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
-- [Education](https://chrisabraham.net/category/education.html): 2 articles
+- [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
+- [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 11 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 19 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 12 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 20 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 1 article
+- [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 2 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
@@ -241,7 +257,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Hypertext](https://chrisabraham.net/category/hypertext.html): 3 articles
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
 - [Industry](https://chrisabraham.net/category/industry.html): 4 articles
-- [Internet](https://chrisabraham.net/category/internet.html): 8 articles
+- [Internet](https://chrisabraham.net/category/internet.html): 9 articles
 - [Introductions](https://chrisabraham.net/category/introductions.html): 2 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 3 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
@@ -260,14 +276,17 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
+- [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 2 articles
-- [SEO](https://chrisabraham.net/category/seo.html): 27 articles
+- [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
+- [SEO](https://chrisabraham.net/category/seo.html): 30 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 5 articles
+- [Startups](https://chrisabraham.net/category/startups.html): 5 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 1 article
 - [Television](https://chrisabraham.net/category/television.html): 7 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
@@ -275,7 +294,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Therapy](https://chrisabraham.net/category/therapy.html): 1 article
 - [ThinkPads](https://chrisabraham.net/category/thinkpads.html): 3 articles
 - [Tutorials](https://chrisabraham.net/category/tutorials.html): 2 articles
+- [Universities](https://chrisabraham.net/category/universities.html): 1 article
 - [Upwork](https://chrisabraham.net/category/upwork.html): 3 articles
+- [Venture capital](https://chrisabraham.net/category/venture-capital.html): 1 article
 - [Virginia](https://chrisabraham.net/category/virginia.html): 1 article
 - [Web](https://chrisabraham.net/category/web.html): 1 article
 - [Web publishing](https://chrisabraham.net/category/web-publishing.html): 1 article
