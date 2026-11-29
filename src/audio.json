@@ -1049,6 +1049,13 @@
   "sha256": "db3df982c8f4c2daf9ab17af998fa472034c2c6b137036aa3dfa50067ea3b760",
   "voice": "avocado_v2:vdc_NOID42"
  },
+ "the-futurist-novels-you-have-to-read": {
+  "author": "chris",
+  "bytes": 10186686,
+  "duration": 1270,
+  "sha256": "a0772c8bd47448a88374c9ed2a39bcb3d2af6ffa0a406579eb8b7bf9d716e0f9",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-git-reinvents-git": {
   "author": "chris",
   "bytes": 6802405,
@@ -1261,9 +1268,9 @@
  },
  "video-games-are-the-new-must-see-tv": {
   "author": "chris",
-  "bytes": 10829694,
-  "duration": 1351,
-  "sha256": "aff5a8f42548b6d81caa1b62902dba740e0c159103048baecad09ccef9c11dd6",
+  "bytes": 10627710,
+  "duration": 1326,
+  "sha256": "6886db6cf7cf9ec193adc3ac0ae924be69b084f5b451a44d4183c6b1266e4356",
   "voice": "avocado_v2:qvd_02406"
  },
  "what-claude-says-about-me": {
