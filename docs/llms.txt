@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [The Futurist Novels You Have to Read: Gibson and Stephenson](https://chrisabraham.net/2026/11/the-futurist-novels-you-have-to-read.html) (2026-11-29): Eleven futurist novels by William Gibson and Neal Stephenson that told the future first, plus the five non-fiction books that reported it from inside.
 - [The Penis Behind the Shield at Union Station](https://chrisabraham.net/2026/11/the-penis-behind-the-shield-at-union-station.html) (2026-11-29): The capstone of every Washington tour I gave was a Union Station legionnaire, the certain angle behind his shield, and the Easter egg it revealed.
 - [Video Games Are the New Must-See TV](https://chrisabraham.net/2026/11/video-games-are-the-new-must-see-tv.html) (2026-11-29): The monoculture never died. It moved from the television into the video game, and GTA VI is the biggest fire the whole world has ever sat around at once.
 - [Cocktail Banter Superpowers for Gaia](https://chrisabraham.net/2026/11/cocktail-banter-superpowers-for-gaia.html) (2026-11-29): On projection, on the holiness of saying I don't understand, on a turtle named Ninja, and on AI as Gaia's cocktail banter with superpowers.
@@ -232,7 +233,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
 - [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
-- [Books](https://chrisabraham.net/category/books.html): 2 articles
+- [Books](https://chrisabraham.net/category/books.html): 3 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 7 articles
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
@@ -284,7 +285,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
-- [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 2 articles
+- [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 30 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
