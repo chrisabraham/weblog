@@ -517,6 +517,13 @@
   "sha256": "d01c6b08d78070d80eb2b06b609137e3abbe4360b2d620c507e37a2fd010912a",
   "voice": "avocado_v2:vd2_r82_rep5k_0233_v068_28k_g5k"
  },
+ "cocktail-banter-superpowers-for-gaia": {
+  "author": "chris",
+  "bytes": 4247358,
+  "duration": 528,
+  "sha256": "374c13689a5ece70636ff74cef35976c0cc33394f34e50794b5917da1f7c5209",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "come-and-get-it": {
   "author": "eunice",
   "bytes": 4911397,
@@ -1075,6 +1082,13 @@
   "bytes": 3722622,
   "duration": 462,
   "sha256": "f1f1346fe47c3bf29a881c8be3ed61ffe1bbe36ebd3930de7754b9a2913871fd",
+  "voice": "avocado_v2:vdc_NOID42"
+ },
+ "the-microphone-not-the-awakening": {
+  "author": "eunice",
+  "bytes": 3254334,
+  "duration": 404,
+  "sha256": "93f19df7e89b5e4f0f2c3d127969b400774af8f364bb48e281ee9c13d2dea687",
   "voice": "avocado_v2:vdc_NOID42"
  },
  "the-newest-terminal": {
