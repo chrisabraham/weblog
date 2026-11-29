@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title>The monoculture fire</title>
+<desc>A chunky old television sitting on campfire logs with flames around it. On its screen, four hearts in a row run from a gray broken heart to a flaming heart, the four tiers of a relationship meter. A game controller leans against the set.</desc>
+<!-- flames behind the set -->
+<path d="M330 430 q-28-60 6-96 q6 30 22 38 q-4-44 26-74 q2 34 20 50 q16-22 12-48 q30 26 26 66 q-2 40-30 64 z" fill="#e8760a"/>
+<path d="M352 428 q-14-38 4-62 q8 18 18 24 q0-26 16-42 q14 16 12 40 q-2 26-18 40 z" fill="#f5b81e"/>
+<!-- logs -->
+<rect x="270" y="428" width="260" height="34" rx="17" fill="#7a4a21" transform="rotate(4 400 445)"/>
+<rect x="270" y="428" width="260" height="34" rx="17" fill="#96622c" transform="rotate(-5 400 445)"/>
+<circle cx="282" cy="440" r="13" fill="#d9b380"/>
+<circle cx="520" cy="452" r="13" fill="#d9b380"/>
+<!-- antennae -->
+<line x1="400" y1="96" x2="322" y2="26" stroke="#3a3f47" stroke-width="7" stroke-linecap="round"/>
+<line x1="400" y1="96" x2="486" y2="30" stroke="#3a3f47" stroke-width="7" stroke-linecap="round"/>
+<circle cx="318" cy="24" r="9" fill="#c75000"/>
+<circle cx="490" cy="28" r="9" fill="#c75000"/>
+<!-- television body -->
+<rect x="238" y="92" width="330" height="252" rx="26" fill="#3a3f47"/>
+<rect x="262" y="116" width="282" height="176" rx="14" fill="#bfe3ee"/>
+<!-- hearts on screen: the four tiers -->
+<g>
+<path transform="translate(300 168) scale(0.62)" d="M0 6 C0 0-6-8-15-8 C-26-8-30 1-30 8 C-30 19-17 28 0 42 C17 28 30 19 30 8 C30 1 26-8 15-8 C6-8 0 0 0 6 Z" fill="#8d949e"/>
+<path d="M297 158 l7 12 l-6 8 l8 12" stroke="#e8f4f8" stroke-width="3.4" fill="none" stroke-linejoin="round"/>
+<path transform="translate(368 168) scale(0.62)" d="M0 6 C0 0-6-8-15-8 C-26-8-30 1-30 8 C-30 19-17 28 0 42 C17 28 30 19 30 8 C30 1 26-8 15-8 C6-8 0 0 0 6 Z" fill="#c99aa8"/>
+<path d="M366 160 l5 10 l-5 8" stroke="#7c4a58" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path transform="translate(436 168) scale(0.62)" d="M0 6 C0 0-6-8-15-8 C-26-8-30 1-30 8 C-30 19-17 28 0 42 C17 28 30 19 30 8 C30 1 26-8 15-8 C6-8 0 0 0 6 Z" fill="#ef6f9c"/>
+<path transform="translate(503 168) scale(0.62)" d="M0 6 C0 0-6-8-15-8 C-26-8-30 1-30 8 C-30 19-17 28 0 42 C17 28 30 19 30 8 C30 1 26-8 15-8 C6-8 0 0 0 6 Z" fill="#d92b20"/>
+<path d="M503 138 q-7-12 1-22 q3 7 7 9 q-1-8 4-13 q8 9 5 19 q-2 8-9 11 q-6 1-8-4z" fill="#f5b81e"/>
+</g>
+<!-- screen caption -->
+<text x="403" y="272" text-anchor="middle" font-family="monospace" font-size="17" fill="#20536b">MUST-SEE TV</text>
+<!-- dials and speaker -->
+<circle cx="520" cy="312" r="9" fill="#23262b"/>
+<circle cx="492" cy="312" r="9" fill="#23262b"/>
+<rect x="278" y="306" width="120" height="7" rx="3.5" fill="#23262b"/>
+<rect x="278" y="320" width="120" height="7" rx="3.5" fill="#23262b"/>
+<!-- feet -->
+<rect x="292" y="344" width="26" height="26" fill="#23262b"/>
+<rect x="488" y="344" width="26" height="26" fill="#23262b"/>
+<!-- controller leaning on the set -->
+<g transform="rotate(14 640 400)">
+<rect x="566" y="368" width="150" height="66" rx="30" fill="#23262b"/>
+<rect x="592" y="388" width="30" height="11" fill="#8d949e"/>
+<rect x="601" y="378" width="11" height="30" fill="#8d949e"/>
+<circle cx="668" cy="390" r="8" fill="#d92b20"/>
+<circle cx="688" cy="406" r="8" fill="#f5b81e"/>
+<circle cx="648" cy="406" r="8" fill="#3f9e4d"/>
+</g>
+<path d="M600 372 q-16-52-58-66" stroke="#23262b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- ground -->
+<line x1="90" y1="466" x2="730" y2="466" stroke="#c9d0dc" stroke-width="4" stroke-linecap="round"/>
+</svg>

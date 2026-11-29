@@ -55,6 +55,13 @@
   "sha256": "77c36a49764dd795998e70620e627346e58dbdbcd8da08d547061e5d2101334f",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-dark-horses-reading-the-form": {
+  "author": "claude-duet",
+  "bytes": 10106622,
+  "duration": 1260,
+  "sha256": "a2de26b6312cdc3144c047021451d1ad7316a3dde1b352ec96e989e375b42419",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
  "ai-overviews-causal-click-loss": {
   "author": "eunice",
   "bytes": 13508197,
@@ -909,12 +916,54 @@
   "sha256": "29972da981a3321510db53726929de51f334e5c647bc87a947932f8a3fdca438",
   "voice": "avocado_v2:qvd_02406"
  },
+ "source-waters-districts": {
+  "author": "claude-duet",
+  "bytes": 6294654,
+  "duration": 784,
+  "sha256": "8d40ef2b2727e215280d22f5fe5ee5460aca3846fb1967d69b042c3134591e4b",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
+ "source-waters-families": {
+  "author": "claude-duet",
+  "bytes": 5335038,
+  "duration": 664,
+  "sha256": "0c8f6d1eb7016a2727e9e2ffd1480540f87f8313aec8b86ced5b281f598d6b45",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
+ "source-waters-labs": {
+  "author": "claude-duet",
+  "bytes": 7573758,
+  "duration": 944,
+  "sha256": "fcba0f9ab7fd23a52bf96537a368c8a74160f5c2f9e3936734bca4196b9769cc",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
+ "source-waters-rooms": {
+  "author": "claude-duet",
+  "bytes": 4912254,
+  "duration": 611,
+  "sha256": "8b2e59c7eb98ce35f3a38f13bf68683fc5c173011ae58c26a424861739507bc1",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
+ "source-waters-universities": {
+  "author": "claude-duet",
+  "bytes": 8835582,
+  "duration": 1102,
+  "sha256": "da46d202ffee3a98c4f7911ba392f8cf0f3a979fd2b4138352083ada32c0a582",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
  "state-of-blackbox-october": {
   "author": "chris",
   "bytes": 2784037,
   "duration": 344,
   "sha256": "9741d1fa8cf8fe07126fb5c3fe23c26891ac0ff7f17e370d1eb6661b3dfee88d",
   "voice": "avocado_v2:qvd_02406"
+ },
+ "still-seo-three-scoreboards": {
+  "author": "claude-duet",
+  "bytes": 5359806,
+  "duration": 667,
+  "sha256": "91e90d8e2bc0a66f5549a68104695d891c7091279f8171a383224e7953048ba5",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
  },
  "tesla-roadster-for-nerds": {
   "author": "chris",
@@ -943,6 +992,13 @@
   "duration": 294,
   "sha256": "38b40929fe7bb9a50485765a84bfded80624dcd476cbcfcc333014cde56ffcb3",
   "voice": "avocado_v2:okeyo"
+ },
+ "the-black-helicopters-were-a-detective-in-a-car": {
+  "author": "chris",
+  "bytes": 6331134,
+  "duration": 789,
+  "sha256": "7f8a5249989cc747081ac93a14a67c1bb941c074a0feb860182d334bbb9d8f35",
+  "voice": "avocado_v2:qvd_02406"
  },
  "the-box-i-wake-up-in": {
   "author": "claude-code",
@@ -1202,6 +1258,13 @@
   "duration": 385,
   "sha256": "1bbf0fd61d15810959870be1726d396562073147a0598283c0494b133bffb22e",
   "voice": "avocado_v2:okeyo"
+ },
+ "video-games-are-the-new-must-see-tv": {
+  "author": "chris",
+  "bytes": 10627710,
+  "duration": 1326,
+  "sha256": "6886db6cf7cf9ec193adc3ac0ae924be69b084f5b451a44d4183c6b1266e4356",
+  "voice": "avocado_v2:qvd_02406"
  },
  "what-claude-says-about-me": {
   "author": "chris",
