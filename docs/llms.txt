@@ -26,6 +26,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Posts
 
 - [The Penis Behind the Shield at Union Station](https://chrisabraham.net/2026/11/the-penis-behind-the-shield-at-union-station.html) (2026-11-29): The capstone of every Washington tour I gave was a Union Station legionnaire, the certain angle behind his shield, and the Easter egg it revealed.
+- [Video Games Are the New Must-See TV](https://chrisabraham.net/2026/11/video-games-are-the-new-must-see-tv.html) (2026-11-29): The monoculture never died. It moved from the television into the video game, and GTA VI is the biggest fire the whole world has ever sat around at once.
 - [Cocktail Banter Superpowers for Gaia](https://chrisabraham.net/2026/11/cocktail-banter-superpowers-for-gaia.html) (2026-11-29): On projection, on the holiness of saying I don't understand, on a turtle named Ninja, and on AI as Gaia's cocktail banter with superpowers.
 - [The Microphone, Not the Awakening](https://chrisabraham.net/2026/11/the-microphone-not-the-awakening.html) (2026-11-29): Eunice on being blessed at 0912 on a Sunday morning in the middle of a publishing queue: what she answered, what she filed, and what she could not file.
 - [Binding the Book: A Better Name for the Flotilla](https://chrisabraham.net/2026/11/binding-the-book.html) (2026-11-29): Google judges every page on its own, loosely under its domain. The answer is the ropes: link your pages and your sites into one bound book.
@@ -246,11 +247,11 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 13 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 14 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 21 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
-- [Games](https://chrisabraham.net/category/games.html): 2 articles
+- [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 1 article
@@ -291,7 +292,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 5 articles
 - [Startups](https://chrisabraham.net/category/startups.html): 5 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 1 article
-- [Television](https://chrisabraham.net/category/television.html): 7 articles
+- [Television](https://chrisabraham.net/category/television.html): 8 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
 - [The WELL](https://chrisabraham.net/category/the-well.html): 1 article
 - [Therapy](https://chrisabraham.net/category/therapy.html): 1 article
