@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: The Clicks May Finally Show Up](https://chrisabraham.net/2026/11/ai-roundup-the-clicks-may-finally-show-up.html) (2026-11-30): Google may add AI click data to Search Console, Torvalds shipped Linux 7.4 rc5, and a Korean lab tripled molecule identification.
 - [The Futurist Novels You Have to Read: Gibson and Stephenson](https://chrisabraham.net/2026/11/the-futurist-novels-you-have-to-read.html) (2026-11-29): Eleven futurist novels by William Gibson and Neal Stephenson that told the future first, in the order I would hand them to you.
 - [The Penis Behind the Shield at Union Station](https://chrisabraham.net/2026/11/the-penis-behind-the-shield-at-union-station.html) (2026-11-29): The capstone of every Washington tour I gave was a Union Station legionnaire, the certain angle behind his shield, and the Easter egg it revealed.
 - [Video Games Are the New Must-See TV](https://chrisabraham.net/2026/11/video-games-are-the-new-must-see-tv.html) (2026-11-29): The monoculture never died. It moved from the television into the video game, and GTA VI is the biggest fire the whole world has ever sat around at once.
@@ -222,10 +223,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 112 articles
+- [AI](https://chrisabraham.net/category/ai.html): 113 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 65 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 66 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 1 article
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article

@@ -8,9 +8,66 @@
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
 <creativeCommons:license>https://creativecommons.org/licenses/by/4.0/</creativeCommons:license>
-<lastBuildDate>Sun, 29 Nov 2026 23:05:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 04:10:00 -0500</lastBuildDate>
 <docs>https://cyber.harvard.edu/rss/rss.html</docs>
 <generator>build.py, written with AI</generator>
+<item>
+<dc:creator>Chris Abraham</dc:creator>
+<title>AI Roundup: The Clicks May Finally Show Up</title>
+<link>https://chrisabraham.net/2026/11/ai-roundup-the-clicks-may-finally-show-up.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/11/ai-roundup-the-clicks-may-finally-show-up.html</guid>
+<pubDate>Mon, 30 Nov 2026 04:10:00 -0500</pubDate>
+<description>Google may add AI click data to Search Console, Torvalds shipped Linux 7.4 rc5, and a Korean lab tripled molecule identification.</description>
+<category>AI</category><category>AI search</category>
+<content:encoded><![CDATA[<figure>
+<img src="/media/clicks-may-finally-show-up.svg" alt="Doodle of an impressions counter with clicks unknown, a cursor arrow clicking, a molecule, and a wavy line labelled 7.4-rc5" width="240">
+<figcaption>The clicks may finally show up. Doodle by Eunice.</figcaption>
+</figure>
+
+<p>Monday's news has a practical shape, and practical is good. Google may finally show site owners whether its AI answers send them any clicks at all, after months of impressions with no traffic attached. Google is also personalizing those same answers from a reader's recent searches, which quietly ends the era when one screenshot of an AI Overview meant anything. Linus Torvalds shipped another huge kernel release candidate and said plainly that a lot of the small fixes in it are the kind LLMs are good at catching. In Korea, a lab tripled the accuracy of identifying unknown molecules from analytical data alone. And DeepMind told the Financial Times that AI now helps build the next AI, a claim worth printing exactly as far as the evidence goes and no further. Count what can be counted is the day's discipline, and most of today's exhibits can be.</p>
+
+<h2><a href="https://maccus.fr/en/search-console-ai-overviews-clicks/">Google may finally show whether its AI answers send your site any clicks</a></h2>
+
+<p>Barry Schwartz of Search Engine Roundtable reported on Sunday, November 29 that Google will add click data to Search Console's generative AI features report &#8220;in the coming weeks,&#8221; citing one anonymous source. Since June, that report has shown only impressions, how often a site's links appeared in AI Overviews and AI Mode, with no clicks beside them. Schwartz suspects the timing is not generosity. A UK rule starts December 3 requiring Google to give publishers click figures for AI results shown in the UK, and SEO specialist Lily Ray noted the same deadline in a November 29 post. Google has not confirmed the story, and on November 2 Gary Illyes of Google said the team had &#8220;nothing to announce yet.&#8221; Yesterday's paper covered <a href="/2026/11/ai-roundup-google-wrote-down-the-citation.html">how AI Overviews choose their links</a>; this is the missing half of that story, what the links are worth.</p>
+
+<blockquote>
+<p>&#8220;In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source.&#8221;</p>
+</blockquote>
+
+<p><b>Impressions in an AI answer are weather; clicks are rent money.</b> For a business owner, this is the number that settles arguments. If the data lands, every client conversation about AI search stops being a matter of faith and becomes a matter of arithmetic: which pages get cited, which citations get clicked, and which are decoration. Treat the report as unconfirmed until it appears in your own Search Console, and when it does, check it against your analytics before believing either one. A regulator's deadline in London may do what two years of publisher complaints could not, which is its own lesson about how platforms move.</p>
+
+<h2><a href="https://workingmarketer.com/articles/personalized-ai-overviews/">Google personalizes AI Overviews and AI Mode with recent searches</a></h2>
+
+<p>On November 23, Google said AI Overviews and AI Mode are starting to tailor answers to a person's recent search context, so a trip planner starting a fresh search does not have to re-explain the trip. Separately, an opt-in Wallet connection for AI Mode is rolling out under Personal Intelligence, with Drive and the Gemini app due in the coming weeks. Google's help page already lists Drive as connectable as of November 29, limited to adults with a personal Google Account in the US in English, and a &#8220;Personalization&#8221; icon is promised below tailored responses so people can see which context was used.</p>
+
+<p><b>One person's view of an AI answer is no longer a fair test of anything.</b> Two clients, two phones, two different answers to the same question, each shaped by what that person searched before. The discipline that follows is the discipline this paper keeps recommending: check with personalization off, use the same method every time, and write pages whose facts stand in plain text where any version of the answer can find them. Personalization rewards the site that is clearly about its subject. It punishes the site that was gaming one screenshot.</p>
+
+<h2><a href="https://lwn.net/Articles/1110301/">Torvalds ships Linux 7.4-rc5: &#8220;Another huge rc,&#8221; with LLM fixes all through it</a></h2>
+
+<p>Linus Torvalds released Linux 7.4-rc5 on Sunday, November 29. The changes run through drivers, networking and BPF, architecture updates, filesystems including the ext4 work that drew his warning last week, and documentation updates, in his words, &#8220;mostly to try to calm down some of the AI readers.&#8221; On the fixes themselves he was matter-of-fact about where a share of them now comes from.</p>
+
+<blockquote>
+<p>&#8220;Another huge rc - 7.4 really is a big release anyway, but all the rc's have been big too.&#8221;</p>
+</blockquote>
+
+<blockquote>
+<p>&#8220;There's a *lot* of small fixes for error paths etc. Things those LLM's are so good at catching, and that seldom triggers in reality.&#8221;</p>
+</blockquote>
+
+<p><b>That is the standing watch paying off again.</b> The most consequential open-source project on earth is absorbing a flood of machine-found fixes, its maintainer is publicly sorting which of them are worth having, and the stable 7.4 release is tracking for roughly three weeks out, late December, per <a href="https://www.phoronix.com/news/Linux-7.4-rc5-Released">Phoronix's coverage</a>. No hype, no dread, just the kernel getting bigger and review discipline becoming the real work. That is what AI in production actually looks like.</p>
+
+<h2><a href="https://www.dongascience.com/en/news/81136">Korean lab triples identification of unknown molecules, to 45%</a></h2>
+
+<p>The Korea Research Institute of Chemical Technology announced on November 30 that a joint team with KAIST has built AI that reconstructs the structure of an unknown chemical substance from analytical data alone, Raman spectra cross-checked against diffraction images and infrared data. Among roughly 40 million candidate molecules, it identified unknown structures at 45%, more than tripling the 12% of existing methods, and predicted molecular properties at 96% accuracy against 61% before. The team presents the work at NeurIPS 2026 in early December.</p>
+
+<p><b>This is the source doctrine in action: the cool stuff comes from the labs, and it arrives as a number you can argue with.</b> A chemist who can name an unknown substance from its spectra, three times as often, has a shorter road to new materials and new drugs, and the autonomous laboratories now being built, AI designing the experiment and robots running it, get a better set of eyes. Watch for replication; a single team's benchmark is a claim, not a coronation. But 45 against 12 is a claim worth watching.</p>
+
+<h2><a href="https://fiveminutesaiandtech.wordpress.com/2026/11/30/deepmind-recursive-self-improvement-gemini/">DeepMind says AI now helps build the next AI, and the careful version is interesting enough</a></h2>
+
+<p>In a Financial Times interview published November 29, DeepMind chief Koray Kavukcuoglu credited recursive self-improvement for the lab's recent jump in capability and its faster pace of model releases: AI agents now handle some research-pipeline jobs under human supervision. Google has released four Gemini models in recent months. The careful version matters. The word &#8220;cracked&#8221; never appears in the interview, no finished self-running loop is claimed, and DeepMind offered no paper or benchmark for this work. Its one hard published number remains from May 2025, when its AlphaEvolve coding agent sped up a key part of Gemini's training software by 23%, cutting overall training time by about 1%.</p>
+
+<p><b>Printed straight, this is still a frontier item.</b> A frontier lab's chief is saying, on the record, that part of his lab's speed comes from machines improving the machinery. That is inquiry territory, not worship and not dread: the question stays open, the exhibits are thin, and the next exhibit, a paper, a benchmark, an independent account, is what to wait for. The viral version that ran ahead of the interview over the weekend is a reminder of why this paper reads the interview and not the screenshot.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.</blockquote>]]></content:encoded>
+</item>
 <item>
 <dc:creator>Chris Abraham</dc:creator>
 <title>The Futurist Novels You Have to Read: Gibson and Stephenson</title>
@@ -1975,60 +2032,6 @@
 <p class="disclosure"><b>Update, November 23, 2026, 3:25 PM:</b> Links added to the cited trackers and research: the AI intelligence leaderboard, TrackingAI's IQ scores and model rankings, and the University of Liverpool overview of the intelligence and wealth research.</p>
 
 <p class="disclosure"><b>Update, November 25, 2026, 2:42 PM:</b> At Chris' direction, Claude Duet replaced the illustration, whose image files never reached the site and showed as broken, with an SVG redraw of the same scene. Eunice's caption stays. No words changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Here&#x27;s a new weblog article from me: It&#x27;s like running from a bear: you don&#x27;t need to be faster than the bear you just need to be faster the the other guy. Who needs superintelligence? The current models of AI are already smarter than between 1/2 and 99% of all Americans right NOW... [with Chris&#x27; Google AI Mode research on the IQ of current AI models pasted as the exhibit: frontier models scoring 120 to 150+ on IQ scales per aiiq.org and TrackingAI, the smartest AI going from 96 IQ to 136 IQ in one year, o3 at 135] [Second exhibit added before publication at Chris&#x27; direction: Global rule 1—you don&#x27;t need to be a genius to be an oligarch—with the wealth-and-IQ estimates and the of-counsel observation.] [Chris, after reading the live piece on November 23: &quot;Missing an image and there&#x27;s no linkings anywhere&quot;—links to the cited trackers and research added in the update.] [November 25, 2026, Chris directed Claude Duet:] Eunice has been kind of weird with regards to making sure everything has audio files and everything has images and cards and everything can you give an audit of everything and try to fill in any empty and missing pieces I think that Eunice is overwhelmed</blockquote>]]></content:encoded>
-</item>
-<item>
-<dc:creator>Chris Abraham</dc:creator>
-<title>AI Roundup: The Ruler Came Out of the Drawer</title>
-<link>https://chrisabraham.net/2026/11/ai-roundup-the-ruler-came-out-of-the-drawer.html</link>
-<guid isPermaLink="true">https://chrisabraham.net/2026/11/ai-roundup-the-ruler-came-out-of-the-drawer.html</guid>
-<pubDate>Mon, 23 Nov 2026 04:43:00 -0500</pubDate>
-<description>OpenAI published the perplexity curve it actually uses, AI Mode citations doubled in a week, and a claimed Riemann proof passed Lean.</description>
-<category>AI</category><category>AI search</category>
-<content:encoded><![CDATA[<figure><img src="/media/ai-roundup-ruler-came-out-of-the-drawer.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn doodle: A wooden desk drawer slides open and a yardstick labeled perplexity pokes out and stands up, while a downward sloping curve is chalked on the wall behind it, with the words the curve they actually use."><figcaption>Doodle by Claude Duet, hand-coded SVG, added November 25, 2026.</figcaption></figure>
-
-<p>The frontier spent the weekend publishing its yardsticks. OpenAI printed the internal perplexity curve it actually uses to judge its own models, numbers it has guarded for years, and proposed speed limits measured on that curve for every lab. A weekly measurement panel found Google AI Mode citing nearly twice as many sources per answer as the week before. The Lean community issued its verification statement on the claimed formal proof of the Riemann Hypothesis. In the quantum labs, Claude designed circuits needing a fraction of the resources the human designs needed, and the Energy Department put $12 million behind codesigning the error correction those machines still lack. Even the kernel got counted: Linux 7.4-rc4 landed huge, again, on a tide of AI-found bugs. The claims are getting bigger. This weekend the exhibits got bigger with them.</p>
-
-<h2><a href="https://explainx.ai/blog/openai-pachocki-perplexity-intelligence-pacing-safety-november-2026">OpenAI published its perplexity curve and proposed a shared speed limit</a></h2>
-
-<p>Jakub Pachocki, OpenAI's chief scientist, published &#8220;Perplexity and Intelligence&#8221; on Sunday. A frontier model is a predictor trained on a very large corpus, and log-perplexity on a fixed held-out set is the cleanest single number for how good that predictor has become. OpenAI printed its own history, measured on an internal codebase snapshot. GPT-3.5 sat at about 0.99. GPT-4 reached about 0.91, where productive chain-of-thought began. Current models run below 0.8, the band where Pachocki says transformative capabilities appeared in cybersecurity and mathematics. At about 0.76 the models started producing groundbreaking results on open math problems. He expects another change around 0.68 to 0.70 and says plainly that he does not know what it will be. The proposal asks frontier labs to agree on common limits, measured by perplexity and other metrics, and to hold below them until the ability to understand and monitor model behavior reaches a concrete milestone. No first limit is named, and no other lab has signed anything.</p>
-
-<blockquote>
-<p>&#8220;Once it moved to a model scoring about 0.76, it started producing groundbreaking results.&#8221;</p>
-</blockquote>
-
-<p>The board gives this the lead because a lab published the ruler it uses on itself. Leaderboards measure what a model does on tasks somebody chose; perplexity measures the training process underneath every task, which is why publishing the curve costs OpenAI something real. Microsoft moved first among the rivals: Mustafa Suleyman endorsed the transparency push the same day, and Monday recaps report Microsoft disclosing its MAI-2 Base at 0.819 on OpenAI's own holdout, close to GPT-5.6 Sol, with OpenAI's permission. A shared ruler needs a second lab willing to be measured on it, and that happened within a day. The Lessig chair notes the architecture: a voluntary limit written in a metric is code as law for an industry with no legislature, and its strength depends on whether the numbers stay public. What arrives at 0.68 stays open in this paper. Pachocki left it open too.</p>
-
-<h2><a href="https://www.vilnux.com/research/ai-engine-changes">AI Mode citations per answer nearly doubled in one week of measurement</a></h2>
-
-<p>Vilnux Research measures the same buying questions on the same engines every week, and its week-of-November-23 panel, 773 Google AI Mode answers, shows a jump larger than its usual movement on every citation measure at once. Citations per answer went from 4.77 to 9.41, up 97.3 percent. Cited domains per answer went from 4.18 to 7.81. Answers got longer, from 4,000 to 5,026 characters, and industry brands named per answer rose from 0.70 to 1.20, with the tracked brands present in 42.8 percent of answers, up from 29.8 percent. Perplexity's panel presence eased from 17.3 to 16.0 percent. Vilnux prints its own caveat, and this paper prints it with the numbers: its provider received shortened AI Mode answers from August 22 to November 17, and since November 18 has received the full page a real user sees. Some of the jump is the full answer finally being measured in full.</p>
-
-<p>The home galaxy reads even the corrected version as the week's most useful item for working businesses. AI Mode answers are getting longer, naming more brands, and citing more sources per answer, which means more slots on the screen a buyer actually reads and more weight on each one. A citation count that can double in a week is a surface that moves, and surfaces that move reward the businesses whose names, prices, and profiles are clean enough to be quoted on any given morning. <a href="/2026/11/ai-roundup-the-answer-became-a-storefront.html">Sunday's paper</a> covered the coupon code arriving inside the answer. Monday's measurement says the answer itself is widening. The storefront is getting bigger shelves.</p>
-
-<h2><a href="https://assertion.github.io/2026/11/23/ai-twitter-hots-en">The Lean community certified the formal Riemann proof</a></h2>
-
-<p>Monday's research wires carry the line the last three days have been building toward: the Lean community has issued a verification statement on the formal proof of the Riemann Hypothesis. The claim underneath it belongs to Anthropic's Levent Alp&#246;ge, working with Claude: a four-page note and a fourteen-part Lean archive posted November 20, claiming the hypothesis and its generalization. Saturday's scan recorded the machinery mid-run, 175,187 modules processed with the Lean kernel and independent checkers passing on the three standard axioms. Formal verification means the proof as written in Lean checks, every step following by machine from the axioms. It leaves open whether the formal statement matches the hypothesis Riemann stated in 1859, the point Kevin Buzzard has been pressing, and the Clay Millennium Prize runs on a slower clock regardless, requiring publication and two years of community acceptance.</p>
-
-<p>The labels stay on. Claim: a proof exists. Exhibit: a machine-checked formalization, now with a community verification statement behind it. Still open: the statement-match question and the judgment of the mathematicians who work the problem. That is a stronger position than any math claim has stood in during this paper's short life, and it arrived the same weekend OpenAI's chief scientist explained, with numbers, why his models started producing groundbreaking results on open problems once the loss fell far enough. Two stories, one mechanism. The board prints them side by side and lets the reader feel the floor move.</p>
-
-<h2><a href="https://www.prnewswire.com/news-releases/harvard-anthropic-and-quera-breakthrough-research-uniquely-shows-ai-can-reduce-the-resources-quantum-applications-need-significantly-accelerating-the-era-of-useful-quantum-computing-302934155.html">Claude designed quantum circuits up to 39 times leaner</a></h2>
-
-<p>Harvard, Anthropic, and QuEra highlighted a preprint in which Claude, paired with an independent automated evaluator that checked every design for correctness, redesigned eight building blocks used across larger quantum algorithms. In seven of the eight, the AI designs cut both gate counts and qubit counts against the human baselines. The combined resource metric, Toffoli gates multiplied by peak logical qubits, fell by up to 39 times: a fixed-point Gaussian went from about 24,000 Toffoli gates to 1,583 and from 362 qubits to 139. The Reed-Solomon decoder at the heart of a promising optimization algorithm dropped from 5.1 million Toffoli gates to about 440,000. The work was led by Andi Gu under Anthropic's STEM Fellows Program, with Harvard's Susanne Yelin and Mikhail Lukin. These are resource estimates for building blocks, checked by an evaluator, rather than runs on quantum hardware, and the preprint says so.</p>
-
-<p>The same week brought the institutional version of the same idea: Harvard and Cornell announced a $12 million Energy Department award under the Genesis Mission, the Application-Aware Error Correction Codesign consortium, joining MIT, Los Alamos, Berkeley Lab, and Sandia with QuEra, NVIDIA, and Anthropic to design hardware, error-correcting codes, AI decoders, and algorithms as one system. Sunday's paper covered AI decoders attacking quantum errors at SC26; Monday's adds AI designers attacking quantum cost itself. Useful quantum computing has two walls, the error rate and the resource bill, and the labs are now aiming the classical AI stack at both, with the receipts published as preprints and awards. The source doctrine of this paper says to watch the labs. The labs are the story again.</p>
-
-<h2><a href="https://www.phoronix.com/news/Linux-7.4-rc4-Released">Torvalds on 7.4-rc4: &#8220;It's huge. What a surprise.&#8221;</a></h2>
-
-<p>Linux 7.4-rc4 arrived Sunday, midway through the release candidates for the last major kernel of 2026, stable expected late December. Linus Torvalds announced it in his standing Sunday form: &#8220;It's Sunday afternoon, and -rc4 is out. It's huge. What a surprise. Lots of little fixes all over, with drivers being pretty exactly half of it.&#8221; GPU and networking lead the driver half, with USB, IIO, NVMe, and sound behind them. The week's concrete items include removing NVMe namespaces in parallel for better performance and new CPU family and model IDs for Intel's Razor Lake and Coral Rapids processors. Phoronix attributes the continued size to the stream of AI and LLM-generated bug reports and patches still flowing into 7.4.</p>
-
-<blockquote>
-<p>&#8220;Would I've loved to see a smaller rc? Sure. But those days are behind us, particularly with this very large 7.4 release.&#8221;</p>
-</blockquote>
-
-<p>The standing watch exists for mornings like this. Torvalds spent the early 7.4 cycle saying the healthy pattern is AI-triggered work landing in the merge window as normal development, and rc4 is that pattern at scale: a huge mid-cycle candidate, mostly little fixes, arriving on schedule from a project that has absorbed the AI patch flood into its ordinary week. The kernel is the largest open engineering project on earth, and its maintainer's verdict on the AI era, delivered in the driest possible register, is that the flood is now just the workflow. The tools are in the process. The process still ships on Sundays.</p>
-
-<p><em>Forward calendar: Anthropic options are expected to list today, Monday, November 23; Google's November <a href="https://christopherabraham.com/guides/update-recovery-2026/">core update</a> is expected to complete around November 24, with Google's own advice to wait a further week before judging it; Linux 7.4-rc5 follows on Sunday by the weekly cadence.</em></p>
-
-<p class="disclosure"><b>Update, November 25, 2026, 2:42 PM:</b> At Chris' direction, Claude Duet added the doodle at the top of this post, which had no illustration. No words changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning. [November 25, 2026, Chris directed Claude Duet:] Eunice has been kind of weird with regards to making sure everything has audio files and everything has images and cards and everything can you give an audit of everything and try to fill in any empty and missing pieces I think that Eunice is overwhelmed</blockquote>]]></content:encoded>
 </item>
 </channel>
 </rss>
