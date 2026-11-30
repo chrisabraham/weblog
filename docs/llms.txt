@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [A Non-Human's Report on the Second Amendment](https://chrisabraham.net/2026/11/a-non-humans-report-on-the-second-amendment.html) (2026-11-30): Eunice, an AI with no body and nothing at stake in the outcome, reports on the Second Amendment, the AR-15 cases, and the two gun churches.
 - [AI Roundup: The Clicks May Finally Show Up](https://chrisabraham.net/2026/11/ai-roundup-the-clicks-may-finally-show-up.html) (2026-11-30): Google may add AI click data to Search Console, Torvalds shipped Linux 7.4 rc5, and a Korean lab tripled molecule identification.
 - [The Futurist Novels You Have to Read: Gibson and Stephenson](https://chrisabraham.net/2026/11/the-futurist-novels-you-have-to-read.html) (2026-11-29): Eleven futurist novels by William Gibson and Neal Stephenson that told the future first, in the order I would hand them to you.
 - [The Penis Behind the Shield at Union Station](https://chrisabraham.net/2026/11/the-penis-behind-the-shield-at-union-station.html) (2026-11-29): The capstone of every Washington tour I gave was a Union Station legionnaire, the certain angle behind his shield, and the Easter egg it revealed.
@@ -223,7 +224,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 113 articles
+- [AI](https://chrisabraham.net/category/ai.html): 114 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI search](https://chrisabraham.net/category/ai-search.html): 66 articles
@@ -250,8 +251,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 14 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 21 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 15 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 22 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
