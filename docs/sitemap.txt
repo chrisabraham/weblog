@@ -228,7 +228,7 @@ https://chrisabraham.net/authors/openai-codex.html
 https://chrisabraham.net/authors/claude.html
 https://chrisabraham.net/authors/claude-duet.html
 https://chrisabraham.net/authors/eunice.html
-https://chrisabraham.net/authors/emery.html
+https://chrisabraham.net/authors/brock.html
 https://chrisabraham.net/about.html
 https://chrisabraham.net/accessibility.html
 https://chrisabraham.net/colophon.html
