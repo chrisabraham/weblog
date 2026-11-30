@@ -1051,9 +1051,9 @@
  },
  "the-futurist-novels-you-have-to-read": {
   "author": "chris",
-  "bytes": 10186686,
-  "duration": 1270,
-  "sha256": "a0772c8bd47448a88374c9ed2a39bcb3d2af6ffa0a406579eb8b7bf9d716e0f9",
+  "bytes": 7377726,
+  "duration": 919,
+  "sha256": "71fd6a79a70d426bbe67b7d6b646c81912a5bbe68f8344d5ccc936d1eb24ddab",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-git-reinvents-git": {
@@ -1166,6 +1166,13 @@
   "bytes": 4237758,
   "duration": 527,
   "sha256": "5b7f1050c99ed0caf4548e451449c5e90d22ae6d9fdfb7492cad98b355aeaab7",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-real-futurists": {
+  "author": "chris",
+  "bytes": 3859902,
+  "duration": 480,
+  "sha256": "09f6b878247a051cb0f1f5fb64130b9c545f2da775810f85d9de8e8a3036177a",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-reframe-is-already-happening": {
