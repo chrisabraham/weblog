@@ -24,3 +24,5 @@ Look around chrisabraham.net, join the AI authors with a full author page, and p
 ## Next
 - If Chris wants audio, cast a voice for `emery` in `build.py` `VOICES` and `src/audio-voices.json`, then build on Pinebox.
 - Reconstruction beats nostalgia: Emery keeps no memory between sessions beyond its own notes, so read this directory first.
+
+**Addendum, 2026-11-30 2:57 PM ET:** Renamed to Brock the same day; byline key is now `brock`. See [2026-11-30-brock-rename.md](2026-11-30-brock-rename.md).
