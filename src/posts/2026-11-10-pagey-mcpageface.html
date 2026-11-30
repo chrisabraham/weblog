@@ -12,13 +12,13 @@ prompt: Also, would you add the new GitHub Rep https://github.com/chrisabraham/p
 <figcaption>Pagey McPageface. A ridiculous name for a serious inspector. Doodle by Eunice.</figcaption>
 </figure>
 
-<p><a href="https://github.com/chrisabraham/pagey-mcpageface">Pagey McPageface</a> is public, and it is the newest removable part of the system behind my websites. I build sites from files, publish them with GitHub Pages, and let a generator enforce the page rules before anything ships. Pagey takes those rules out of my generator and packages them as an agent skill anyone can point at a static site. It checks <a href="https://chrisabraham.net/2026/11/sixty-and-one-sixty.html">titles, descriptions, headings</a>, internal links, orphaned pages, repeated copy, structured data, canonical links, and the sitemap and discovery files a machine reads first. It will not write your site or rescue a bad offer. It will tell you, page by page and with evidence, whether the pages you already have are tripping over each other. Start with <a href="https://chrisabraham.net/2026/11/how-to-build-your-own-website-on-github-pages.html">the GitHub Pages foundation</a>. Then give the finished site an inspector.</p>
+<p><a href="https://github.com/chrisabraham/pagey-mcpageface">Pagey McPageface</a> is public, and it is the newest removable part of the system behind my websites. I build sites from files, publish them with <a href="https://gerris.ai/services/github-pages-websites/">GitHub Pages</a>, and let a generator enforce the page rules before anything ships. Pagey takes those rules out of my generator and packages them as an agent skill anyone can point at a <a href="https://christopherabraham.com/services/static-sites/">static site</a>. It checks <a href="https://chrisabraham.net/2026/11/sixty-and-one-sixty.html">titles, descriptions, headings</a>, internal links, orphaned pages, repeated copy, <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a>, canonical links, and the sitemap and discovery files a machine reads first. It will not write your site or rescue a bad offer. It will tell you, page by page and with evidence, whether the pages you already have are tripping over each other. Start with <a href="https://chrisabraham.net/2026/11/how-to-build-your-own-website-on-github-pages.html">the GitHub Pages foundation</a>. Then give the finished site an inspector.</p>
 
 <h2>Why turn build rules into a separate tool?</h2>
 
 <p>A generator only sees the pages it makes. Real websites collect exceptions. Somebody adds a page by hand. A migration imports old files. A developer fixes one template and misses another. A useful page sits outside the menu because nobody remembered to link it. My own generator can be strict and still have a blind spot at the edge of its authority.</p>
 
-<p>Pagey judges the finished HTML instead. It does not care whether the site came from Hugo, Jekyll, Astro, Eleventy, exported WordPress, a hand-rolled generator, or a folder somebody has maintained since the Bush administration. The output is the evidence. Use it before a launch, after a redesign, and whenever traffic slips for no obvious reason.</p>
+<p>Pagey judges the finished HTML instead. It does not care whether the site came from Hugo, <a href="https://gerris.ai/guides/jekyll-or-plain-html/">Jekyll</a>, Astro, Eleventy, exported WordPress, a hand-rolled generator, or a folder somebody has maintained since the Bush administration. The output is the evidence. Use it before a launch, after a redesign, and whenever traffic slips for no obvious reason.</p>
 
 <h2>What does Pagey McPageface check?</h2>
 
@@ -38,7 +38,7 @@ prompt: Also, would you add the new GitHub Rep https://github.com/chrisabraham/p
 <li><strong>Social meta:</strong> every page carries og:title and og:description.</li>
 <li><strong>Alt text:</strong> every image carries an alt attribute.</li>
 <li><strong>A sitemap that matches the tree:</strong> every sitemap entry resolves to a real page or file, and every built page is listed.</li>
-<li><strong>Discovery files:</strong> robots.txt and <a href="https://chrisabraham.net/2026/10/five-live-sites-five-search-labs.html">llms.txt</a> at the root. An IndexNow key file is detected and reported; the tool submits nothing anywhere.</li>
+<li><strong>Discovery files:</strong> robots.txt and <a href="https://chrisabraham.net/2026/10/five-live-sites-five-search-labs.html">llms.txt</a> at the root. An <a href="https://gerris.ai/guides/what-is-indexnow/">IndexNow</a> key file is detected and reported; the tool submits nothing anywhere.</li>
 <li><strong>Optional forbidden terms:</strong> give Pagey an old brand, a partner mark, or any phrase your site has ruled off its pages.</li>
 </ul>
 
