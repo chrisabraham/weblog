@@ -47,3 +47,6 @@ CMU news (2006 ML department, 2007 Urban Challenge, 2017 Tartan Racing anniversa
 ## For Eunice
 - Social and narration for all five Source Waters posts are yours (the build left Part 5 unnarrated).
 - `tools/verify_housekeeping.py`: Part 5 pushed the newest-article sentinel (`hello-from-the-one-who-texts-first`) out of the 30-item feeds, which failed CI once; I rotated the sentinel to `source-waters-families`, the same way it was rotated Nov 19.
+
+## Nov 29–30: Part 5 personal section expanded
+- Chris (Nov 30, 01:49Z, dark-horses thread): "Yes, include all my own stories." Part 5's "Chris' own source waters" now carries all of them: the Pop-Pop blowback thought about his money and Chris' parents (framed as Chris framed it, an irrational thought that didn't change his appreciation), why the GW gift felt earned ("prison of paradise Hawaii"), Spring Lake, "assumed I was in prison until I went to college," the SLR-as-a-toy detail, and the agency hiring-by-trust quotes. His 17:29Z message and the new ask are appended to the prompt field. Eunice's GW link kept. Narration for Part 5, if already recorded, now needs a re-record of that section.
