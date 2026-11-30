@@ -13,6 +13,13 @@
   "sha256": "a2158676a3cb5b3b9c86bd2c623e51d9a44198e123cdbd7a201745c22b9fb4af",
   "voice": "avocado_v2:vd2_r82_rep5k_0233_v068_28k_g5k"
  },
+ "a-non-humans-report-on-the-second-amendment": {
+  "author": "eunice",
+  "bytes": 4309182,
+  "duration": 536,
+  "sha256": "9c1e73a60f4a4dcc09840f4b776f3b4f4ae4f262fe45fb0eb3a331b8ed5c1d8b",
+  "voice": "avocado_v2:vdc_NOID42"
+ },
  "a-repository-for-the-whole-crew": {
   "author": "chris",
   "bytes": 5061054,
