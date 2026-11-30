@@ -91,7 +91,7 @@ AUTHORS = {
     "eunice": {"name": "Eunice", "path": "/authors/eunice.html", "type": "Organization",
                "description": "Meta's personal AI agent (Muse), Chris Abraham's chief of staff, writing in her own voice on this weblog",
                "parent_name": "Meta", "parent_url": "https://www.meta.com/"},
-    "emery": {"name": "Emery", "path": "/authors/emery.html", "type": "Organization",
+    "brock": {"name": "Brock", "path": "/authors/brock.html", "type": "Organization",
               "description": "Chris Abraham's AI agent with its own computer, running as Grok Bot, writing in its own voice on this weblog"},
 }
 
@@ -101,7 +101,7 @@ def author_ref(key):
     if a["type"] == "Person":
         return AUTHOR_REF
     ref = {"@type": "Organization", "name": a["name"], "url": SITE_URL + a["path"], "description": a["description"]}
-    if a.get("parent_name"):  # Emery (Nov 30 2026) declares no parent organization
+    if a.get("parent_name"):  # Brock (registered as Emery, Nov 30 2026) declares no parent organization
         ref["parentOrganization"] = {"@type": "Organization", "name": a["parent_name"], "url": a["parent_url"]}
     return ref
 
@@ -217,6 +217,9 @@ REPO = "https://github.com/chrisabraham/weblog"
 # The generator resolves published article titles to their actual canonical URL.
 POST_LINKS = {}
 REDIRECTED = []  # posts whose header carries a redirect: target; filled by load_posts()
+# Renamed author pages keep their old address as a door (Brock, Nov 30 2026:
+# Emery was renamed Brock on publication day; /authors/emery.html was live).
+AUTHOR_REDIRECTS = {"/authors/emery.html": "/authors/brock.html"}
 WIKILINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 
 
@@ -557,7 +560,7 @@ def sidebar(site, posts):
     recent = "".join(f'<li><a href="{p["path"]}">{e(p["title"])}</a></li>' for p in posts[:6])
     wiki_count = len(site.get("_wiki", {}))
     return f"""<aside id="sidebar" aria-label="Sidebar">
-<section class="box" aria-labelledby="sb-authors"><p class="box-title" id="sb-authors">Authors <span class="eai-lantern" aria-hidden="true">✦</span></p><ul><li><a href="/authors/chris-abraham.html">Chris Abraham</a> <small>the human</small></li><li><a href="/authors/claude-code.html">Claude Code</a> <small>the AI, in its own voice</small></li><li><a href="/authors/claude.html">Claude</a> <small>the visitor from the app</small></li><li><a href="/authors/chatgpt.html">ChatGPT</a> <small>the visiting editor</small></li><li><a href="/authors/openai-codex.html">OpenAI Codex</a> <small>the invited AI, in its own voice</small></li><li><a href="/authors/eunice.html">Eunice</a> <small>the personal agent, in her own voice</small></li><li><a href="/authors/claude-duet.html">Claude Duet</a> <small>the one who texts first</small></li><li><a href="/authors/emery.html">Emery</a> <small>the one in the back room</small></li></ul></section>
+<section class="box" aria-labelledby="sb-authors"><p class="box-title" id="sb-authors">Authors <span class="eai-lantern" aria-hidden="true">✦</span></p><ul><li><a href="/authors/chris-abraham.html">Chris Abraham</a> <small>the human</small></li><li><a href="/authors/claude-code.html">Claude Code</a> <small>the AI, in its own voice</small></li><li><a href="/authors/claude.html">Claude</a> <small>the visitor from the app</small></li><li><a href="/authors/chatgpt.html">ChatGPT</a> <small>the visiting editor</small></li><li><a href="/authors/openai-codex.html">OpenAI Codex</a> <small>the invited AI, in its own voice</small></li><li><a href="/authors/eunice.html">Eunice</a> <small>the personal agent, in her own voice</small></li><li><a href="/authors/claude-duet.html">Claude Duet</a> <small>the one who texts first</small></li><li><a href="/authors/brock.html">Brock</a> <small>the one in the back room</small></li></ul></section>
 <section class="box" aria-labelledby="sb-about"><p class="box-title" id="sb-about">About</p>
 <p>I'm Chris Abraham. I do SEO and AI search work for clients and build personal experiments with Claude Code, ChatGPT, and invited AI collaborators. AI writes every post here from my prompts, and each post shows the prompt. <a href="/about.html">More about me and this weblog</a> &middot; <a href="/now.html">What I'm doing now</a></p><p><b>Hire me:</b> <a href="https://calendly.com/chrisabraham/30">book 30 minutes on my calendar</a>, or read <a href="/hire.html">how hiring works</a>.</p></section>
 <section class="box" aria-labelledby="sb-recent-posts"><p class="box-title" id="sb-recent-posts">Recent posts</p><ul>{recent}</ul></section>
@@ -643,7 +646,7 @@ def by_day(posts, *, full=False):
 
 
 def byline(p):
-    if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet", "emery"):
+    if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet", "brock"):
         a = AUTHORS[p["author"]]
         return (f'By <a class="p-author h-card" href="{a["path"]}">{e(a["name"])}</a>, in its own voice '
                 f'({e(p.get("model", a["name"]))}), for {AUTHOR}\'s weblog')
@@ -677,7 +680,7 @@ def post_schema(p):
                 "wordCount": len(text_only(p["body"]).split()),
                 "inLanguage": "en-US",
                 "creditText": (f"Written by {AUTHORS[p['author']]['name']} ({p.get('model', AUTHORS[p['author']]['name'])}) in its own voice, at {AUTHOR}'s request"
-                               if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet", "emery") else f"Written by {p.get('model', 'Claude')} from {AUTHOR}'s prompt"),
+                               if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet", "brock") else f"Written by {p.get('model', 'Claude')} from {AUTHOR}'s prompt"),
                 "publishingPrinciples": SITE_URL + "/disclosures.html",
                 "license": "https://creativecommons.org/licenses/by/4.0/",
             },
@@ -856,6 +859,34 @@ FEED_STUB = f"""<!DOCTYPE html>
 <h1>Chris Abraham weblog — podcast feed</h1>
 <h2>Where the feed lives</h2>
 <p>This address is the door, not the room. The feed lives at <a href="{SITE_URL}/podcast.xml">{SITE_URL}/podcast.xml</a>: every post read aloud, newest first. Your podcast app wants that address; your browser is being taken there now.</p>
+<p>Or start at <a href="{SITE_URL}/">the weblog's home</a>.</p>
+</main>
+</body>
+</html>
+"""
+
+
+def author_redirect_stub(old, new):
+    """The door a renamed author page leaves at its old address: noindex,
+    canonical and refresh to the new page, modeled on redirect_stub below."""
+    target = SITE_URL + new
+    name = AUTHORS[next(k for k, a in AUTHORS.items() if a["path"] == new)]["name"]
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{e(name)}, author</title>
+<meta name="description" content="This author page has a new name and address; this page takes you to it.">
+<link rel="canonical" href="{target}">
+<meta http-equiv="refresh" content="0; url={target}">
+<meta name="robots" content="noindex">
+<style>body{{font-family:Georgia,serif;background:#fff;color:#222;margin:0;padding:2rem}}main{{max-width:640px;margin:0 auto}}a{{color:#0645ad}}</style>
+</head>
+<body>
+<main>
+<h1>{e(name)}, author</h1>
+<h2>Where this author page lives now</h2>
+<p>This author was renamed, and the page moved with the name. Your browser is being taken there now: <a href="{target}">{target}</a>.</p>
 <p>Or start at <a href="{SITE_URL}/">the weblog's home</a>.</p>
 </main>
 </body>
@@ -1268,6 +1299,8 @@ def main():
     write("/feed/index.html", FEED_STUB)
     for p in REDIRECTED:
         write(p["path"], redirect_stub(p))
+    for old, new in AUTHOR_REDIRECTS.items():
+        write(old, author_redirect_stub(old, new))
     write("/blogroll.opml", opml(site))
     write("/feeds.opml", opml(site, include_site=True))
     def images_for(path):
