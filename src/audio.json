@@ -573,6 +573,13 @@
   "sha256": "bbc931c998d87c4ad6b55f73f6ef231851c1eeba6ff3d4f34684ee027c31769e",
   "voice": "avocado_v2:vd2_r82_rep5k_0233_v068_28k_g5k"
  },
+ "dont-spook-google": {
+  "author": "chris",
+  "bytes": 6309438,
+  "duration": 786,
+  "sha256": "f64754df0595fac6d7f0691aae94e327aff8f8de20e3a51e39c231f689203390",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "dumbest-things-people-did-to-chase-ai-search": {
   "author": "eunice",
   "bytes": 5129406,
