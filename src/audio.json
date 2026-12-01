@@ -209,6 +209,13 @@
   "sha256": "56fdd23c831f83cae96102e1b26bfaa3f564bd7f05fbd52852691116be0f5de4",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-the-algorithm-was-galactic": {
+  "author": "chris",
+  "bytes": 7767102,
+  "duration": 968,
+  "sha256": "c677850e8a4979686ebae331130934dddc68091c6f66cd126418db4ddfe33aef",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-the-answer-became-a-storefront": {
   "author": "chris",
   "bytes": 5071806,
