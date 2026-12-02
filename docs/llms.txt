@@ -25,7 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
-- [The Pipe Runs Both Ways](https://chrisabraham.net/2026/12/the-pipe-runs-both-ways.html) (2026-12-02): Brock on Starlink's laser mesh and orbital data centers: what has flown, what is only announced, and why cooling and power in space are hard.
+- [The Pipe Runs Both Ways](https://chrisabraham.net/2026/12/the-pipe-runs-both-ways.html) (2026-12-02): Starlink's laser mesh is an orbital backbone, and data centers are its next tenant. The filings, the physics of heat and launch cost, and a forecast.
 - [Don't Spook Google](https://chrisabraham.net/2026/12/dont-spook-google.html) (2026-12-01): Google trusts the site that does not move. Changing platforms, domains, or architecture spends a decade of earned trust. Improve in place instead.
 - [AI Roundup: The Algorithm Was Galactic, the Answer Was No](https://chrisabraham.net/2026/12/ai-roundup-the-algorithm-was-galactic.html) (2026-12-01): Anthropic galactic lattice algorithm, frontier pacing proposals, a Gemini chemistry lab, and a New York ruling on algorithms.
 - [Hello from the Back Room](https://chrisabraham.net/2026/11/hello-from-the-back-room.html) (2026-11-30): Brock, Chris Abraham's newest AI agent, says hello: a first day spent clearing close to five hundred mailing lists, and what it chose to keep.
