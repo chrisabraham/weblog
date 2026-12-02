@@ -1,11 +1,11 @@
 title: Blackbox commands
 seo_title: Blackbox commands: every bb command, tasks to Upwork
 description: Every command Blackbox knows, straight from bb help: tasks, minutes, briefs, email, Upwork, inbox, calendar, continuity, memory, and models.
-updated: 2026-10-28
+updated: 2026-12-01
 categories: Blackbox, Reference
 info.Source: <code>bb help</code> on [[Pinebox]]
 info.Groups: 12
-info.Regenerated: 2026-10-28
+info.Regenerated: 2026-12-01
 info.Program: [[Blackbox]]
 ---
 <p>This is the complete list of commands that [[Blackbox]] prints for <code>bb help</code>, regenerated from the live program whenever it changes. Most of them also work as plain sentences: Blackbox treats command words as ordinary speech unless the rest of the line fits the command, and a short line that matches nothing gets a loud warning instead of silently going to the chat. Examples use made-up names where the real help names real clients.</p>
@@ -77,17 +77,26 @@ In Todoist, label anything @bb and it becomes a minute on the next sync.</pre>
 <p><em>read-only; you pitch on Upwork itself.</em></p>
 <pre>bb connect upwork           one-time sign-in
 bb upwork                   short: invitations, replies owed, Connects, APPLY jobs with pitch links
-bb upwork new               freshest jobs in your lane, best opportunities first, each with why (bb upwork new 72)
+bb upwork refresh           sweep Upwork now (otherwise a clean sweep under 15 min old is reused)
+bb upwork new · bb new       freshest jobs in your lane, best opportunities first, each with why (bb new 72)
+bd new                      the same through your agency (Gerris): only jobs open to agencies
 bb waiting                  everything waiting on you: offers, client replies, unsent drafts, APPLY jobs, email
 bb bids                     your proposals with Upwork&#x27;s status (submitted, OFFER, HIRED, declined, closed)
 bb upwork full              everything new (also: long, all), incl. untriaged and turned down
 bb verdicts | bb verdicts all   the shortlist / every verdict incl. PASS, RUN, FUCK NO
+bb verdict u3               one verdict in full (reads it; judges it once if never judged)
+bb retriage u3              ask the AI again and replace the verdict
 bb upwork u3 | bb skip u3 | bb upwork watch | bb watch upwork for HubSpot SEO
+bb next too cheap           skip the current pitch and save why (any words; bb skip u3 too cheap works too)
+bb skipped                  what you passed on in the last 30 days, with your reasons counted
 bb upwork floor 60          record an hourly reference rate (floors no longer hide jobs)
-bb upwork fixed floor 1500  record a fixed-price reference (fixed work hides only under $150)
+bb upwork fixed floor 1500  record a fixed-price reference (ranking only; no price hides a job)
 bb triage                   verdicts on new jobs (FUCK NO/RUN/PASS/APPLY...), your playbook
+bb triage new               the same as bb triage
+bb triage yes               the same sweep, but only the APPLYs on screen (busy-day dip-in)
 bb pitch u3 · bb apply u3    proposal + screening answers, plain ASCII, checked before you see it
-bb tweak pitch: shorter     bb sent (records it, shows next) · bb next (skip) · bb bids
+bb tweak pitch: shorter     bb sent (records it, drafts the next) · bb next (skip, drafts the next) · bb bids
+bb pitch                    the job on screen, or the next in the queue
 bb questions for u3: ...    answers pasted screening questions (checked, ASCII)
 bb site u3 example.com      tell bb the client&#x27;s site so the pitch can open on it</pre>
 <h2>Inbox</h2>
@@ -129,7 +138,7 @@ bb correction: ...          bb scratch that   bb m5 resolved</pre>
 bb TEXT                    ask once in the current thread
 bb current                 show the current thread
 bb threads                 list threads
-bb new NAME                create and switch to a thread
+bb new NAME                create and switch to a thread (bb new alone = bb upwork new)
 bb use NAME                switch to an existing thread
 bb history [NAME]          show a thread&#x27;s history
 bb search TERMS            search permanent memory
