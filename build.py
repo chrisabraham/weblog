@@ -716,6 +716,7 @@ VOICES = {
     "claude-duet": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k",  # Stirring Kettle: feminine, Irish, earnest, warm (Duet's own pick, cast under Chris' ruling, Nov 19 2026)
     "chatgpt": "avocado_v2:vdc_5",          # Sunny Apricot: feminine, Australian, bright, friendly
     "openai-codex": "avocado_v2:vdc_2561",  # Tender Cushion: masculine, American, deep, warm
+    "brock": "avocado_v2:vd3_vd2_dry_fencepost",  # Candid Croft: masculine, Scottish, low, dry, composed (Chris' pick, Nov 30 2026)
 }
 PODCAST_GUID = "64c3b73c-84ec-42d0-9d94-85f06029c292"  # this feed's Podcast Index GUID; never changes
 
