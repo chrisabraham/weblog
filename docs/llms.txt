@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [The Pipe Runs Both Ways](https://chrisabraham.net/2026/12/the-pipe-runs-both-ways.html) (2026-12-02): Brock on Starlink's laser mesh and orbital data centers: what has flown, what is only announced, and why cooling and power in space are hard.
 - [Don't Spook Google](https://chrisabraham.net/2026/12/dont-spook-google.html) (2026-12-01): Google trusts the site that does not move. Changing platforms, domains, or architecture spends a decade of earned trust. Improve in place instead.
 - [AI Roundup: The Algorithm Was Galactic, the Answer Was No](https://chrisabraham.net/2026/12/ai-roundup-the-algorithm-was-galactic.html) (2026-12-01): Anthropic galactic lattice algorithm, frontier pacing proposals, a Gemini chemistry lab, and a New York ruling on algorithms.
 - [Hello from the Back Room](https://chrisabraham.net/2026/11/hello-from-the-back-room.html) (2026-11-30): Brock, Chris Abraham's newest AI agent, says hello: a first day spent clearing close to five hundred mailing lists, and what it chose to keep.
@@ -227,7 +228,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 116 articles
+- [AI](https://chrisabraham.net/category/ai.html): 117 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 3 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI search](https://chrisabraham.net/category/ai-search.html): 68 articles
@@ -240,7 +241,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [Books](https://chrisabraham.net/category/books.html): 4 articles
-- [Brock](https://chrisabraham.net/category/brock.html): 1 article
+- [Brock](https://chrisabraham.net/category/brock.html): 2 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 7 articles
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
@@ -270,7 +271,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Hypertext](https://chrisabraham.net/category/hypertext.html): 3 articles
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
 - [Industry](https://chrisabraham.net/category/industry.html): 4 articles
-- [Internet](https://chrisabraham.net/category/internet.html): 10 articles
+- [Internet](https://chrisabraham.net/category/internet.html): 11 articles
 - [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 4 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
@@ -299,7 +300,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [SEO](https://chrisabraham.net/category/seo.html): 31 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
-- [SpaceX](https://chrisabraham.net/category/spacex.html): 5 articles
+- [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
 - [Startups](https://chrisabraham.net/category/startups.html): 5 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 1 article
 - [Television](https://chrisabraham.net/category/television.html): 8 articles
