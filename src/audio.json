@@ -202,6 +202,13 @@
   "sha256": "56e00be3ea9ffbd3a7b3b020f3bde7831b64a35743184a1f2ee1113d11b3a35d",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-the-agents-learned-to-browse": {
+  "author": "chris",
+  "bytes": 7203390,
+  "duration": null,
+  "sha256": "0880729d48b7c4cd9a1cc13f7094996681be06a5ee08cdbadca74eacc8145ef6",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-the-agents-left-the-lab": {
   "author": "chris",
   "bytes": 15484350,
