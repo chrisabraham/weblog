@@ -12,14 +12,14 @@
    "status": "active",
    "started": "October 2026",
    "url": "https://github.com/chrisabraham/adjutant",
-   "about": "A public, de-personalized spin-off of Blackbox: the patterns written up so other people can read the code and take what's useful. Started October 18, 2026, ahead of schedule: the Blackbox code is being scrubbed of names, clients, and data for the public release."
+   "about": "A public, de-personalized spin-off of Blackbox: the same engine rewritten clean, with its patterns and the lessons behind them written up so other people can read the code and take what's useful. Version 0.1.0 shipped October 24, 2026. Each round of Blackbox lessons comes across after it, most recently on December 2: keyboard slips that run as the command you meant, retries when Todoist has a passing outage, and 33 lessons from daily use. MIT, as is."
   },
   {
    "name": "Oversoul",
    "status": "active",
    "started": "October 2026",
    "url": "https://github.com/chrisabraham/oversoul",
-   "about": "Oversoul began as my own setup: one shared memory in plain Markdown that all my AI agents read and write, so none of them forgets, duplicates, or contradicts another. I stripped out everything personal to me and offer it up as a template—clone it and run your own crew on it, or just study it as a source for your own fork. The working rules fit in one breath: fetch first, look, then push, and on conflict, stop. Free under CC BY 4.0: steal it."
+   "about": "Oversoul began as my own setup: one shared memory in plain Markdown that all my AI agents read and write, so none of them forgets, duplicates, or contradicts another. I stripped out everything personal to me and offer it up as a template—clone it and run your own crew on it, or just study it as a source for your own fork. The working rules fit in one breath: fetch first, look, then push, and on conflict, stop. Free under CC BY 4.0: steal it. Version 2.0, December 2, 2026, brings back six weeks of running the original with four agents: a sample house filled with invented people, a small checker that runs on every push, one intake lane per agent, and a weekly roundup that marks every deliverable live or not live."
   },
   {
    "name": "This weblog",

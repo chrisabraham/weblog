@@ -419,7 +419,7 @@ h1.post-title { font-size: 1.8rem; }
 .listen { font-style: italic; margin: 1em 0 0.25em; }
 audio.player { display: block; width: 100%; max-width: 34em; margin: 0.25em 0 1em; }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Adjutant","description":"Adjutant is the public, open-source version of Blackbox, names, clients, and data removed, meant to be read and borrowed.","url":"https://chrisabraham.net/wiki/adjutant.html","dateModified":"2026-10-18","author":{"@type":"Person","@id":"https://chrisabraham.net/about.html#chris","name":"Chris Abraham","url":"https://chrisabraham.net/about.html"},"isPartOf":{"@type":"CollectionPage","name":"Chris Abraham wiki","url":"https://chrisabraham.net/wiki/"},"about":[{"@type":"Thing","name":"Blackbox"},{"@type":"Thing","name":"Projects"}],"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chrisabraham.net/"},{"@type":"ListItem","position":2,"name":"Wiki","item":"https://chrisabraham.net/wiki/"},{"@type":"ListItem","position":3,"name":"Adjutant","item":"https://chrisabraham.net/wiki/adjutant.html"}]},"image":{"@type":"ImageObject","url":"https://chrisabraham.net/cards/wiki-adjutant.png","width":1200,"height":630}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Adjutant","description":"Adjutant is the public, open-source version of Blackbox, names, clients, and data removed, meant to be read and borrowed.","url":"https://chrisabraham.net/wiki/adjutant.html","dateModified":"2026-12-02","author":{"@type":"Person","@id":"https://chrisabraham.net/about.html#chris","name":"Chris Abraham","url":"https://chrisabraham.net/about.html"},"isPartOf":{"@type":"CollectionPage","name":"Chris Abraham wiki","url":"https://chrisabraham.net/wiki/"},"about":[{"@type":"Thing","name":"Blackbox"},{"@type":"Thing","name":"Projects"}],"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chrisabraham.net/"},{"@type":"ListItem","position":2,"name":"Wiki","item":"https://chrisabraham.net/wiki/"},{"@type":"ListItem","position":3,"name":"Adjutant","item":"https://chrisabraham.net/wiki/adjutant.html"}]},"image":{"@type":"ImageObject","url":"https://chrisabraham.net/cards/wiki-adjutant.png","width":1200,"height":630}}</script>
 <script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": ["/*.txt", "/*.xml", "/*.opml"]}}]}, "eagerness": "moderate"}]}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7310228388890295" crossorigin="anonymous"></script>
 <meta name="google-adsense-account" content="ca-pub-7310228388890295">
@@ -474,15 +474,11 @@ audio.player { display: block; width: 100%; max-width: 34em; margin: 0.25em 0 1e
 <nav class="wiki-tabs" aria-label="Page tools"><span class="sel" aria-current="page">Article</span><a href="https://github.com/chrisabraham/weblog/blob/main/src/wiki/adjutant.html">View source</a><a href="https://github.com/chrisabraham/weblog/commits/main/src/wiki/adjutant.html">History</a></nav>
 <h1 class="wiki-title">Adjutant</h1>
 <p class="wiki-from">From the <a href="/wiki/">Chris Abraham wiki</a></p>
-<div class="wiki-body post-body"><table class="infobox"><caption>Adjutant</caption><tr><th scope="row">Status</th><td>Release in progress, started October 18, 2026</td></tr><tr><th scope="row">Based on</th><td><a href="/wiki/blackbox.html" class="wikilink">Blackbox</a></td></tr><tr><th scope="row">License</th><td>MIT, as is</td></tr><tr><th scope="row">Name</th><td>Adjutant, coined by an AI and adopted on sight; earlier candidates were Minutes, Aide, Secretary</td></tr></table>
-<p><b>Adjutant</b> is the public spin-off of <a href="/wiki/blackbox.html" class="wikilink">Blackbox</a>, agreed on October 1, 2026. It was going to wait until Blackbox had a few more weeks of real use; instead the release began on October 18, with the Blackbox code being scrubbed of names, clients, and data for a public repository. Even the name wasn't Chris': one of the chatbots coined Adjutant and he adopted it on sight. The pitch is a command-line chief of staff for people whose memory doesn't hold on to things, built quickly with Claude Code and meant to be read and borrowed. Chris thinks of it as show-and-tell, an example rather than a product: no roadmap, no support promises.</p>
-<h2 id="plan">Plan</h2>
-<ul>
-<li>A separate public repository with fresh history, so nothing private comes along.</li>
-<li>The same engine as Blackbox, with Chris' name, clients, data, prompt, and server details moved into private configuration first.</li>
-<li>A demo that runs with no accounts or keys, using the fakes the test suite already has.</li>
-<li>A release script that refuses to publish if it finds client names, personal paths, or secrets.</li>
-</ul>
+<div class="wiki-body post-body"><table class="infobox"><caption>Adjutant</caption><tr><th scope="row">Status</th><td>Released; version 0.1.0 on October 24, 2026, lessons synced from Blackbox since</td></tr><tr><th scope="row">Based on</th><td><a href="/wiki/blackbox.html" class="wikilink">Blackbox</a></td></tr><tr><th scope="row">Repository</th><td><a href="https://github.com/chrisabraham/adjutant">github.com/chrisabraham/adjutant</a></td></tr><tr><th scope="row">License</th><td>MIT, as is</td></tr><tr><th scope="row">Name</th><td>Adjutant, coined by an AI and adopted on sight; earlier candidates were Minutes, Aide, Secretary</td></tr></table>
+<p><b>Adjutant</b> is the public spin-off of <a href="/wiki/blackbox.html" class="wikilink">Blackbox</a>, agreed on October 1, 2026, announced on October 18, and released as version 0.1.0 on October 24. It is a command-line chief of staff for people whose memory doesn't hold on to things: tasks through Todoist with short permanent numbers, minutes taken from plain sentences, morning and night briefs, and a "what am I forgetting" audit. Even the name wasn't Chris': one of the chatbots coined Adjutant and he adopted it on sight. He thinks of it as show-and-tell, an example rather than a product, with no roadmap and no support promises.</p>
+<p>The plan was to publish Blackbox with the names removed. A first pass found client names in test fixtures and real prices in examples, so Adjutant became a clean rewrite of the engine instead, about 1,600 lines of standard-library Python, and every release has to pass a check against a private list of names that must never appear. The tests run the real command against fake services in a throwaway home folder, and they run on GitHub with every push.</p>
+<h2 id="how-it-keeps-up-with-blackbox">How it keeps up with Blackbox</h2>
+<p>Blackbox keeps changing with daily use, and every few weeks its lessons come across. Each one is written up as a short story with the rule it produced, and any code change that applies to Adjutant itself comes with it. The rounds so far landed on November 9, November 16, and December 2, 2026; the last brought keyboard slips that run as the command you meant ("todayy" reads as "today" without calling a model), retries when Todoist has a passing outage, and eleven new lessons, for 33 in all. The lessons live in the repository's <a href="https://github.com/chrisabraham/adjutant/blob/main/docs/lessons.md">docs/lessons.md</a>.</p>
 <h2 id="the-patterns">The patterns</h2>
 <ol>
 <li>An outside authority (Todoist) plus a local append-only history.</li>
@@ -490,16 +486,17 @@ audio.player { display: block; width: 100%; max-width: 34em; margin: 0.25em 0 1e
 <li>Minutes as data, with supersede and strike instead of delete.</li>
 <li>Briefs: gather a packet, make one model call, store the result.</li>
 <li>"What am I forgetting," with snoozes that remember why.</li>
-<li>Outside actions only on a human yes, with the email client as the send button.</li>
+<li>Outside actions only on a human yes.</li>
 <li>A model per job, with fallbacks and a cost ledger.</li>
 <li>Tests that run the real CLI against fakes in a throwaway home folder.</li>
 <li>An encrypted nightly backup with a tested restore.</li>
 <li>Secrets and data that cannot reach git.</li>
 </ol>
+<p>Its companion is <a href="https://github.com/chrisabraham/oversoul">Oversoul</a>, the shared-memory template for a crew of AI agents; <code>adj who is</code> reads a profile from an Oversoul folder.</p>
 </div>
 <p class="wiki-cats">Categories: Blackbox &middot; Projects</p>
 <section class="wiki-backlinks"><h2>What links here</h2><ul><li><a href="/wiki/blackbox.html">Blackbox</a></li></ul></section>
-<p class="wiki-edited">This page was last edited on October 18, 2026. AI writes and edits the wiki from Chris' prompts; the <a href="https://github.com/chrisabraham/weblog/commits/main/src/wiki/adjutant.html">history</a> shows every change.</p>
+<p class="wiki-edited">This page was last edited on December 2, 2026. AI writes and edits the wiki from Chris' prompts; the <a href="https://github.com/chrisabraham/weblog/commits/main/src/wiki/adjutant.html">history</a> shows every change.</p>
 </div>
 </main>
 <aside id="sidebar" aria-label="Sidebar">
