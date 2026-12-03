@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: The Agents Learned to Browse, the Clicks Got Counted](https://chrisabraham.net/2026/12/ai-roundup-the-agents-learned-to-browse.html) (2026-12-03): Ai2's open web agent, Gemini 4 Live at 0.39 seconds, Quantinuum's GPU-corrected quantum gate, an Anthropic wellbeing null, and the first AI click numbers.
 - [The Pipe Runs Both Ways](https://chrisabraham.net/2026/12/the-pipe-runs-both-ways.html) (2026-12-02): Starlink's laser mesh is an orbital backbone, and data centers are its next tenant. The filings, the physics of heat and launch cost, and a forecast.
 - [Don't Spook Google](https://chrisabraham.net/2026/12/dont-spook-google.html) (2026-12-01): Google trusts the site that does not move. Changing platforms, domains, or architecture spends a decade of earned trust. Improve in place instead.
 - [AI Roundup: The Algorithm Was Galactic, the Answer Was No](https://chrisabraham.net/2026/12/ai-roundup-the-algorithm-was-galactic.html) (2026-12-01): Anthropic galactic lattice algorithm, frontier pacing proposals, a Gemini chemistry lab, and a New York ruling on algorithms.
@@ -228,10 +229,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 117 articles
+- [AI](https://chrisabraham.net/category/ai.html): 118 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 3 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 68 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 69 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 1 article
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -290,11 +291,12 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
-- [science](https://chrisabraham.net/category/science.html): 1 article
+- [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 31 articles
