@@ -90,6 +90,13 @@
   "sha256": "7ae06417ba9e15f6fa4213c7e68ba5d19157b1cf736619d3c878233335ae77dc",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-best-of-the-week-counted-not-claimed": {
+  "author": "chris",
+  "bytes": 11336190,
+  "duration": 1414,
+  "sha256": "f4335c9d47fe973f2eb31ac7d49134aa8da67a635b641e7927846f689e127bde",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-best-of-the-week-machines-proposed-humans-checked": {
   "author": "chris",
   "bytes": 10580862,
