@@ -391,6 +391,13 @@
   "sha256": "b36a8bb17a7462e1307ea6bc783018dcb264f877613a7076b59d98c6171240a5",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-search-roundup-google-counts-the-click": {
+  "author": "chris",
+  "bytes": 10632702,
+  "duration": 663,
+  "sha256": "5d9075aec54f03a7f69a44631becf42801a1c4143735709970676245d22be716",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-search-roundup-the-citation-week": {
   "author": "chris",
   "bytes": 4452030,
