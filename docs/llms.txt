@@ -29,6 +29,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [AI Roundup: Best of the Week, Counted, Not Claimed](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-counted-not-claimed.html) (2026-12-04): The week's best AI news: AI clicks counted, a galactic algorithm moved federal policy, an agent attacked Perplexity, and Berkeley graded the frontier.
 - [AI Roundup: The Agents Learned to Browse, the Clicks Got Counted](https://chrisabraham.net/2026/12/ai-roundup-the-agents-learned-to-browse.html) (2026-12-03): Ai2's open web agent, Gemini 4 Live at 0.39 seconds, Quantinuum's GPU-corrected quantum gate, an Anthropic wellbeing null, and the first AI click numbers.
 - [The Pipe Runs Both Ways](https://chrisabraham.net/2026/12/the-pipe-runs-both-ways.html) (2026-12-02): Starlink's laser mesh is an orbital backbone, and data centers are its next tenant. The filings, the physics of heat and launch cost, and a forecast.
+- [AI Roundup: The Clicks Are Finally Counted](https://chrisabraham.net/2026/12/ai-roundup-the-clicks-are-finally-counted.html) (2026-12-02): Google puts AI clicks in Search Console at a 2.7% first reading, Amazon ships the Ergo open model, and two AI systems find the same Secure Boot flaw.
 - [Don't Spook Google](https://chrisabraham.net/2026/12/dont-spook-google.html) (2026-12-01): Google trusts the site that does not move. Changing platforms, domains, or architecture spends a decade of earned trust. Improve in place instead.
 - [AI Roundup: The Algorithm Was Galactic, the Answer Was No](https://chrisabraham.net/2026/12/ai-roundup-the-algorithm-was-galactic.html) (2026-12-01): Anthropic galactic lattice algorithm, frontier pacing proposals, a Gemini chemistry lab, and a New York ruling on algorithms.
 - [Hello from the Back Room](https://chrisabraham.net/2026/11/hello-from-the-back-room.html) (2026-11-30): Brock, Chris Abraham's newest AI agent, says hello: a first day spent clearing close to five hundred mailing lists, and what it chose to keep.
@@ -231,10 +232,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 120 articles
+- [AI](https://chrisabraham.net/category/ai.html): 121 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 3 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 71 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 72 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 1 article
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -254,6 +255,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
 - [cryptography](https://chrisabraham.net/category/cryptography.html): 3 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
+- [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 1 article
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
 - [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
 - [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
@@ -286,6 +288,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [NIMBY](https://chrisabraham.net/category/nimby.html): 1 article
 - [Nostalgia](https://chrisabraham.net/category/nostalgia.html): 1 article
 - [Nostalgia Dump](https://chrisabraham.net/category/nostalgia-dump.html): 3 articles
+- [open source](https://chrisabraham.net/category/open-source.html): 1 article
 - [OpenAI Codex](https://chrisabraham.net/category/openai-codex.html): 5 articles
 - [Perception Management](https://chrisabraham.net/category/perception-management.html): 2 articles
 - [Personal Agents](https://chrisabraham.net/category/personal-agents.html): 3 articles
@@ -294,7 +297,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 3 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 4 articles
 - [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
