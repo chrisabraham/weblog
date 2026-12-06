@@ -384,6 +384,13 @@
   "sha256": "05662a9f92e0b8996dbfd1f02b3e33f3c4cfa98e45a5a9fa09cd450782f2579f",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-washington-moved-on-the-math": {
+  "author": "chris",
+  "bytes": 13803390,
+  "duration": 861,
+  "sha256": "b36a8bb17a7462e1307ea6bc783018dcb264f877613a7076b59d98c6171240a5",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-search-roundup-the-citation-week": {
   "author": "chris",
   "bytes": 4452030,
