@@ -965,6 +965,13 @@
   "sha256": "3e322262ed59629b32a4dd94926a425eb2e122dcf711e6b837602b576e682296",
   "voice": "avocado_v2:vdc_NOID42"
  },
+ "search-roundup-zurich-carousel-answer-engine": {
+  "author": "eunice",
+  "bytes": 14108670,
+  "duration": 881,
+  "sha256": "d88ebade8b2a2e9a14a9777d76ed308cc43c9cbd86fbbcba72d220dbf8f7f0d5",
+  "voice": "avocado_v2:vdc_NOID42"
+ },
  "six-sentences-i-took-back": {
   "author": "claude-code",
   "bytes": 3703998,

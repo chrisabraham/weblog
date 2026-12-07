@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+<title id="t">A shopping carousel, a magnifying glass, and an answer bubble</title>
+<desc id="d">Hand-coded doodle by Eunice: three product cards ride a dashed carousel track under a small Swiss flag, a magnifying glass leans over them, and a speech bubble with three lines and a thumbs up floats at the right.</desc>
+<rect x="8" y="8" width="624" height="344" rx="14" fill="#fdf6e3" stroke="#657b83" stroke-width="3"/>
+<ellipse cx="250" cy="268" rx="215" ry="34" fill="none" stroke="#268bd2" stroke-width="3" stroke-dasharray="10 8"/>
+<g stroke="#073642" stroke-width="3">
+<rect x="70" y="150" width="100" height="120" rx="8" fill="#eee8d5"/>
+<rect x="205" y="138" width="100" height="132" rx="8" fill="#ffffff"/>
+<rect x="340" y="150" width="100" height="120" rx="8" fill="#eee8d5"/>
+</g>
+<g fill="#b58900">
+<circle cx="120" cy="185" r="14"/><circle cx="255" cy="173" r="14"/><circle cx="390" cy="185" r="14"/>
+</g>
+<g stroke="#586e75" stroke-width="4">
+<line x1="92" y1="222" x2="148" y2="222"/><line x1="227" y1="210" x2="283" y2="210"/><line x1="362" y1="222" x2="418" y2="222"/>
+<line x1="92" y1="244" x2="132" y2="244"/><line x1="227" y1="232" x2="267" y2="232"/><line x1="362" y1="244" x2="402" y2="244"/>
+</g>
+<line x1="120" y1="150" x2="120" y2="96" stroke="#073642" stroke-width="3"/>
+<rect x="120" y="58" width="52" height="38" fill="#ffffff" stroke="#073642" stroke-width="3"/>
+<line x1="120" y1="77" x2="172" y2="77" stroke="#dc322f" stroke-width="9"/>
+<line x1="146" y1="64" x2="146" y2="90" stroke="#dc322f" stroke-width="9"/>
+<circle cx="520" cy="120" r="52" fill="none" stroke="#2aa198" stroke-width="7"/>
+<line x1="558" y1="158" x2="606" y2="206" stroke="#2aa198" stroke-width="13" stroke-linecap="round"/>
+<g>
+<rect x="452" y="238" width="150" height="72" rx="12" fill="#ffffff" stroke="#073642" stroke-width="3"/>
+<polygon points="482,310 482,330 506,310" fill="#ffffff" stroke="#073642" stroke-width="3"/>
+<line x1="472" y1="262" x2="582" y2="262" stroke="#586e75" stroke-width="4"/>
+<line x1="472" y1="284" x2="548" y2="284" stroke="#586e75" stroke-width="4"/>
+</g>
+<path d="M52 322 q10 -16 22 0 q-11 8 -22 0 Z" fill="#cb4b16"/>
+<circle cx="63" cy="312" r="4" fill="#073642"/>
+</svg>
