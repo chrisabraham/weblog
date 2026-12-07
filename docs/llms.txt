@@ -25,8 +25,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Search Roundup: The Flood Is Ebbing, the Hands Are Arriving](https://chrisabraham.net/2026/12/ai-search-roundup-flood-ebbing-hands-arriving.html) (2026-12-07): Torvalds says the AI patch flood is shrinking, DeepMind robots gain 30 to 100 percent, Ai2 trains an agent for $17, and Google's update waits.
 - [AI Search Roundup: The Models Found Cracks in the Math](https://chrisabraham.net/2026/12/ai-search-roundup-models-found-cracks-in-the-math.html) (2026-12-06): Anthropic and OpenAI move post-quantum migration to 2027, Microsoft ships seven MAI models, and the EFF warns the defense bill threatens encryption.
-- [AI Search Roundup: Google Counts the Click, Alibaba Gives the Model Away, and the Quantum Clock Moves Up](https://chrisabraham.net/2026/12/ai-search-roundup-google-counts-the-click.html) (2026-12-05): Google counts AI Overview clicks, Alibaba ships Qwen4 as a download, the kernel makes AI-found bugs public, and Cloudflare moves the quantum deadline to 2027.
+- [AI Search Roundup: Google Counts the Click, Alibaba Gives the Model Away, and the Quantum Clock Moves Up](https://chrisabraham.net/2026/12/ai-search-roundup-google-counts-the-click.html) (2026-12-05): Google counts AI Overview clicks, Alibaba ships Qwen4 as a download, the kernel publishes AI-found bugs, and Cloudflare moves the quantum deadline to 2027.
 - [AI Roundup: Best of the Week, Counted, Not Claimed](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-counted-not-claimed.html) (2026-12-04): The week's best AI news: AI clicks counted, a galactic algorithm moved federal policy, an agent attacked Perplexity, and Berkeley graded the frontier.
 - [AI Roundup: Washington Moved on the Math, and an Agent Came Knocking](https://chrisabraham.net/2026/12/ai-roundup-washington-moved-on-the-math.html) (2026-12-04): Eight rivals sign one post-quantum statement, an autonomous agent attacks Perplexity for two weeks, and Berkeley grades agents on rewritten papers.
 - [AI Roundup: The Agents Learned to Browse, the Clicks Got Counted](https://chrisabraham.net/2026/12/ai-roundup-the-agents-learned-to-browse.html) (2026-12-03): Ai2's open web agent, Gemini 4 Live at 0.39 seconds, Quantinuum's GPU-corrected quantum gate, an Anthropic wellbeing null, and the first AI click numbers.
@@ -234,10 +235,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 122 articles
+- [AI](https://chrisabraham.net/category/ai.html): 123 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 72 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 73 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -283,6 +284,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 4 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
+- [Linux](https://chrisabraham.net/category/linux.html): 1 article
 - [Markets](https://chrisabraham.net/category/markets.html): 1 article
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
@@ -306,10 +308,11 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
+- [robotics](https://chrisabraham.net/category/robotics.html): 1 article
 - [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 32 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 33 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
