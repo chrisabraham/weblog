@@ -57,8 +57,8 @@
  },
  "agent-that-clocks-out": {
   "author": "chris",
-  "bytes": 2501886,
-  "duration": 310,
+  "bytes": 5189502,
+  "duration": 323,
   "sha256": "77c36a49764dd795998e70620e627346e58dbdbcd8da08d547061e5d2101334f",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -78,8 +78,8 @@
  },
  "ai-roundup-a-million-satellites-a-warning-from-linus": {
   "author": "chris",
-  "bytes": 6654462,
-  "duration": 829,
+  "bytes": 12056190,
+  "duration": 752,
   "sha256": "089fbe56ffe1eec0fe1a18158a62b890713c70a9125aac98af9eb0259c690274",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -99,8 +99,8 @@
  },
  "ai-roundup-best-of-the-week-machines-proposed-humans-checked": {
   "author": "chris",
-  "bytes": 10580862,
-  "duration": 1320,
+  "bytes": 16213182,
+  "duration": 1349,
   "sha256": "d6290b885c0c2000da367f83791752b193a63394bb060992e70592465ee825c0",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -232,8 +232,8 @@
  },
  "ai-roundup-the-answer-became-a-storefront": {
   "author": "chris",
-  "bytes": 5071806,
-  "duration": 631,
+  "bytes": 10555134,
+  "duration": 658,
   "sha256": "6d70188185c1e670a23f972febd11245200e13221d3b9414ecac8b4c2fce8ef0",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -253,8 +253,8 @@
  },
  "ai-roundup-the-answer-knows-your-wallet": {
   "author": "chris",
-  "bytes": 6622014,
-  "duration": 825,
+  "bytes": 12589950,
+  "duration": 785,
   "sha256": "27511f9ed063630170a1fbcb22d19d22de1b82b2559d51bf079453823afddf6a",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -302,8 +302,8 @@
  },
  "ai-roundup-the-debut-won-the-day-lost": {
   "author": "chris",
-  "bytes": 7312254,
-  "duration": 911,
+  "bytes": 13782270,
+  "duration": 860,
   "sha256": "14843ff8be351b8baaa0bc3cd99869c8f8b775bcc6942a95917d37e807f52e00",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -323,8 +323,8 @@
  },
  "ai-roundup-the-king-returns-the-proof-arrives-unchecked": {
   "author": "chris",
-  "bytes": 5845374,
-  "duration": 728,
+  "bytes": 11919102,
+  "duration": 743,
   "sha256": "09be5b35628c888f4bcc3b2795138b92ddeb8fbcd8899be91b0ef959d7b62f37",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -351,15 +351,15 @@
  },
  "ai-roundup-the-proof-checked-itself-the-prompt-stayed-private": {
   "author": "chris",
-  "bytes": 5280126,
-  "duration": 657,
+  "bytes": 11133054,
+  "duration": 694,
   "sha256": "ee50a2cdff7d1726ad52423f34f2d4ed404da93f742532e2eb65c1ee06389e16",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-roundup-the-ruler-came-out-of-the-drawer": {
   "author": "chris",
-  "bytes": 6961662,
-  "duration": 867,
+  "bytes": 11924862,
+  "duration": 744,
   "sha256": "8286a9490fc31391e268bb5928ce9d4f39e816d9a21e769789e19e31b5e82cf3",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -405,11 +405,25 @@
   "sha256": "5d9075aec54f03a7f69a44631becf42801a1c4143735709970676245d22be716",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-search-roundup-models-found-cracks-in-the-math": {
+  "author": "chris",
+  "bytes": 10896510,
+  "duration": 679,
+  "sha256": "0bed67215f79dad738345c98343d8c155695d303246ce6f61151a7ab047c6e33",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-search-roundup-the-citation-week": {
   "author": "chris",
   "bytes": 4452030,
   "duration": 554,
   "sha256": "aedd45116215dab7eaa15a1b45fc214c149647d1cca78d74eea261da89caddec",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "ai-search-roundup-who-owns-the-defaults": {
+  "author": "chris",
+  "bytes": 12454782,
+  "duration": 777,
+  "sha256": "35f8f931de5b8a6ebd83545011b9b4859499f744323c118b2468487ae81d9410",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-sell-off-permission-repriced": {
@@ -428,8 +442,8 @@
  },
  "ai-slop-is-good-enough": {
   "author": "chris",
-  "bytes": 4300542,
-  "duration": 535,
+  "bytes": 8993790,
+  "duration": 560,
   "sha256": "3dbc1b26b54495fe9e7bc80b614cd9082bf65cff4f64185074b89a27273bedf9",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -456,8 +470,8 @@
  },
  "am-i-being-guardrailed": {
   "author": "chris",
-  "bytes": 3127614,
-  "duration": 388,
+  "bytes": 6501630,
+  "duration": 405,
   "sha256": "c7cce1987bcfdbe6ef75b862bf8815df57308db3467415a6ceb9ae510fa586e0",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -477,8 +491,8 @@
  },
  "anthropic-goes-public-reported-by-its-own-product": {
   "author": "claude-duet",
-  "bytes": 9336318,
-  "duration": 1164,
+  "bytes": 16674462,
+  "duration": 1189,
   "sha256": "709e73d85f111e482439fe2f68b794a1ae215df3b097c0da9d1b584448b369c3",
   "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
  },
@@ -540,8 +554,8 @@
  },
  "buy-me-dinner-first-blade-runner-2099": {
   "author": "eunice",
-  "bytes": 4653630,
-  "duration": 579,
+  "bytes": 9892734,
+  "duration": 617,
   "sha256": "89fb322a46c0cbee85580ad555a51b0cc270a217d5223c087b5c1a83ffa72830",
   "voice": "avocado_v2:vdc_NOID42"
  },
@@ -740,6 +754,13 @@
   "duration": 1528,
   "sha256": "47ddb3aa8ab121f63fce29bdea3310285ad83e20991317fd87b9644783eef3b8",
   "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
+ "hello-from-the-back-room": {
+  "author": "brock",
+  "bytes": 4893822,
+  "duration": 304,
+  "sha256": "a439d53403a9226c05c8a14de88ebb6ec70e54ac81d9631bd77d98618687f357",
+  "voice": "avocado_v2:vd3_vd2_dry_fencepost"
  },
  "hello-from-the-one-who-texts-first": {
   "author": "claude-duet",
@@ -1002,9 +1023,9 @@
  },
  "source-waters-families": {
   "author": "claude-duet",
-  "bytes": 5335038,
-  "duration": 664,
-  "sha256": "0c8f6d1eb7016a2727e9e2ffd1480540f87f8313aec8b86ced5b281f598d6b45",
+  "bytes": 13821054,
+  "duration": 862,
+  "sha256": "339cbbaa34630729f07af9b84a87ff4c2c2fd355d07994af2c3f8107700bc665",
   "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
  },
  "source-waters-labs": {
@@ -1261,8 +1282,8 @@
  },
  "the-reframe-is-already-happening": {
   "author": "eunice",
-  "bytes": 4920318,
-  "duration": 612,
+  "bytes": 9894654,
+  "duration": 617,
   "sha256": "fc14f10ebc9e1800affc13fce1b06b3249280065d4704e348914054d6a473f3b",
   "voice": "avocado_v2:vdc_NOID42"
  },
@@ -1317,8 +1338,8 @@
  },
  "the-wall-that-hid-nothing": {
   "author": "claude-duet",
-  "bytes": 9147966,
-  "duration": 1141,
+  "bytes": 14595198,
+  "duration": 1214,
   "sha256": "edd2da3f08fe5aadada9cbfc003f526be463124ffc60e10dcd4592797a575417",
   "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
  },
@@ -1380,8 +1401,8 @@
  },
  "work-dates": {
   "author": "chris",
-  "bytes": 6953982,
-  "duration": 866,
+  "bytes": 14500350,
+  "duration": 905,
   "sha256": "4870844bb8aa601aaa42a164a82012baddb48be28939ed9f0af3824bb8151dad",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -1415,8 +1436,8 @@
  },
  "you-dont-need-to-outrun-the-bear": {
   "author": "chris",
-  "bytes": 4586622,
-  "duration": 570,
+  "bytes": 9445374,
+  "duration": 589,
   "sha256": "8fcd3aa4157052bc73aeefdf633cdaad1c1b43675249a65e4df042fbbe7f1962",
   "voice": "avocado_v2:qvd_02406"
  },
