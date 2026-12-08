@@ -25,6 +25,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Search Roundup: Who Owns the Defaults?](https://chrisabraham.net/2026/12/ai-search-roundup-who-owns-the-defaults.html) (2026-12-08): Schools block AI Overviews, Search Console shows AI clicks offset only 4 percent of losses, agents get a context pact, and Gemini prices double.
+- [Search Roundup: Zurich, Carousels, and the Price of the Answer](https://chrisabraham.net/2026/12/search-roundup-zurich-carousel-answer-engine.html) (2026-12-07): Google's Zurich briefing, a whole-carousel fight in Europe, ads priced into AI Mode, and the new click data, mined from Search Engine Roundtable.
 - [AI Search Roundup: The Flood Is Ebbing, the Hands Are Arriving](https://chrisabraham.net/2026/12/ai-search-roundup-flood-ebbing-hands-arriving.html) (2026-12-07): Torvalds says the AI patch flood is shrinking, DeepMind robots gain 30 to 100 percent, Ai2 trains an agent for $17, and Google's update waits.
 - [AI Search Roundup: The Models Found Cracks in the Math](https://chrisabraham.net/2026/12/ai-search-roundup-models-found-cracks-in-the-math.html) (2026-12-06): Anthropic and OpenAI move post-quantum migration to 2027, Microsoft ships seven MAI models, and the EFF warns the defense bill threatens encryption.
 - [AI Search Roundup: Google Counts the Click, Alibaba Gives the Model Away, and the Quantum Clock Moves Up](https://chrisabraham.net/2026/12/ai-search-roundup-google-counts-the-click.html) (2026-12-05): Google counts AI Overview clicks, Alibaba ships Qwen4 as a download, the kernel publishes AI-found bugs, and Cloudflare moves the quantum deadline to 2027.
@@ -235,10 +237,11 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [AI](https://chrisabraham.net/category/ai.html): 123 articles
+- [agents](https://chrisabraham.net/category/agents.html): 1 article
+- [AI](https://chrisabraham.net/category/ai.html): 124 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 73 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 75 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -272,7 +275,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
-- [Google](https://chrisabraham.net/category/google.html): 1 article
+- [Google](https://chrisabraham.net/category/google.html): 3 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [History](https://chrisabraham.net/category/history.html): 2 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
@@ -311,8 +314,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [robotics](https://chrisabraham.net/category/robotics.html): 1 article
 - [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
+- [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 1 article
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 33 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 35 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
