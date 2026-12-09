@@ -221,6 +221,7 @@ https://chrisabraham.net/wiki/blackbox-commands.html
 https://chrisabraham.net/wiki/blackbox.html
 https://chrisabraham.net/wiki/build-a-personal-weblog-with-ai.html
 https://chrisabraham.net/wiki/connections.html
+https://chrisabraham.net/wiki/google-ai-controls.html
 https://chrisabraham.net/wiki/indexing-audit.html
 https://chrisabraham.net/wiki/mcp-servers.html
 https://chrisabraham.net/wiki/model-context-protocol.html
