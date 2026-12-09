@@ -1,0 +1,36 @@
+title: Google AI controls
+seo_title: Google AI Controls: What Each of the Three Switches Does
+description: Google gives a site three AI controls: a Search Console setting, the Google-Extended robots token, and snippet controls. Each governs a different thing.
+updated: 2026-12-08
+categories: AI, Search, AI search
+infobox_title: Google AI controls
+info.Search AI features: Search Console Search generative AI control, Include or Exclude
+info.Training and grounding elsewhere: Google-Extended, a robots.txt policy token
+info.How much text shows: Snippet controls, robots meta and data-nosnippet
+info.Source: Google Search Central documentation, updated November 24, 2026
+---
+<p>Google gives a site owner three separate controls over how the site's content is used by AI, and the three govern three different things: whether the site can appear in Search's AI features, whether its content trains Google's models and grounds Google's other AI products, and how much of its text may be shown anywhere in Search. Most settings mistakes in this market come from treating the three as one switch. A change to one control leaves the other two exactly where they were. The statements below follow Google's own terms in two Search Central documents: &#8220;Control How Your Content Is Used for Generative AI&#8221; and &#8220;Attribution and Factuality in Search Generative AI Features,&#8221; both updated November 24, 2026.</p>
+<h2>The Search Console control governs Search's AI features</h2>
+<p>The Search generative AI control lives in Search Console settings. Its two settings are Include and Exclude. Include lets the property's content be used for grounding and be displayed, links included, in Search's generative AI features, AI Overviews and AI Mode. Exclude keeps the property's content and links out of those features. The control reached every website worldwide on August 31, 2026, changes take effect within a few days, and Google states that the setting is not a ranking signal: it governs the AI features and nothing else in Search. A property set to Exclude keeps its ordinary rankings and loses its place in the answers, impressions and all. A site that vanishes from AI Overviews while its rankings hold has usually met this switch, set by somebody with Search Console access and then forgotten.</p>
+<h2>Google-Extended governs training and Google's other AI products</h2>
+<p>Google-Extended is a policy token written in robots.txt. It has no crawler of its own and leaves no user-agent string in a server log; Google reads the token against pages it has already crawled. Disallowing Google-Extended limits two uses of a site's content: training future Gemini models, and grounding in Gemini Apps and Vertex AI. The token does not affect Google Search in either direction. Blocking Google-Extended cannot remove a site from AI Overviews or AI Mode, and allowing it earns a site nothing there. Owners who set the token expecting a Search effect have answered a training question while believing they answered a Search question. The distinction between the two uses, training against grounding, is worked through at [[Training and grounding]].</p>
+<h2>Snippet controls govern how much text may show</h2>
+<p>Snippet controls sit on the page itself: the robots meta tag, the data-nosnippet attribute on a passage, and max-snippet limits on snippet length. They govern the snippets Search may show, and because AI Overviews and AI Mode build their answers from snippet-eligible material, the controls reach into the AI features as well. A page carrying nosnippet can be indexed and can rank, and its text is still kept out of the answers. The failure mode is silence: a stray nosnippet left behind by a theme, a plugin, or a staging migration disqualifies one page at a time, with no warning in any report, and the pages themes and plugins touch most are usually the money pages. Eligibility for the AI features has three parts, and this control is the third: the page is indexed, the page is snippet-eligible, and the property is Included under the Search Console control above.</p>
+<h2>The four postures</h2>
+<table><thead><tr><th>Posture</th><th>Settings</th><th>Result</th></tr></thead><tbody>
+<tr><td>Everything open</td><td>Include; Google-Extended allowed; no snippet limits</td><td>The site can be grounded and cited in Search's AI features, and its content can train Gemini and ground Gemini Apps and Vertex AI.</td></tr>
+<tr><td>Search without its AI features</td><td>Exclude; Google-Extended left alone</td><td>Ordinary rankings stand; the site's content and links stay out of AI Overviews and AI Mode.</td></tr>
+<tr><td>In Search AI, out of training</td><td>Include; Google-Extended disallowed</td><td>The site can be cited in the answers today and withheld from the training runs that build tomorrow's models.</td></tr>
+<tr><td>Out of both</td><td>Exclude; Google-Extended disallowed</td><td>No grounding or display in Search's AI features, and no training or grounding in Google's other AI products.</td></tr>
+</tbody></table>
+<p>Google's documentation carries one more sentence that settles most sales claims in this market: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations are necessary. The pipeline runs ranked results first, then query fan-out, then grounding and corroboration against web results, data feeds, and the Knowledge Graph, then display, where serving as a supporting page does not guarantee a visible link. Citations and displayed links are separate events, treated at [[AI citations]].</p>
+<h2>The announced shared token</h2>
+<p>Google has announced a shared training signal under the robots.txt token <code>__usage_ai-training</code>, intended for early 2027. The token is not live, and a robots.txt line naming it does nothing today. When it arrives, one directive will state a training preference to several providers at once, in place of a token per vendor. The state of that standard, the vendor commitments, and the 2027 dates are kept current at [[Training and grounding]].</p>
+<h2>See also</h2>
+<ul>
+<li>[[Training and grounding]]</li>
+<li>[[AI Overviews and AI Mode]]</li>
+<li>[[AI citations]]</li>
+<li>[[AI search visibility methods|AI search visibility measurement methods]]</li>
+</ul>
+<p>The consulting version of this page, written for a business owner deciding the settings rather than reading the reference, is Gerris' guide <a href="https://gerris.ai/guides/the-three-switches/">The Three Switches: What Do Google's AI Controls Actually Do?</a> The audit that checks all three settings on a client's site, and the monthly measurement that follows it, are described at <a href="https://gerriscorp.com/services/ai-search/">Gerris Corp's AI search services</a>.</p>

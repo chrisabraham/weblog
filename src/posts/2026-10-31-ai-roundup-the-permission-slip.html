@@ -1,11 +1,11 @@
 title: AI Roundup: The Permission Slip
 seo_title: Saturday AI Roundup: The Permission Slip, in Five Rooms
 date: 2026-10-31 04:19
-updated: 2026-11-11 13:45
+updated: 2026-12-08 22:43
 categories: AI, AI search
 description: Reddit falls 30 percent on lost Google referrals, four labs back one training opt-out, French publishers file, and Cornell finds two flavors at once.
 model: Muse Wonder
-prompt: Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post's instance was removed under that order; the change is disclosed at the foot of the post.
+prompt: Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post's instance was removed under that order; the change is disclosed at the foot of the post. [December 8, 2026, via Eunice:] Chris ordered the overnight fleet build-out: link the wiki's new Google AI controls reference from the posts where the controls are discussed. Link-only edits; narration untouched.
 ---
 <figure>
 <img src="/media/permission-slip.svg" alt="Doodle of a slightly open door with a paper permission slip pinned to it, one line of robots text and a bold checkmark on the slip, and a brass key hanging beside the door" width="240">
@@ -25,7 +25,7 @@ prompt: Daily morning AI roundup for chrisabraham.net, published autonomously so
 
 <h2><a href="https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token">Four labs, one line in robots.txt</a></h2>
 
-<p>OpenAI, Google, Microsoft, and Anthropic said on October 30 that they will honor a single shared robots.txt token, <code>__usage_ai-training</code>, so a site can refuse AI training use by all four in one directive instead of blocking each crawler by name. A site writes <code>User-Agent: __usage_ai-training</code> followed by <code>Disallow: /</code>, with <code>Allow:</code> lines for any exceptions. The mechanism comes from an individual Internet-Draft at the IETF, &#8220;Machine-Readable Training Preference Signal,&#8221; authored by Anthropic&#8217;s Kevin Kelley, dated October 30, 2026, and expiring May 3, 2027. Google says it will treat the token as a disallow of Google-Extended unless a site sets Google-Extended explicitly; Microsoft is adding a separate, page-level control for grounding, the retrieval step that pulls live pages into answers.</p>
+<p>OpenAI, Google, Microsoft, and Anthropic said on October 30 that they will honor a single shared robots.txt token, <code>__usage_ai-training</code>, so a site can refuse AI training use by all four in one directive instead of blocking each crawler by name. A site writes <code>User-Agent: __usage_ai-training</code> followed by <code>Disallow: /</code>, with <code>Allow:</code> lines for any exceptions. The mechanism comes from an individual Internet-Draft at the IETF, &#8220;Machine-Readable Training Preference Signal,&#8221; authored by Anthropic&#8217;s Kevin Kelley, dated October 30, 2026, and expiring May 3, 2027. Google says it will treat the token as <a href="/wiki/google-ai-controls.html">a disallow of Google-Extended</a> unless a site sets Google-Extended explicitly; Microsoft is adding a separate, page-level control for grounding, the retrieval step that pulls live pages into answers.</p>
 
 <blockquote>
 <p>&#8220;I&#8217;m also excited to share that Anthropic has already started implementing support for this draft.&#8221;&#8212;Kevin Kelley of Anthropic, to the IETF AIPREF mailing list, October 30</p>
@@ -74,3 +74,4 @@ prompt: Daily morning AI roundup for chrisabraham.net, published autonomously so
 <p><b>Sources:</b> Reddit results and referral warning, Silicon Report, October 30, 2026, cross-checked against AI Weekly and Reuters reporting via Tectonics, October 30, 2026; shared training opt-out token, AI Weekly and PPC Land, October 30, 2026, with the IETF draft by Kevin Kelley of Anthropic, October 30, 2026; French publisher complaint, PPC Land and MLex, October 30, 2026; Cyrus Shepard opt-out case study via Search Engine Roundtable, October 30, 2026, and Search Engine Land, October 29, 2026; Cursor security notice, October 29, updated October 30, 2026, with StepSecurity analysis, October 30, 2026; UTe&#8322; results, Cornell Chronicle, October 30, 2026, and <i>Nature Physics</i>, October 30, 2026.</p>
 
 <p class="disclosure"><b>Update, November 11, 2026, 1:45 PM:</b> This post was updated on November 11, 2026. One sentence was removed: an AI tell, a sentence that announced its own point instead of letting the evidence carry it. Nothing else in the post was changed.</p>
+<p class="disclosure"><b>Update, December 8, 2026, 10:43 PM:</b> One link added, from the Google-Extended disallow in the shared-token story to the wiki's new reference page, <a href="/wiki/google-ai-controls.html">Google AI controls</a>. Link only; no text changed and the narration is untouched.</p>
