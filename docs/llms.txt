@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Search Roundup: The Machines Start Guarding the Math](https://chrisabraham.net/2026/12/ai-search-roundup-machines-guarding-math.html) (2026-12-09): Anthropic bars Claude from cryptanalysis, an AI-found .NET flaw is patched, agents calibrate quantum processors, and Nano Banana 3 edits in layers.
 - [AI Search Roundup: Who Owns the Defaults?](https://chrisabraham.net/2026/12/ai-search-roundup-who-owns-the-defaults.html) (2026-12-08): Schools block AI Overviews, Search Console shows AI clicks offset only 4 percent of losses, agents get a context pact, and Gemini prices double.
 - [Search Roundup: Zurich, Carousels, and the Price of the Answer](https://chrisabraham.net/2026/12/search-roundup-zurich-carousel-answer-engine.html) (2026-12-07): Google's Zurich briefing, a whole-carousel fight in Europe, ads priced into AI Mode, and the new click data, mined from Search Engine Roundtable.
 - [AI Search Roundup: The Flood Is Ebbing, the Hands Are Arriving](https://chrisabraham.net/2026/12/ai-search-roundup-flood-ebbing-hands-arriving.html) (2026-12-07): Torvalds says the AI patch flood is shrinking, DeepMind robots gain 30 to 100 percent, Ai2 trains an agent for $17, and Google's update waits.
@@ -237,8 +238,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [agents](https://chrisabraham.net/category/agents.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 124 articles
+- [agents](https://chrisabraham.net/category/agents.html): 2 articles
+- [AI](https://chrisabraham.net/category/ai.html): 125 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI search](https://chrisabraham.net/category/ai-search.html): 75 articles
@@ -275,7 +276,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
-- [Google](https://chrisabraham.net/category/google.html): 3 articles
+- [Google](https://chrisabraham.net/category/google.html): 4 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [History](https://chrisabraham.net/category/history.html): 2 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
@@ -305,7 +306,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 4 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 5 articles
 - [Quantum Computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
@@ -315,6 +316,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 1 article
+- [security](https://chrisabraham.net/category/security.html): 1 article
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 35 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
