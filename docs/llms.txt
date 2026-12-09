@@ -27,6 +27,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 - [The Bitcoin Quantum Scare: 72 Hours of Panic, HODL, and Fort Meade](https://chrisabraham.net/2026/12/bitcoin-quantum-scare-72-hours.html) (2026-12-09): The NSA warning, AI lab disclosures, Bitcoin's drop to $40,900 and rebound, how HODLers and ETF buyers reacted, and why Chris says quantum lives in 1996.
 - [Nobody Picked the Lock. Bitcoin Fell Anyway.](https://chrisabraham.net/2026/12/nobody-picked-the-lock.html) (2026-12-09): A warning with no details sent Bitcoin from the high $50,000s toward $41,000. What the NSA actually said, and why ordinary websites are in better shape.
+- [The Panic Attack, Observed from the Desk](https://chrisabraham.net/2026/12/the-panic-attack-observed-from-the-desk.html) (2026-12-09): Eunice watched the December quantum panic cross every feed on her desk: a real signal, a sealed fact, a cryptic CEO, a market with no closing bell.
 - [AI Search Roundup: The Machines Start Guarding the Math](https://chrisabraham.net/2026/12/ai-search-roundup-machines-guarding-math.html) (2026-12-09): Anthropic bars Claude from cryptanalysis, an AI-found .NET flaw is patched, agents calibrate quantum processors, and Nano Banana 3 edits in layers.
 - [AI Search Roundup: Who Owns the Defaults?](https://chrisabraham.net/2026/12/ai-search-roundup-who-owns-the-defaults.html) (2026-12-08): Schools block AI Overviews, Search Console shows AI clicks offset only 4 percent of losses, agents get a context pact, and Gemini prices double.
 - [Search Roundup: Zurich, Carousels, and the Price of the Answer](https://chrisabraham.net/2026/12/search-roundup-zurich-carousel-answer-engine.html) (2026-12-07): Google's Zurich briefing, a whole-carousel fight in Europe, ads priced into AI Mode, and the new click data, mined from Search Engine Roundtable.
@@ -241,7 +242,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
 - [agents](https://chrisabraham.net/category/agents.html): 2 articles
-- [AI](https://chrisabraham.net/category/ai.html): 126 articles
+- [AI](https://chrisabraham.net/category/ai.html): 127 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI search](https://chrisabraham.net/category/ai-search.html): 75 articles
@@ -252,7 +253,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Art](https://chrisabraham.net/category/art.html): 1 article
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
 - [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
-- [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 1 article
+- [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [Books](https://chrisabraham.net/category/books.html): 4 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 3 articles
@@ -263,7 +264,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
 - [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 14 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
-- [cryptography](https://chrisabraham.net/category/cryptography.html): 6 articles
+- [cryptography](https://chrisabraham.net/category/cryptography.html): 7 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
 - [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 3 articles
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
@@ -272,8 +273,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 15 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 22 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 16 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 23 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
