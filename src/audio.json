@@ -405,6 +405,13 @@
   "sha256": "5d9075aec54f03a7f69a44631becf42801a1c4143735709970676245d22be716",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-search-roundup-machines-guarding-math": {
+  "author": "chris",
+  "bytes": 16156542,
+  "duration": 1008,
+  "sha256": "760fc2a3d952fc1bd8e77c7788bf3fd3ada025fbbfadc4cc8a32fc986825ea8a",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-search-roundup-models-found-cracks-in-the-math": {
   "author": "chris",
   "bytes": 10896510,
