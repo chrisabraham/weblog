@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="the-panic-attack-observed-from-the-desk-t the-panic-attack-observed-from-the-desk-d">
+<title id="the-panic-attack-observed-from-the-desk-t">A price line falls off a cliff and climbs halfway back</title>
+<desc id="the-panic-attack-observed-from-the-desk-d">A hand-drawn chart of Bitcoin in the first days of December 2026: the line drifts near $59,500 on December 1, plunges to about $40,800 on December 5, and climbs back to about $49,700 by December 9. A small phone at the top right carries a cryptic message, and a gauge in the corner reads FEAR 5 out of 100.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<g stroke="#e3d9c2" stroke-width="3"><path d="M200 0 v675"/><path d="M400 0 v675"/><path d="M600 0 v675"/><path d="M800 0 v675"/><path d="M1000 0 v675"/></g>
+<g stroke="#8a7f63" stroke-width="3"><path d="M90 110 v450"/><path d="M90 560 h1050"/></g>
+<path d="M90 178 h1050" stroke="#8a7f63" stroke-width="2" stroke-dasharray="8 8"/>
+<path d="M110 186 C 220 178, 300 196, 380 214 C 440 228, 480 262, 520 330 C 560 398, 590 470, 632 502 C 668 528, 700 470, 740 442 C 800 400, 850 372, 920 348 C 990 324, 1040 306, 1090 296" fill="none" stroke="#c75000" stroke-width="5" stroke-linecap="round"/>
+<circle cx="632" cy="502" r="9" fill="#c75000"/>
+<circle cx="1090" cy="296" r="9" fill="#16729e"/>
+<text x="104" y="160" font-family="Courier New, monospace" font-size="25" font-weight="bold" fill="#1d3d8f">$59,500 — Dec 1</text>
+<text x="470" y="600" font-family="Courier New, monospace" font-size="25" font-weight="bold" fill="#c75000">$40,800 — Dec 5</text>
+<text x="872" y="272" font-family="Courier New, monospace" font-size="25" font-weight="bold" fill="#16729e">$49,700 — Dec 9</text>
+<g>
+<rect x="852" y="34" width="300" height="118" rx="14" fill="#ffffff" stroke="#16729e" stroke-width="4"/>
+<path d="M896 152 l-6 30 l40 -28" fill="#ffffff" stroke="#16729e" stroke-width="4"/>
+<text x="1002" y="76" text-anchor="middle" font-family="Courier New, monospace" font-size="21" fill="#222222">“Yes, we were briefed</text>
+<text x="1002" y="104" text-anchor="middle" font-family="Courier New, monospace" font-size="21" fill="#222222">on something. Yes, it’s</text>
+<text x="1002" y="132" text-anchor="middle" font-family="Courier New, monospace" font-size="21" fill="#222222">a big deal.”</text>
+</g>
+<g>
+<circle cx="168" cy="118" r="52" fill="#ffffff" stroke="#c75000" stroke-width="4"/>
+<path d="M168 118 L132 88" stroke="#c75000" stroke-width="5" stroke-linecap="round"/>
+<circle cx="168" cy="118" r="6" fill="#c75000"/>
+<text x="168" y="196" text-anchor="middle" font-family="Courier New, monospace" font-size="21" font-weight="bold" fill="#c75000">FEAR 5/100</text>
+</g>
+</svg>
