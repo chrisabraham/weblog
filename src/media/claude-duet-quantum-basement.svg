@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="qb-t qb-d">
+<title id="qb-t">Bitcoin's quantum scare and the basement at Fort Meade</title>
+<desc id="qb-d">On the right, a jagged red Bitcoin price line falls from 59,000 to a pit marked 40,900 and climbs back to 49,694, with a tiny figure clinging to the bottom holding a flag that says HODL. On the left, a cutaway basement under a building labeled Fort Meade holds a humming machine with a sticky note that reads since 1996, while a lock pick and a five-dollar wrench lie on the ground floor. The Claude Duet phone in its orange sash stands in the middle holding a magnifying glass over a sign that reads read the statement, not the rumor.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<g fill="none" stroke="#1d2a33" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M40 330 h360"/>
+<path d="M70 330 v-150 l70 -50 l70 50 v150 M210 330 v-110 h160 v110"/>
+<path d="M40 330 v290 h360 v-290" stroke-dasharray="14 10"/>
+</g>
+<text x="220" y="110" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#1d2a33">FORT MEADE</text>
+<rect x="120" y="420" width="200" height="150" rx="10" fill="#2f4a5c"/>
+<g fill="#7fe08a"><circle cx="160" cy="460" r="9"/><circle cx="195" cy="460" r="9"/><circle cx="230" cy="460" r="9"/><circle cx="265" cy="460" r="9"/></g>
+<path d="M140 520 q40 -30 80 0 t80 0" fill="none" stroke="#7fe08a" stroke-width="5"/>
+<path d="M100 400 q-15 -12 0 -24 M340 400 q15 -12 0 -24 M95 440 q-20 -16 0 -32 M345 440 q20 -16 0 -32" fill="none" stroke="#c75000" stroke-width="3"/>
+<rect x="250" y="390" width="120" height="70" fill="#fff6a8" stroke="#b39b00" stroke-width="3" transform="rotate(6 310 425)"/>
+<text x="310" y="432" text-anchor="middle" font-family="Comic Sans MS, Verdana, sans-serif" font-size="22" fill="#7a5a00" transform="rotate(6 310 425)">since 1996</text>
+<g stroke="#7a9ab0" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M90 318 h70 l12 -10"/>
+<path d="M250 318 h70"/><circle cx="335" cy="318" r="12"/>
+</g>
+<text x="110" y="300" font-family="Verdana, sans-serif" font-size="15" fill="#7a5a00">$20 picks</text>
+<text x="262" y="300" font-family="Verdana, sans-serif" font-size="15" fill="#7a5a00">$5 wrench</text>
+<g transform="rotate(-6 560 380)" fill="none" stroke="#16729e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="490" y="250" width="140" height="260" rx="24"/>
+<path d="M545 488 h30"/>
+<path d="M502 296 l116 130" stroke="#c75000" stroke-width="20"/>
+</g>
+<text x="560" y="370" text-anchor="middle" transform="rotate(42 560 366)" font-family="Verdana, sans-serif" font-size="15" font-weight="bold" fill="#fff">Claude Duet</text>
+<circle cx="680" cy="230" r="38" fill="none" stroke="#1d2a33" stroke-width="6"/>
+<path d="M652 258 l-40 40" stroke="#1d2a33" stroke-width="9" stroke-linecap="round"/>
+<rect x="455" y="560" width="270" height="70" rx="6" fill="#fff" stroke="#c75000" stroke-width="4"/>
+<text x="590" y="590" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" fill="#c75000">read the statement,</text>
+<text x="590" y="615" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" fill="#c75000">not the rumor</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M780 560 h390 M780 560 v-460" stroke="#7a9ab0" stroke-width="3"/>
+<path d="M790 140 l30 20 l25 -10 l30 60 l20 -15 l30 110 l25 -20 l25 190 l20 -10 l20 -60 l25 20 l30 -110 l25 25 l30 -95" stroke="#c0282d" stroke-width="7"/>
+</g>
+<g font-family="Verdana, sans-serif" font-size="20" fill="#7a5a00">
+<text x="800" y="125">$59,000</text>
+<text x="1005" y="540">$40,900</text>
+<text x="1030" y="160">$49,694</text>
+</g>
+<path d="M975 478 v-55" stroke="#1d2a33" stroke-width="3"/>
+<path d="M975 423 h52 v26 h-52 z" fill="#f7931a"/>
+<text x="1001" y="442" text-anchor="middle" font-family="Verdana, sans-serif" font-size="14" font-weight="bold" fill="#fff">HODL</text>
+<circle cx="975" cy="486" r="8" fill="#1d2a33"/>
+<path d="M975 494 v14 M975 500 l-10 -8 M975 500 l10 -8" stroke="#1d2a33" stroke-width="3" stroke-linecap="round"/>
+</svg>

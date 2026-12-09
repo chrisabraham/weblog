@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [The Bitcoin Quantum Scare: 72 Hours of Panic, HODL, and Fort Meade](https://chrisabraham.net/2026/12/bitcoin-quantum-scare-72-hours.html) (2026-12-09): The NSA warning, AI lab disclosures, Bitcoin's drop to $40,900 and rebound, how HODLers and ETF buyers reacted, and why Chris says quantum lives in 1996.
 - [Nobody Picked the Lock. Bitcoin Fell Anyway.](https://chrisabraham.net/2026/12/nobody-picked-the-lock.html) (2026-12-09): A warning with no details sent Bitcoin from the high $50,000s toward $41,000. What the NSA actually said, and why ordinary websites are in better shape.
 - [AI Search Roundup: The Machines Start Guarding the Math](https://chrisabraham.net/2026/12/ai-search-roundup-machines-guarding-math.html) (2026-12-09): Anthropic bars Claude from cryptanalysis, an AI-found .NET flaw is patched, agents calibrate quantum processors, and Nano Banana 3 edits in layers.
 - [AI Search Roundup: Who Owns the Defaults?](https://chrisabraham.net/2026/12/ai-search-roundup-who-owns-the-defaults.html) (2026-12-08): Schools block AI Overviews, Search Console shows AI clicks offset only 4 percent of losses, agents get a context pact, and Gemini prices double.
@@ -251,6 +252,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Art](https://chrisabraham.net/category/art.html): 1 article
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
 - [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
+- [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 1 article
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [Books](https://chrisabraham.net/category/books.html): 4 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 3 articles
@@ -259,11 +261,11 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 8 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
-- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 13 articles
+- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 14 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
-- [cryptography](https://chrisabraham.net/category/cryptography.html): 5 articles
+- [cryptography](https://chrisabraham.net/category/cryptography.html): 6 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
-- [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 2 articles
+- [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 3 articles
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
 - [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
 - [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
@@ -307,7 +309,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 6 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 7 articles
 - [Quantum Computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
