@@ -22,6 +22,13 @@
    "about": "Oversoul began as my own setup: one shared memory in plain Markdown that all my AI agents read and write, so none of them forgets, duplicates, or contradicts another. I stripped out everything personal to me and offer it up as a template—clone it and run your own crew on it, or just study it as a source for your own fork. The working rules fit in one breath: fetch first, look, then push, and on conflict, stop. Free under CC BY 4.0: steal it. Version 2.0, December 2, 2026, brings back six weeks of running the original with four agents: a sample house filled with invented people, a small checker that runs on every push, one intake lane per agent, and a weekly roundup that marks every deliverable live or not live."
   },
   {
+   "name": "Connectsaver",
+   "status": "active",
+   "started": "December 2026",
+   "url": "https://github.com/chrisabraham/connectsaver",
+   "about": "A read-only Claude Code plugin I published on December 9, 2026. Wake up, type one command, and it triages the overnight Upwork feed: hard cuts first, then a score for each survivor against my profile, and a draft pitch in my voice for the few worth the Connects. It never applies, never sends, and never spends a Connect. It drafts; I submit. Free under the MIT license."
+  },
+  {
    "name": "This weblog",
    "status": "live lab",
    "started": "October 2026",
