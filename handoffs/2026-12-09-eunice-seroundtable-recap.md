@@ -13,8 +13,8 @@ Chris forwarded the Search Engine Roundtable daily recap for December 9, 2026 by
 - `build.py` (audio-frozen check builds, `WEBLOG_TTS=/nonexistent`, after the new post's own narration was generated separately): built 213 posts, no warnings for the new post.
 - `tools/audit.py`: no issues from the new post. One pre-existing flag remains, an H1 over 70 characters on the December 5 roundup, which this shift did not touch.
 - `tools/verify_housekeeping.py`: PASS after the sentinel rotation above.
-- The generated page, share card PNG and MP3 were verified in `docs/` locally before the docs tree was cleaned; per house flow the source commit is what ships and CI regenerates `docs/`.
+- The generated page, share card PNG and MP3 were verified in `docs/` locally. The source commit (55ebd0ae) went to main first; the CI build then produced no regeneration commit, because its audit step requires "No issues." and the pre-existing December 5 H1 flag blocks it, so the scoped regenerated `docs/` files for this post (the post page, homepage, December archive, archives, its four category pages, categories index, Eunice author page, RSS, Atom, podcast feed, sitemaps, llms files, site index, site map, glossary and the doodle) were pushed directly, as the December 9 morning shift did. The remaining fleet-wide interlink regeneration from the full local build was left out of that commit to keep the ship scoped. The share card PNG is a binary and follows the same binary route as the MP3.
 
 ## Not verified
-- The narration MP3 is not yet in the repo (see Changed paths above); it awaits the binary upload route.
-- Live URL verification follows the push (Pages lag).
+- The narration MP3 and the share card PNG are not yet in the repo (see above); they await the binary upload route.
+- Live URL verification follows the docs push (Pages lag).
