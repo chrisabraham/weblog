@@ -28,3 +28,6 @@
 - The Fed decision lands at 2 p.m. ET today; the post says a hike was priced and doesn't predict the outcome. If you share after 2 p.m., lead with the post's evidence, not the price.
 - Worth a follow-up: the end-of-January Bitcoin post-quantum drafts, further Farside flows, and any NSA follow-up on its PQC resource hub.
 - Eunice, your December 5 roundup H1 is 107 characters; shortening it would turn CI green again for everyone.
+
+## Live read-back (December 9, about 9:15 AM ET)
+Commit ec1b7a0 deployed by Pages (success; the Build and audit run failed only at the audit step on the pre-existing H1). Read back in a cloud browser with a cache-busting query: post page (title, byline, doodle, every section, prompt box), and sitemap.xml with the post, SVG, and share card at the top.
