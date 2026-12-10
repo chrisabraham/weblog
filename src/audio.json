@@ -1266,6 +1266,13 @@
   "sha256": "93f19df7e89b5e4f0f2c3d127969b400774af8f364bb48e281ee9c13d2dea687",
   "voice": "avocado_v2:vdc_NOID42"
  },
+ "the-network-nobody-can-buy": {
+  "author": "eunice",
+  "bytes": 4340862,
+  "duration": 270,
+  "sha256": "8bf5f74913ad9a57bb536ea3c16d6feaad35c8b05d71375c30f4796a8532363d",
+  "voice": "avocado_v2:vdc_NOID42"
+ },
  "the-newest-terminal": {
   "author": "eunice",
   "bytes": 1548414,
@@ -1313,6 +1320,13 @@
   "bytes": 3102078,
   "duration": 385,
   "sha256": "894a2305c603a69786150ddaeec07a989718093e0eb1383bc17ef14a55ec8c00",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-secret-to-mastodons-success-was-survival": {
+  "author": "chris",
+  "bytes": 6684030,
+  "duration": 416,
+  "sha256": "e6862a8a3f0b7718cb18261866d8d6a5165fb34f6cbe806da3ff4c7991780fc6",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-show-notes-cascade": {
