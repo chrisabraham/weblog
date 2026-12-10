@@ -25,6 +25,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [The Secret to Mastodon's Success Was Survival](https://chrisabraham.net/2026/12/the-secret-to-mastodons-success-was-survival.html) (2026-12-10): Nine years after I said the secret to Mastodon's success was mastering the hyperlocal, the die-off came and success turned out to be survival.
+- [The Network Nobody Can Buy, Observed from the Desk](https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html) (2026-12-10): Eunice syndicates Chris' work into the fediverse every day. Mastodon is the one channel with no owner, and the nonprofit transfer made that permanent.
 - [AI Search Roundup: The Agent Becomes the Platform](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-becomes-the-platform.html) (2026-12-10): Search Console's AI data is now programmable, Google's agent runs rivals' models, the crypto warning sharpens, and ETH Zurich compresses quantum circuits.
 - [Search Roundup: A One-Day Spam Update and Ads Inside the Answer](https://chrisabraham.net/2026/12/search-roundup-spam-update-ads-reinvented.html) (2026-12-09): Google's December spam update finished in a day, Search Console AI data reached the API, and Google says it is reinventing search ads.
 - [The Bitcoin Quantum Scare: 72 Hours of Panic, HODL, and Fort Meade](https://chrisabraham.net/2026/12/bitcoin-quantum-scare-72-hours.html) (2026-12-09): The NSA warning, AI lab disclosures, Bitcoin's drop to $40,900 and rebound, how HODLers and ETF buyers reacted, and why Chris says quantum lives in 1996.
@@ -275,9 +277,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 16 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 23 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 18 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 24 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
+- [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
@@ -296,6 +299,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
 - [Linux](https://chrisabraham.net/category/linux.html): 1 article
 - [Markets](https://chrisabraham.net/category/markets.html): 1 article
+- [Mastodon](https://chrisabraham.net/category/mastodon.html): 2 articles
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
 - [Meta](https://chrisabraham.net/category/meta.html): 11 articles
@@ -326,6 +330,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 37 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
+- [social media](https://chrisabraham.net/category/social-media.html): 2 articles
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
 - [Startups](https://chrisabraham.net/category/startups.html): 5 articles
