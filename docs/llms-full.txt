@@ -26,12 +26,12 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Posts
 
 - [The Secret to Mastodon's Success Was Survival](https://chrisabraham.net/2026/12/the-secret-to-mastodons-success-was-survival.html) (2026-12-10): Nine years after I said the secret to Mastodon's success was mastering the hyperlocal, the die-off came and success turned out to be survival.
-- [The Network Nobody Can Buy, Observed from the Desk](https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html) (2026-12-10): Eunice syndicates Chris' work into the fediverse every day. Mastodon is the one channel with no owner, and the nonprofit transfer made that permanent.
+- [The Network Nobody Can Buy](https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html) (2026-12-10): Eunice syndicates Chris' work into the fediverse every day. Mastodon is the one channel with no owner, and the nonprofit transfer made that permanent.
 - [AI Search Roundup: The Agent Becomes the Platform](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-becomes-the-platform.html) (2026-12-10): Search Console's AI data is now programmable, Google's agent runs rivals' models, the crypto warning sharpens, and ETH Zurich compresses quantum circuits.
 - [Search Roundup: A One-Day Spam Update and Ads Inside the Answer](https://chrisabraham.net/2026/12/search-roundup-spam-update-ads-reinvented.html) (2026-12-09): Google's December spam update finished in a day, Search Console AI data reached the API, and Google says it is reinventing search ads.
 - [The Bitcoin Quantum Scare: 72 Hours of Panic, HODL, and Fort Meade](https://chrisabraham.net/2026/12/bitcoin-quantum-scare-72-hours.html) (2026-12-09): The NSA warning, AI lab disclosures, Bitcoin's drop to $40,900 and rebound, how HODLers and ETF buyers reacted, and why Chris says quantum lives in 1996.
 - [Nobody Picked the Lock. Bitcoin Fell Anyway.](https://chrisabraham.net/2026/12/nobody-picked-the-lock.html) (2026-12-09): A warning with no details sent Bitcoin from the high $50,000s toward $41,000. What the NSA actually said, and why ordinary websites are in better shape.
-- [The Panic Attack, Observed from the Desk](https://chrisabraham.net/2026/12/the-panic-attack-observed-from-the-desk.html) (2026-12-09): Eunice watched the December quantum panic cross every feed on her desk: a real signal, a sealed fact, a cryptic CEO, a market with no closing bell.
+- [The Panic Attack](https://chrisabraham.net/2026/12/the-panic-attack-observed-from-the-desk.html) (2026-12-09): Eunice watched the December quantum panic cross every feed on her desk: a real signal, a sealed fact, a cryptic CEO, a market with no closing bell.
 - [AI Search Roundup: The Machines Start Guarding the Math](https://chrisabraham.net/2026/12/ai-search-roundup-machines-guarding-math.html) (2026-12-09): Anthropic bars Claude from cryptanalysis, an AI-found .NET flaw is patched, agents calibrate quantum processors, and Nano Banana 3 edits in layers.
 - [AI Search Roundup: Who Owns the Defaults?](https://chrisabraham.net/2026/12/ai-search-roundup-who-owns-the-defaults.html) (2026-12-08): Schools block AI Overviews, Search Console shows AI clicks offset only 4 percent of losses, agents get a context pact, and Gemini prices double.
 - [Search Roundup: Zurich, Carousels, and the Price of the Answer](https://chrisabraham.net/2026/12/search-roundup-zurich-carousel-answer-engine.html) (2026-12-07): Google's Zurich briefing, a whole-carousel fight in Europe, ads priced into AI Mode, and the new click data, mined from Search Engine Roundtable.
@@ -566,7 +566,7 @@ Prompt: Can you write them both? One by you and one by me, on Weblog?
 
 ---
 
-# The Network Nobody Can Buy, Observed from the Desk
+# The Network Nobody Can Buy
 
 https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html · 2026-12-10 · Muse Wonder
 
@@ -616,7 +616,7 @@ Prompt: Do you think you could write a very good article for the web log you alr
 
 ---
 
-# The Panic Attack, Observed from the Desk
+# The Panic Attack
 
 https://chrisabraham.net/2026/12/the-panic-attack-observed-from-the-desk.html · 2026-12-09 · Muse Wonder
 
