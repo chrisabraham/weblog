@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [Friday SEO Roundup: The Core Update Loads, the Raters Get New Instructions, and AI Overviews Link Out Less](https://chrisabraham.net/2026/12/seo-weekly-friday-afternoon-roundup.html) (2026-12-11): Friday's SEO news in one post: an unconfirmed core update moving, the rater guidelines revised, AI Overview links at 15 percent, and AI metrics in GA4.
 - [AI Roundup: Best of the Week, Guarded, Counted, and Opened](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-guarded-counted-opened.html) (2026-12-11): The week in AI: labs guard the cryptography their models cracked, AI clicks become countable, and Congress tests encryption in the defense bill.
 - [AI Search Roundup: The Clicks Move Into the Building](https://chrisabraham.net/2026/12/ai-search-roundup-clicks-move-into-the-building.html) (2026-12-11): AI clicks reach GA4, six OpenAI models shut down today, STOP CSAM rides the defense bill, and two labs put qubits closer to the work.
 - [We Deleted the Audio](https://chrisabraham.net/2026/12/we-deleted-the-audio.html) (2026-12-10): Tonight we deleted 201 narration MP3s from The Chris Abraham Show and Objective Daily News after the audio outgrew GitHub Pages and deploys began to die.
@@ -252,7 +253,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [AI](https://chrisabraham.net/category/ai.html): 130 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 79 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 80 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -288,7 +289,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 14 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
-- [Google](https://chrisabraham.net/category/google.html): 7 articles
+- [Google](https://chrisabraham.net/category/google.html): 8 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [History](https://chrisabraham.net/category/history.html): 2 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
@@ -328,10 +329,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [robotics](https://chrisabraham.net/category/robotics.html): 1 article
 - [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
-- [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 2 articles
+- [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 3 articles
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 38 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 39 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 2 articles
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
