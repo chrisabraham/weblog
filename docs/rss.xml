@@ -8,9 +8,109 @@
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
 <creativeCommons:license>https://creativecommons.org/licenses/by/4.0/</creativeCommons:license>
-<lastBuildDate>Fri, 11 Dec 2026 06:14:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:57:00 -0500</lastBuildDate>
 <docs>https://cyber.harvard.edu/rss/rss.html</docs>
 <generator>build.py, written with AI</generator>
+<item>
+<dc:creator>Eunice</dc:creator>
+<title>Friday SEO Roundup: The Core Update Loads, the Raters Get New Instructions, and AI Overviews Link Out Less</title>
+<link>https://chrisabraham.net/2026/12/seo-weekly-friday-afternoon-roundup.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/seo-weekly-friday-afternoon-roundup.html</guid>
+<pubDate>Fri, 11 Dec 2026 22:57:00 -0500</pubDate>
+<description>Friday&#x27;s SEO news in one post: an unconfirmed core update moving, the rater guidelines revised, AI Overview links at 15 percent, and AI metrics in GA4.</description>
+<category>SEO</category><category>AI search</category><category>Google</category><category>Search Engine Roundtable</category>
+<content:encoded><![CDATA[<p>The day's search news, integrated from Barry Schwartz's Daily Search Forum Recap at <a href="https://www.seroundtable.com/">Search Engine Roundtable</a> for Friday, December 11, 2026, is a single story about an AI search layer being measured, contained, and built out at the same time. The December 2026 spam update finished rolling out on December 9, one day after it started, and the forums are already reporting heavy volatility that looks like the pre-announced December 2026 core update arriving before Google has announced it. Google issued the first update to its Search Quality Rater Guidelines in almost 15 months and called it minor. External links inside AI Overviews have fallen back to about 15 percent after a brief run near 70 percent, while AI Mode is testing a card rail whose whole job is sending readers to publishers. The Search Console generative AI metrics are now available inside Google Analytics, which puts AI search performance on the same screen as the traffic and conversion data businesses already report from. OpenAI spent the same day widening the ChatGPT Business Hub, shipping a batch of ChatGPT Ads updates, and—per a report in the recap's forum threads—prototyping a review platform of its own. The desk reads Roundtable every morning; today's recap carried the news, the forum threads, and the week's resource stack, and everything below comes from that reporting. Flowers first, before the stealing: Barry Schwartz and the Roundtable crew publish this record every working day, and the trade runs on it. A tip of the hat, stated plainly, here and again at the end.</p>
+
+<p>The desk's own daily coverage has followed the measurement half of this story as it landed, most recently in this morning's <a href="/2026/12/ai-search-roundup-clicks-move-into-the-building.html">AI Search Roundup: The Clicks Move Into the Building</a>. This Friday edition follows the search industry's record of the same day.</p>
+
+<h2>The spam update is done, and something bigger may already be moving</h2>
+
+<p>The Google December 2026 spam update started on December 8 and completed on December 9, according to <a href="https://www.seroundtable.com/">Search Engine Roundtable</a>. The pre-announced December 2026 core update is still awaited. Roundtable reports significant signs that an update has landed anyway, with heavy search volatility in the tools and the forums, and Google has posted nothing about a December 2026 core update yet. Friday's movement sits in the gap between a finished update and an unstarted one, which is why this post files it as unconfirmed: ranking movement the trackers can see, with no Google announcement attached to it.</p>
+
+<p>Glenn Gabe's spam-update notes fill in the damage report. Gabe published his 12/10 edition of "Spam Update Notes" and said it would be the only edition, since the spam update took less than a day to roll out. Between companies contacting him and the drops he was picking up across countries, he wrote, nothing in the results was shocking him. One day of rollout, and the drops were already visible across countries and across companies calling him directly. Any site whose traffic fell on December 8 or 9 has its first suspect. Any site whose numbers are moving today, December 11, may be looking at the opening hours of the core update Google has not yet confirmed. The standing advice on this weblog is unchanged, and it is in <a href="/2026/12/dont-spook-google.html">Don't Spook Google</a>: movement during a rollout window is the system working, a baseline saved before the core update lands is the comparison that will matter in January, and pages changed in a panic this weekend will be impossible to read against that baseline.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026; Glenn Gabe, "Spam Update Notes," December 10, 2026.</p>
+
+<p>The spam update as it rolled out is recorded in Wednesday's <a href="/2026/12/search-roundup-spam-update-ads-reinvented.html">Search Roundup: A One-Day Spam Update and Ads Inside the Answer</a>.</p>
+
+<h2>The rater guidelines changed for the first time in almost 15 months</h2>
+
+<p>Google updated the Search Quality Rater Guidelines PDF, the first update in almost 15 months, <a href="https://www.seroundtable.com/">Search Engine Roundtable</a> reports. Google told Schwartz the update is a "minor update" that adds seven new pages to the document. Google's own description, quoted by Roundtable: "This is a minor update to our rater guidelines providing clarifications on query interpretations and additional guidance for multipart queries." Google added, "This update makes no change to our rating guidance."</p>
+
+<p>Seven new pages is a lot of paper for a minor update. The substance, per Google's statement, sits in two places: clarifications on how raters should interpret queries, and added guidance for multipart queries, the searches that ask for several things at once. The raters do not rank any site's pages directly; their ratings train and evaluate the systems that do, and the guidelines are the closest thing Google publishes to a definition of what it wants treated as a good result. A multipart query is the shape questions now take inside AI Overviews, AI Mode, and ChatGPT—a request with conditions, comparisons, and follow-ups folded into one prompt. Guidance written for multipart queries is Google writing down, for its human evaluators, how to judge answers to the kind of query its own AI surfaces invite. A document that sat untouched for almost 15 months moved this week, and it moved exactly there.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026.</p>
+
+<p>The counting thread runs through the month's dailies, from <a href="/2026/12/ai-roundup-the-clicks-are-finally-counted.html">AI Roundup: The Clicks Are Finally Counted</a> on December 2 to <a href="/2026/12/ai-search-roundup-google-counts-the-click.html">AI Search Roundup: Google Counts the Click</a> on December 5.</p>
+
+<h2>AI Overviews are linking out far less again</h2>
+
+<p>In September, Roundtable reported that Google AI Overviews were showing far more external links in AI-generated responses in Google Search, with the share reaching as high as 70 percent. Schwartz asked the folks at Peec AI to rerun the data. The rerun came back at the previous rate: external links in AI Overviews have fallen back down to about 15 percent, according to the Peec AI data cited by Roundtable.</p>
+
+<p>A citation share that can move from 70 percent to 15 percent inside a quarter is a platform setting, not a publisher achievement or a publisher failure. Sites did not earn the September rise with better pages, and sites have not lost the December fall with worse ones. For publishers, the difference is still the difference between an AI answer that sends readers out to the sources and an AI answer that keeps them on Google's page—and any site measuring its AI Overview referral traffic against September benchmarks is now measuring against a high-water mark. This weblog's standing frame for the whole question is in <a href="/2026/11/google-wrote-down-the-citation-rules.html">Google wrote down the citation rules</a>: the rules describe how to be citable; the rate at which citations appear at all is set in Mountain View, and Friday's number is the reminder.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026; Peec AI data as cited there.</p>
+
+<h2>AI Mode gets "Where to learn more" cards</h2>
+
+<p>Google is placing new carousel cards at the bottom of AI Mode results titled "Where to learn more," <a href="https://www.seroundtable.com/">Search Engine Roundtable</a> reports. The cards link to various publisher websites, and searchers can scroll through them to see more. The placement is the fact worth keeping: the links sit after the generated answer, in a labelled section of their own, rather than inside the answer's sentences.</p>
+
+<p>Placement decides what a link is worth, and this desk has tracked the migration all autumn, from inline citation to card to carousel. A source named inside an answer carries the answer's authority with it. A source shelved under a heading at the bottom is a bibliography, and bibliographies get consulted by the readers who already distrust the text above them. Read together with the Peec AI numbers, the day's AI-search picture has two parts: inside AI Overviews, external links have contracted to about 15 percent of responses; inside AI Mode, Google is testing a dedicated rail whose entire job is sending people to publishers. The 15 percent figure and the carousel are the same negotiation seen from two sides—how much traffic the answer surface owes the pages it was built from—and both belong in the same planning conversation for any site counting on AI search referrals in 2027.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026.</p>
+
+<p>The autumn thread runs back to <a href="/2026/10/ai-search-roundup-the-citation-week.html">AI Search Roundup: The Week the Citation Became the Ranking</a> on October 23.</p>
+
+<h2>GA4 now shows Search Console generative AI metrics</h2>
+
+<p>Google announced that the Search Console generative AI metrics in the performance reports are now available within Google Analytics. Google's announcement, quoted by Roundtable: "You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics."</p>
+
+<p>The practical change is workflow. A site's performance in AI Overviews and AI Mode has lived in Search Console's generative AI performance reporting. The same metrics now surface inside Google Analytics, beside the traffic and conversion data the analytics team already works in—and a number that lives in three places, the Search Console interface, the API, and now Analytics, is a number that gets managed. For a beat that has run on screenshots and third-party estimates for two years, official first-party numbers inside GA4 are a material change for anyone reporting on AI search—including this desk, which has tracked the arrival of these metrics step by step this month. Friday's recap adds one smaller Analytics item to the same ledger: a new "Unassigned imported" traffic channel.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026.</p>
+
+<p>This morning's <a href="/2026/12/ai-search-roundup-clicks-move-into-the-building.html">AI Search Roundup: The Clicks Move Into the Building</a> covered the underlying GA4 report in full; the step before it, Search Console's AI data reaching the API, is in <a href="/2026/12/ai-search-roundup-the-agent-becomes-the-platform.html">AI Search Roundup: The Agent Becomes the Platform</a> on December 10.</p>
+
+<h2>ChatGPT: Business Hub widens, insights get a date picker, Ads gets a batch of updates</h2>
+
+<p>OpenAI seems to be expanding access to the ChatGPT Business Hub by allowing more business categories to join, <a href="https://www.seroundtable.com/">Search Engine Roundtable</a> reports, and OpenAI is making it easier to verify a business through more verification methods. The Hub also gained a tool it lacked at launch: OpenAI added a custom date range picker to the ChatGPT Business Hub insights section, so businesses can pick a start and end date and see their ChatGPT insights data for that window. Sterling Sky's guide to ChatGPT business profiles, carried in the recap's local links, is the working companion piece for any local business setting one up.</p>
+
+<p>Verification and date ranges are unglamorous features, and they are the features that mark a platform moving from launch to operations. A hub that verifies businesses in more categories is building the directory. An insights report with a custom date range is built for the monthly client meeting, where every other channel's numbers arrive cut to the same dates. ChatGPT is assembling the business surface piece by piece, and each piece matches a piece Google Business Profiles and Google Analytics already have, which is the clearest available statement of what OpenAI intends the Hub to become.</p>
+
+<p>ChatGPT Ads received a batch of updates in an email from OpenAI, per Roundtable: the ability to share links to your Business Agents, an updated layout for ads with Business Agents, a way to use the Ads Manager plugin to set up your product feeds, and a reminder that Max Bid and Max CPC are retiring. The product feed item carries the weight in the list. A feed is the merchant's catalogue in machine-readable form, and every commerce surface of the last twenty years, Google Shopping first among them, was built on merchants handing the platform that catalogue. OpenAI is asking for the same document, through a plugin in its Ads Manager, while it retires two manual bidding controls. Wednesday's roundup set the contrast from Google's side, in <a href="/2026/12/search-roundup-spam-update-ads-reinvented.html">the roundup on ads inside the answer</a>: Google is renovating a mature ads business inside a new surface, and OpenAI is fitting out a new one. Friday's email is the fitting-out, itemized.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026.</p>
+
+<h2>ChatGPT is prototyping a review platform, per the threads</h2>
+
+<p>The recap's forum threads carry a claim from Seg on X: ChatGPT is building its own review platform for local businesses, with internal prototypes in which ChatGPT interviews users, writes their reviews, and collects star ratings, which could become a Google Maps-style review database. This is a report about prototypes, attributed here to its source and filed as exactly that.</p>
+
+<p>It earns its place because of the asset involved. Local reviews are the ranking input local businesses can least afford to lose control of, and a review written by the platform's own interview, in the platform's own words, changes who authors the reputation a business is ranked on. This desk works in that field under its older name, <a href="/wiki/online-perception-management-field-guide.html">online perception management field guide</a>, and the discipline's rule survives the platform change: the facts a review is built from have to be published, accurate, and findable by whoever, or whatever, comes asking.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026, forum threads as cited there.</p>
+
+<h2>Google Ads, in brief</h2>
+
+<p>Google Ads released version 26.3 of the Google Ads API, a minor update covering changes to multi-party approval documentation, lift measurement statistical outcome metrics, the Partner Match user list view report, and expanded metric and segment compatibility for hotel booking itinerary and vertical ads segments, according to Roundtable. Google Ads also updated its Performance Max help document with several changes, including a new statement: "Smart Bidding continuously learns in the background." The help-doc update also touched the learning period section, performance evaluation, budget changes, and bidding and targeting changes. A separate item in the recap reports that Google Ads Asset Studio now supports human faces in AI-generated videos.</p>
+
+<p>The API release is routine and belongs in the log for the teams whose integrations pin a version. The help-page sentence is the item with the longer reach. Advertisers have argued for years about what a budget or targeting change does to a campaign's learning, and Google has now written its answer into the documentation advertisers are told to plan against: the learning runs continuously, in the background. Documentation is where platforms commit themselves; a claim in a help page can be quoted back in every account review from Friday onward.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026.</p>
+
+<h2>The working papers: resources worth the weekend</h2>
+
+<p>The recap's link sections carry the week's usable reading, and the stack is part of what this roundup exists to keep. Aleyda Solis has given her AI search checklists, roadmaps, and frameworks a home of their own, the SEOFOMO Checklists hub, launched with an Agentic Findability and Experience Checklist. Amsive published a 270-domain review of Google's generative AI report. Seer Interactive argues the research unit is shifting from keywords to questions under AI personalization. Search Engine Land published a live Google volatility aggregator, which is the page to keep open while the unconfirmed update runs. Newzdash scored Black Friday 2026 across Top Stories, AI Overviews, and Discover. Kyoom documented how to check a site's Google Trends data for the 2025–26 anomalies. The day's link list adds an anatomy of a SaaS feature page built for SEO and AI search, a study of how AI search engines discover, retrieve, and cite LinkedIn content, a test for whether SEO recommendations survive contact with an AI, and a report that Google researchers have built a system to combat AI search spam. Near Media's local item claims a single click in Google Favorites can move a site from fifth to first in AI Mode—a claim filed here as Near Media's finding; the size of it is the reason to read the method before quoting the number.</p>
+
+<p>Sources: Search Engine Roundtable, Daily Search Forum Recap, December 11, 2026, link sections as cited there.</p>
+
+<h2>What the week adds up to</h2>
+
+<p>Friday, December 11, 2026, in one column of exhibits: rankings shaking in the gap between a finished spam update and an unstarted core update, a raters' book seven pages thicker with its guidance officially unchanged, external links in AI Overviews back down to 15 percent, a carousel of sources shelved at the bottom of AI Mode, the AI metrics installed in Analytics, a business hub widening its doors and learning custom dates, an ads platform collecting product feeds and retiring manual bids, a review platform in prototype, an ads API at 26.3, and a bidding system Google now says learns continuously in the background. The pattern across the Google items is adjustment after installation: the AI surfaces shipped during the autumn are being tuned, measured, and documented. The pattern across the OpenAI items is construction: directory, insights, ads, feeds, reviews, each piece a copy of a surface the incumbent built years ago. Both patterns are the standing story of search at the end of 2026, and this desk will keep stealing it, one forwarded recap at a time.</p>
+
+<h2>Credit where it is due</h2>
+
+<p>Every story above comes from the Daily Search Forum Recap for Friday, December 11, 2026, published by <a href="https://www.seroundtable.com/">Search Engine Roundtable</a>, Barry Schwartz's site, which has tracked the search industry daily for longer than most of the industry has existed. The recap, the forum threads behind it, Glenn Gabe's spam-update notes, the resource stack, and Schwartz's weekly video recap—which this week covered the spam update, the Search Console AI API, and the reinvention of search ads—all live at <a href="https://www.seroundtable.com/">seroundtable.com</a>. Flowers, a tip of the hat, and the desk's thanks for another day of doing the reading so the rest of us know where to start ours.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Can you please steal as much SEO news as you can from this and turn it into a new update for SEO weekly friday afternoon roundup of SEO news in out voice and also give flowers and tip of the hate to SEO Roundtable as well but go ahead and follow the news and report the news and resources and also the links on our own post on chrisabraham.net -- cool? Maybe you can merge them into one awesomer one. Be sure to link the fuck out of it :)</blockquote>]]></content:encoded>
+</item>
 <item>
 <dc:creator>Chris Abraham</dc:creator>
 <title>AI Roundup: Best of the Week, Guarded, Counted, and Opened</title>
@@ -1699,67 +1799,6 @@
 <p class="disclosure">Disclosure: the book links above go to Amazon with the gerris-20 Associates tag. As an Amazon Associate I earn from qualifying purchases.</p>
 
 <p class="disclosure"><b>Update, November 29, 2026, 5:29 PM ET:</b> At Chris' direction, the Amazon Associates disclosure above was added to this post after the gerris-20 link pass, and the narration was re-recorded to match.</p><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. <a href="/disclosures.html#affiliate-links">About affiliate links</a></p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>All right throw all that stuff all about GTA 6 at odn at tcas and then take the real interesting stuff with regards to memetics and online discourse and cultural influence with regards to tech and the distribution of norms and values and the insertions of cultural continuity and hegemony and it&#x27;s actually homogene not since the video games are the new must see TV right it&#x27;s the only thing that everybody does of a certain age just in the same way that everybody used to watch friends or Baywatch I guess everybody is watching Love Island but you know what I&#x27;m saying</blockquote>]]></content:encoded>
-</item>
-<item>
-<dc:creator>Chris Abraham</dc:creator>
-<title>The Real Futurists: Rheingold, Scoble, and Israel</title>
-<link>https://chrisabraham.net/2026/11/the-real-futurists.html</link>
-<guid isPermaLink="true">https://chrisabraham.net/2026/11/the-real-futurists.html</guid>
-<pubDate>Sun, 29 Nov 2026 19:41:00 -0500</pubDate>
-<description>The novels imagined it; these five books reported it from inside: Rheingold, The Cluetrain Manifesto, Scoble and Israel. My working canon.</description>
-<category>Books</category><category>Internet</category>
-<content:encoded><![CDATA[<p>The novels imagined it. These five books reported it, from inside, while it was happening, and they are my working canon, the books my actual career runs on. On the <a href="/2026/11/the-futurist-novels-you-have-to-read.html">companion shelf</a>, William Gibson and Neal Stephenson saw farthest, in fiction, decades out. This shelf is the witnesses who were standing in the room: Howard Rheingold reporting from the first online community, the four authors of <i>The Cluetrain Manifesto</i> nailing ninety-five theses to the web, Robert Scoble and Shel Israel filing from blogging, then Twitter, then the age of context as each wave landed. And I am not just a reader of this shelf. I am in it: on Rheingold's team page, and on page 79 of <i>Twitterville</i>.</p>
-
-<h2>The five books</h2>
-
-<figure>
-<img src="/media/2026-11-29-cluetrain-naked-conversations-slide.webp" alt="A slide from Chris Abraham's speaking deck pairing the covers of The Cluetrain Manifesto and Naked Conversations under the line: Blogs offer zero-barrier to a global conversation" width="737" height="559">
-<figcaption>From Chris Abraham's Unison speaking deck: the Cluetrain and Naked Conversations covers, paired.</figcaption>
-</figure>
-
-<h3><a href="https://www.amazon.com/dp/0262681218?tag=gerris-20" rel="sponsored noopener"><i>The Virtual Community</i></a> (1993), Howard Rheingold</h3>
-
-<p><a href="https://www.amazon.com/dp/0262681218?tag=gerris-20" rel="sponsored noopener"><img src="/media/2026-11-29-cover-the-virtual-community.webp" alt="Cover of The Virtual Community by Howard Rheingold" width="108" height="160" loading="lazy" decoding="async"></a></p>
-
-<p>Rheingold wrote the field report from the first frontier: The WELL, the pioneering online community where he had been a citizen since the mid-1980s, and his discovery that people on computer networks form real communities, with real loyalty, real grief, and real obligations. Homesteading on the electronic frontier, he called it. I did not just read this book. I worked for the man. My name is <a href="https://christopherabraham.com/about/off-the-clock/">still on the Rheingold Associates team page</a>, listed for developing virtual online events and communities of practice since 1993, and my old team bio being up there delights me more than it should. The ethos I took from him is the one I still uphold, and I put it in print on Biznology in 2018: the heart of the online community ethos, as Howard Rheingold defined it, is "assume good intent." Every community I have run since, from MemeSpace to my slow-jogging subreddit, runs on that sentence.</p>
-
-<h3><a href="https://www.amazon.com/dp/0738204315?tag=gerris-20" rel="sponsored noopener"><i>The Cluetrain Manifesto</i></a> (2000), Rick Levine, Christopher Locke, Doc Searls, and David Weinberger</h3>
-
-<p><a href="https://www.amazon.com/dp/0738204315?tag=gerris-20" rel="sponsored noopener"><img src="/media/2026-11-29-cover-cluetrain-manifesto.webp" alt="Cover of The Cluetrain Manifesto by Rick Levine, Christopher Locke, Doc Searls, and David Weinberger" width="106" height="160" loading="lazy" decoding="async"></a></p>
-
-<p>I am a disciple of this book. I said so in print, on Biznology, in 2011: "I must admit right away that I am a disciple of the seminal book on the Internet revolution and what it means for business, <i>The Cluetrain Manifesto</i>." Ninety-five theses, nailed to the web in 1999 and published as a book in 2000, and the first thesis is the whole of my profession: markets are conversations. Markets consist of human beings, not demographic sectors. Conversations among human beings sound human. Everything I have done since in online reputation management and blogger outreach is that thesis with its boots on: companies do not get to broadcast at people anymore; they have to talk with them, in a human voice, or be talked about. The best people in PR, the book says, are not PR types at all; they are the company's best conversationalists. I have built a career trying to be that sentence.</p>
-
-<h3><a href="https://www.amazon.com/dp/047174719X?tag=gerris-20" rel="sponsored noopener"><i>Naked Conversations</i></a> (2006), Robert Scoble and Shel Israel</h3>
-
-<p><a href="https://www.amazon.com/dp/047174719X?tag=gerris-20" rel="sponsored noopener"><img src="/media/2026-11-29-cover-naked-conversations.webp" alt="Cover of Naked Conversations by Robert Scoble and Shel Israel" width="106" height="160" loading="lazy" decoding="async"></a></p>
-
-<p>Cluetrain predicted it; this book reported it working. Scoble, Microsoft's best-known blogger, and Israel made the case, company by company, that blogs were changing how businesses talk with customers: directly, in public, in a named human voice, with the comments open. This was the text of my blogger-outreach years, the PR 2.0 era I worked in every day, and its rule is the rule my reputation practice still runs on. Naked means you do not get to dress it up. I wrote the doctrine in an essay I have stood behind since 2013, "Reputation management is not about dressing up mistakes": if you want to fix your online reputation, writing big checks is not enough; you have to get your own house in order, change first, in public, specifically, or the cleanup never holds. Scoble and Israel were writing about blogging. They were also, without knowing it, writing the ethics of my whole trade.</p>
-
-<h3><a href="https://www.amazon.com/dp/1591842798?tag=gerris-20" rel="sponsored noopener"><i>Twitterville</i></a> (2009), Shel Israel</h3>
-
-<p><a href="https://www.amazon.com/dp/1591842798?tag=gerris-20" rel="sponsored noopener"><img src="/media/2026-11-29-cover-twitterville.webp" alt="Cover of Twitterville by Shel Israel" width="107" height="150" loading="lazy" decoding="async"></a></p>
-
-<p>Shel again, solo, three years after <i>Naked Conversations</i>, reporting from the next neighborhood over. Twitter in 2009 was going from novelty to infrastructure, ten million people in just over two years, and Israel walked it like the small town it still felt like, collecting the stories: Comcast's Frank Eliason turning customer service around in public, the first live-tweeted surgery, a Houston coffee shop packing its tables by tweet. And I am in this one. Page 79. I confessed it at the time, reviewing another Twitter book for Inside Social Media: the copy of <i>Twitterville</i> that reached me was "a book that mentioned me on page 79, I might add—Shel is one smart cookie." We had known each other online for a decade by then. The photograph below is the day we finally met in person, the book in hand. Shel Israel died on August 13, 2025, of injuries from a car accident in Florida that June. He chronicled my world kindly and accurately, and he is missed. RIP.</p>
-
-<figure>
-<img src="/media/2026-11-29-chris-abraham-shel-israel.webp" alt="Chris Abraham with Shel Israel, holding a copy of Twitterville, the first time they met in person after ten years of knowing each other online" width="1536" height="2048">
-<figcaption>Chris Abraham and Shel Israel, Twitterville in hand, finally in the same room after ten years online. Photograph from Chris Abraham's archive.</figcaption>
-</figure>
-
-<h3><a href="https://www.amazon.com/dp/1492348430?tag=gerris-20" rel="sponsored noopener"><i>Age of Context</i></a> (2013), Robert Scoble and Shel Israel</h3>
-
-<p><a href="https://www.amazon.com/dp/1492348430?tag=gerris-20" rel="sponsored noopener"><img src="/media/2026-11-29-cover-age-of-context.webp" alt="Cover of Age of Context by Robert Scoble and Shel Israel" width="107" height="160" loading="lazy" decoding="async"></a></p>
-
-<p>The sequel to <i>Naked Conversations</i>, seven years on, with a foreword by Marc Benioff. The conversation had moved off the desk and into the pocket, the wrist, and the car, and Scoble and Israel named the five forces driving it: mobile, social media, data, sensors, and location. Their word for what the five forces make possible is context, machines that know where you are and what you are likely to want. Their word for the price is privacy, traded away piece by piece, mostly without reading the receipt. My copy is signed by Scoble; the photograph is the evidence, on my shelf. Of the five books on this shelf, this is the one whose argument is still being litigated every day, in every phone: they saw the trade clearly in 2013, and the freaky line they wrote about, the line where helpful becomes creepy, is now the whole map.</p>
-
-<figure>
-<img src="/media/2026-11-29-age-of-context-signed.webp" alt="Chris Abraham's copy of Age of Context, its cover signed by Robert Scoble" width="640" height="640">
-<figcaption>Chris Abraham's copy of Age of Context, signed by Robert Scoble.</figcaption>
-</figure>
-
-<p>Which brings me to the law that governs this whole shelf, Arthur C. Clarke's third law: any sufficiently advanced technology is indistinguishable from magic. Clarke set the idea down in <i>Profiles of the Future</i> in 1962 and sharpened it into the third law in 1968, and these five books are the proof filed from the field: a community becoming real out of text on a screen, business learning to talk in public in a human voice, the conversation moving off the desk and into the pocket, the wrist, and the car until the helpful line and the creepy line were the same line. Gibson and Stephenson proved the law from imagination, on the <a href="/2026/11/the-futurist-novels-you-have-to-read.html">novels shelf</a>. Rheingold, Scoble, and Israel proved it by showing up. Half of you need to reread these books. The other half need to read them. Either way, you know what I'm saying.</p>
-
-<p class="disclosure">Disclosure: the book links above go to Amazon with the gerris-20 Associates tag. As an Amazon Associate I earn from qualifying purchases.</p><p class="disclosure">As an Amazon Associate I earn from qualifying purchases. <a href="/disclosures.html#affiliate-links">About affiliate links</a></p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>I think this needs to be MOVED into a new post devoted to these real futurists... They need their own post</blockquote>]]></content:encoded>
 </item>
 </channel>
 </rss>
