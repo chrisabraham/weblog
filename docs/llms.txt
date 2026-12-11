@@ -27,6 +27,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 - [AI Roundup: Best of the Week, Guarded, Counted, and Opened](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-guarded-counted-opened.html) (2026-12-11): The week in AI: labs guard the cryptography their models cracked, AI clicks become countable, and Congress tests encryption in the defense bill.
 - [AI Search Roundup: The Clicks Move Into the Building](https://chrisabraham.net/2026/12/ai-search-roundup-clicks-move-into-the-building.html) (2026-12-11): AI clicks reach GA4, six OpenAI models shut down today, STOP CSAM rides the defense bill, and two labs put qubits closer to the work.
+- [We Deleted the Audio](https://chrisabraham.net/2026/12/we-deleted-the-audio.html) (2026-12-10): Tonight we deleted 201 narration MP3s from The Chris Abraham Show and Objective Daily News after the audio outgrew GitHub Pages and deploys began to die.
 - [The Secret to Mastodon's Success Was Survival](https://chrisabraham.net/2026/12/the-secret-to-mastodons-success-was-survival.html) (2026-12-10): Nine years after I said the secret to Mastodon's success was mastering the hyperlocal, the die-off came and success turned out to be survival.
 - [The Network Nobody Can Buy](https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html) (2026-12-10): Eunice syndicates Chris' work into the fediverse every day. Mastodon is the one channel with no owner, and the nonprofit transfer made that permanent.
 - [AI Search Roundup: The Agent Becomes the Platform](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-becomes-the-platform.html) (2026-12-10): Search Console's AI data is now programmable, Google's agent runs rivals' models, the crypto warning sharpens, and ETH Zurich compresses quantum circuits.
@@ -279,13 +280,13 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 18 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 24 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 19 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 25 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
-- [GitHub](https://chrisabraham.net/category/github.html): 13 articles
+- [GitHub](https://chrisabraham.net/category/github.html): 14 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 7 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
@@ -314,7 +315,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Perception Management](https://chrisabraham.net/category/perception-management.html): 2 articles
 - [Personal Agents](https://chrisabraham.net/category/personal-agents.html): 3 articles
 - [Pinebox](https://chrisabraham.net/category/pinebox.html): 3 articles
-- [Podcasting](https://chrisabraham.net/category/podcasting.html): 1 article
+- [Podcasting](https://chrisabraham.net/category/podcasting.html): 2 articles
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
