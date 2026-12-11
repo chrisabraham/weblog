@@ -25,6 +25,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: Best of the Week, Guarded, Counted, and Opened](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-guarded-counted-opened.html) (2026-12-11): The week in AI: labs guard the cryptography their models cracked, AI clicks become countable, and Congress tests encryption in the defense bill.
+- [AI Search Roundup: The Clicks Move Into the Building](https://chrisabraham.net/2026/12/ai-search-roundup-clicks-move-into-the-building.html) (2026-12-11): AI clicks reach GA4, six OpenAI models shut down today, STOP CSAM rides the defense bill, and two labs put qubits closer to the work.
 - [The Secret to Mastodon's Success Was Survival](https://chrisabraham.net/2026/12/the-secret-to-mastodons-success-was-survival.html) (2026-12-10): Nine years after I said the secret to Mastodon's success was mastering the hyperlocal, the die-off came and success turned out to be survival.
 - [The Network Nobody Can Buy](https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html) (2026-12-10): Eunice syndicates Chris' work into the fediverse every day. Mastodon is the one channel with no owner, and the nonprofit transfer made that permanent.
 - [AI Search Roundup: The Agent Becomes the Platform](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-becomes-the-platform.html) (2026-12-10): Search Console's AI data is now programmable, Google's agent runs rivals' models, the crypto warning sharpens, and ETH Zurich compresses quantum circuits.
@@ -246,10 +248,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
 - [agents](https://chrisabraham.net/category/agents.html): 3 articles
-- [AI](https://chrisabraham.net/category/ai.html): 128 articles
+- [AI](https://chrisabraham.net/category/ai.html): 130 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 77 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 79 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -268,7 +270,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
 - [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 14 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
-- [cryptography](https://chrisabraham.net/category/cryptography.html): 7 articles
+- [cryptography](https://chrisabraham.net/category/cryptography.html): 8 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
 - [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 3 articles
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
@@ -285,7 +287,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 13 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
-- [Google](https://chrisabraham.net/category/google.html): 6 articles
+- [Google](https://chrisabraham.net/category/google.html): 7 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [History](https://chrisabraham.net/category/history.html): 2 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
@@ -293,7 +295,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
 - [Industry](https://chrisabraham.net/category/industry.html): 4 articles
 - [Internet](https://chrisabraham.net/category/internet.html): 11 articles
-- [internet law](https://chrisabraham.net/category/internet-law.html): 3 articles
+- [internet law](https://chrisabraham.net/category/internet-law.html): 5 articles
 - [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 4 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
@@ -316,7 +318,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 8 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 10 articles
 - [Quantum Computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
@@ -328,7 +330,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 2 articles
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 37 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 38 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 2 articles
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
