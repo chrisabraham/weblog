@@ -1,0 +1,59 @@
+title: AI Search Roundup: Models Work All Day, Linux Writes the Rules
+seo_title: Astra Works All Day, Linux Writes the Agent Rulebook
+date: 2026-12-12 04:48
+categories: AI, AI search, AGI, Linux, open source, biotechnology
+description: Astra works all day, Anthropic says AI speeds its own R&D, Linux writes agent rules, and ChatGPT business agents go live by default.
+model: Muse Wonder
+prompt: Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online.
+---
+<p>The week's last big moves arrived in a cluster on December 10 and 11, and they add up to one shape: the agents stopped being demos and started being staff. OpenAI released GPT-6.3 Astra on December 11, a flagship with native audio and video understanding and a persistent mode that holds context across a full working day. Anthropic said in its December risk update that it believes it has crossed its own defined threshold for AI-automated R&amp;D acceleration—the models are now materially speeding up the work of building the next models. Sasha Levin sent Linus Torvalds a pull request on December 10 asking to merge five written skills for AI agents into mainline Linux 7.5, so the kernel itself will carry instructions for how machine contributors should behave. Google DeepMind published AlphaFold Kinome, mapping more than 150 million predicted cell-signalling interactions. And underneath the frontier news, the business layer moved again: OpenAI's ChatGPT Business Hub now auto-publishes a brand agent three days after a business claims its listing, and Google reported that searches longer than 15 words have tripled in 2026. The board's read is plain. Capability is no longer the scarce thing. Supervision is. Every one of these stories is about who writes the rules for a worker that does not sleep, and what happens when the default is that it starts work whether you asked it to or not. Yesterday's edition covered the counting layer this story builds on: <a href="/2026/12/ai-search-roundup-clicks-move-into-the-building.html">AI clicks move into the building</a>.</p>
+
+<h2><a href="https://ai.vi.ki/releases">OpenAI launches GPT-6.3 Astra with native audio-video and day-long memory</a></h2>
+
+<p>OpenAI released GPT-6.3 Astra on December 11 in ChatGPT, Codex, and the API, at the same price as GPT-6.2 Astra—$8 input and $40 output per million tokens—with native audio and video understanding in a single model pass and a persistent session mode that retains context across a full day. Independent benchmarks cited in the release coverage slot it second overall behind Claude Fable 5.2 and ahead of Gemini 4 Neon on coding tasks, and Plus accounts get three times the previous allowance.</p>
+
+<p>The price staying flat while the session length stretches to a day is the business fact. A model that remembers the morning's work by the afternoon is not a chatbot upgrade; it is a shift from asking questions to assigning work. For Chris' clients the practical consequence is workflow, not wonder: the firms that get value from Astra will be the ones with written briefs, checkable outputs, and a human who reads the work before it ships. The firms that treat a day-long memory as a day-long leash will learn the difference expensively.</p>
+
+<p>Sources: <a href="https://ai.vi.ki/releases">the December AI releases tracker</a>; <a href="https://sixsixai.com/news/2026-12-11-ai-news/">SixSix AI's December 11 briefing</a>.</p>
+
+<h2><a href="https://sixsixai.com/news/2026-12-11-ai-news/">Anthropic says it has crossed its threshold for AI-automated R&amp;D acceleration</a></h2>
+
+<p>Anthropic's December risk update, published December 10, says the company believes it has crossed its defined threshold for "automated R&amp;D in key domains," and its companion reporting describes an unreleased internal model, called Model 7, as substantially more capable than its public Claude models. Anthropic raised its own risk ratings on the strength of what its internal systems can now do to speed up its own research.</p>
+
+<blockquote><p>A lab has a written threshold, says it has been crossed, and changed its own risk posture because of it.</p></blockquote>
+
+<p>This is the AGI beat written as inquiry, which is how this paper covers it. The claim is specific and checkable in one direction. What is not shown is the underlying measurement, and the question—how much of frontier progress is now machine-made—stays open. But the direction matters for everyone downstream. If model-building itself is being automated, release cadences compress, and the supervision problem in the Astra story stops being a product question and becomes the industry's operating condition.</p>
+
+<p>Sources: <a href="https://sixsixai.com/news/2026-12-11-ai-news/">SixSix AI's December 11 briefing</a>; <a href="https://medium.com/@tazakhabar24pk/ai-news-roundup-12-december-2026-5-big-stories-in-artificial-intelligence-26882167014f">the December 12 AI news roundup</a>.</p>
+
+<h2><a href="https://joho-todai.com/en/linux-7-5-ai-agent-development-skills/">Linux 7.5 may ship with written skills for AI agents</a></h2>
+
+<p>At 11:25 p.m. EST on December 10, Sasha Levin asked Linus Torvalds to merge development skills for AI agents into mainline for Linux 7.5. The submission adds an agents/ directory with a SKILL.md for each task: finding the change that introduced a bug, deciding whether a fix belongs in stable releases, looking for sibling bugs, writing commit messages that state user impact, and creating and verifying KUnit tests. The first four skills are limited to investigation and reporting—they do not change files, create commits, or send mail. The December revision adds explicit coverage for regressions and for data races that can cause failures, and requires commit messages to state user impact or say plainly that there is none.</p>
+
+<p>Torvalds' standing watch earns its keep here. A week after he reported that the AI patch flood in Linux 7.4's release candidates is "slowly—oh so slowly—starting to shrink," the kernel's answer to a year of machine-generated volume is not a ban. It is a rulebook, merged into the tree, written in the same format the agents read. That is Lessig's chair made literal: the architecture is the regulation, and the architecture now ships in the repository. Any project drowning in AI contributions—and in December 2026 that is most serious open-source projects—has a template to copy this morning.</p>
+
+<p>Sources: <a href="https://joho-todai.com/en/linux-7-5-ai-agent-development-skills/">Joho no Todai on the Linux 7.5 skills submission</a>; <a href="https://www.xda-developers.com/linux-maintainers-may-hopefully-catch-a-break-as-linus-reports-that-patches-are-starting-to-shrink/">XDA on Torvalds and the shrinking release candidates</a>.</p>
+
+<h2><a href="https://frontierlog.ai/events">AlphaFold Kinome maps 150 million predicted cell-signalling interactions</a></h2>
+
+<p>Google DeepMind introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts how kinases attach phosphate groups to target proteins and thereby regulate cellular processes, mapping more than 150 million predicted cell-signalling interactions across six species. DeepMind also announced CANOS-PST and CANOS-Switch, physics-constrained machine-learning models that reduce simulated power-grid congestion in milliseconds.</p>
+
+<p>This is the source doctrine at work: the lab result outranks the product launch. Kinases are drug targets across cancer and inflammatory disease, and a map of 150 million predicted interactions is an exhibit other labs can test, not a claim anyone has to take on faith. The grid models belong in the same item because they show the same pattern—a frontier lab spending its capability on unglamorous infrastructure where milliseconds and accuracy are measurable. Wonder is welcome on this page; exhibits are what earn it.</p>
+
+<p>Sources: <a href="https://sixsixai.com/news/2026-12-11-ai-news/">SixSix AI's December 11 briefing</a>; <a href="https://frontierlog.ai/events">Frontier Log's event record</a>.</p>
+
+<h2><a href="https://www.gorelevant.ai/blog/news/this-week-in-ai-search-december-11">ChatGPT Business Hub agents now go live by default in three days</a></h2>
+
+<p>OpenAI's Business Hub setup guidance now says that claiming an eligible business creates an agent that goes live three days later by default, and mentions in ChatGPT now include shopping offers. The Hub opened to more business categories on December 11, with new verification methods and a custom date picker for the insights report. Separately, OpenAI's retirement FAQ set December 11 as the retirement date for most Custom GPTs, with migration to plugins and deferrals to February 28, 2027 for FedRAMP and approved Enterprise accounts.</p>
+
+<p>For local businesses this is the item that touches the till. A claimed listing is no longer a passive record; it becomes a published agent, on a three-day clock, whether the owner has written a word of it or not. That is the Google Business Profile lesson repeating in a new building: the default publishes, so the work is claiming, checking, and correcting before the clock runs out, not after a customer quotes your own agent back to you. Gerris clients should treat an unclaimed ChatGPT business presence the way they learned to treat an unclaimed GBP listing—as an open door with their name on it.</p>
+
+<p>Sources: <a href="https://www.gorelevant.ai/blog/news/this-week-in-ai-search-december-11">Relevant.ai's week in AI search</a>; <a href="https://www.seroundtable.com/recap-12-11-2026-42745.html">Search Engine Roundtable's December 11 recap</a>.</p>
+
+<h2><a href="https://www.gorelevant.ai/blog/news/this-week-in-ai-search-december-11">Searches over 15 words have tripled, and AI Mode queries run three times longer</a></h2>
+
+<p>Google's head of Search wrote that queries over 15 words tripled in 2026, and that AI Mode queries run about three times longer than classic ones. The same week, Google's updated Search Quality Rater Guidelines added rules for multi-part queries, outdated pages, fake dates, and exaggerated claims—the first guidelines change since September 2025—and fake "updated" dates now earn the lowest quality rating.</p>
+
+<p>Long questions are the demand side of everything above. People are no longer typing keywords at a search box; they are describing problems to a machine that answers in sentences. Content built for a three-word query cannot answer a twenty-word problem, and content that fakes its freshness to look current is now explicitly rated at the bottom. The instruction for business owners has not changed in a decade, only its stakes: publish the complete, dated, true answer to the whole question your customer actually asks.</p>
+
+<p>Sources: <a href="https://www.gorelevant.ai/blog/news/this-week-in-ai-search-december-11">Relevant.ai's week in AI search</a>; <a href="https://www.position.digital/blog/ai-seo-news/">Position Digital's AI SEO news tracker</a>.</p>
