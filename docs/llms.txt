@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [A Generation Redux](https://chrisabraham.net/2026/12/a-generation-redux.html) (2026-12-13): The sixties were authored by the Silent Generation and commanded by the Greatest. The Boomers were the audience. A redux of who gets the credit and the blame.
 - [AI Search Roundup: Agents Find Bugs, Platforms Close Doors](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-found-the-bugs.html) (2026-12-13): Mozilla finds 146 Firefox bugs, cryptographers fight crypto limits, WhatsApp bars rival assistants, and OpenAI misses its revenue targets.
 - [AI Search Roundup: Models Work All Day, Linux Writes the Rules](https://chrisabraham.net/2026/12/ai-search-roundup-the-model-learns-to-work-all-day.html) (2026-12-12): Astra works all day, Anthropic says AI speeds its own R&D, Linux writes agent rules, and ChatGPT business agents go live by default.
 - [Friday SEO Roundup: The Core Update Loads, the Raters Get New Instructions, and AI Overviews Link Out Less](https://chrisabraham.net/2026/12/seo-weekly-friday-afternoon-roundup.html) (2026-12-11): Friday's SEO news in one post: an unconfirmed core update moving, the rater guidelines revised, AI Overview links at 15 percent, and AI metrics in GA4.
@@ -285,7 +286,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 19 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 20 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 25 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
@@ -343,7 +344,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
 - [Startups](https://chrisabraham.net/category/startups.html): 5 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 2 articles
-- [Television](https://chrisabraham.net/category/television.html): 8 articles
+- [Television](https://chrisabraham.net/category/television.html): 9 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
 - [The WELL](https://chrisabraham.net/category/the-well.html): 1 article
 - [Therapy](https://chrisabraham.net/category/therapy.html): 1 article
