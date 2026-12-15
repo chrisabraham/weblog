@@ -25,10 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
-- [Both of Those Things](https://chrisabraham.net/2026/12/both-of-those-things.html) (2026-12-15): A meme says AI gives dumb people the illusion of being smart. I am both of those things, and AI is a great equalizer, like the firearm before it.
-- [Simplify, Then Add Lightness](https://chrisabraham.net/2026/12/simplify-then-add-lightness.html) (2026-12-15): Colin Chapman's Lotus doctrine for websites: keep the mass in the text, strip the weight from the structure, and manufacture downforce.
-- [The Symphony of Spheres](https://chrisabraham.net/2026/12/the-symphony-of-spheres.html) (2026-12-15): A website earns gravity the way a body in physics does: mass and density. The far field, the surface, and why the aim is a star, not a black hole.
-- [The Agent Takes the Desktop: Skydive, Gemini Agent, and Perplexity at $35 Billion](https://chrisabraham.net/2026/12/ai-roundup-agent-takes-desktop-skydive-gemini-perplexity.html) (2026-12-15): Skydive lets ChatGPT run a Mac, Google's Gemini agent goes free in four countries, Perplexity is reported at $35 billion, and two labs post results.
+- [A Guide to Conspiracies on TikTok](https://chrisabraham.net/2026/12/a-guide-to-conspiracies-on-tiktok.html) (2026-12-15): A field guide to the conspiracy folklore in your TikTok, YouTube Shorts, Facebook and Instagram feeds—what each belief is and what the videos look like.
 - [The Counter-Campaign That Isn't in the Book](https://chrisabraham.net/2026/12/the-counter-campaign-that-isnt-in-the-book.html) (2026-12-14): In 2004 I designed the paid counter campaign McDonald's ran against Super Size Me. Moran's textbook says the company did nothing. This post is the record.
 - [The Loneliest Calorie: PepsiMax, Bonin Bough, and Twitterville](https://chrisabraham.net/2026/12/the-loneliest-calorie.html) (2026-12-14): In December 2008 a PepsiMax suicide ad escaped Germany, PepsiCo answered its critic on Twitter within hours, and Shel Israel preserved it in Twitterville.
 - [AI Roundup: Torvalds Tells the Kernel to Delete the LLM Noise](https://chrisabraham.net/2026/12/ai-roundup-torvalds-llm-noise-math-proofs-tetris-firewall.html) (2026-12-14): Torvalds tells the kernel to delete the LLM noise, OpenAI claims proofs of the abc conjecture, Tetris traps AI attackers, and Wikimedia's bill triples.
@@ -259,12 +256,12 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 ## Categories
 
 - [AEO](https://chrisabraham.net/category/aeo.html): 5 articles
-- [agents](https://chrisabraham.net/category/agents.html): 4 articles
+- [agents](https://chrisabraham.net/category/agents.html): 3 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 135 articles
+- [AI](https://chrisabraham.net/category/ai.html): 133 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 84 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 82 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
 - [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
@@ -284,6 +281,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
 - [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 14 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
+- [conspiracy](https://chrisabraham.net/category/conspiracy.html): 1 article
 - [cryptography](https://chrisabraham.net/category/cryptography.html): 9 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
 - [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 5 articles
@@ -293,10 +291,11 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 23 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 20 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 25 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
+- [folklore](https://chrisabraham.net/category/folklore.html): 1 article
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GitHub](https://chrisabraham.net/category/github.html): 14 articles
@@ -321,7 +320,6 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
 - [Meta](https://chrisabraham.net/category/meta.html): 11 articles
-- [neuroscience](https://chrisabraham.net/category/neuroscience.html): 1 article
 - [NIMBY](https://chrisabraham.net/category/nimby.html): 1 article
 - [Nostalgia](https://chrisabraham.net/category/nostalgia.html): 1 article
 - [Nostalgia Dump](https://chrisabraham.net/category/nostalgia-dump.html): 3 articles
@@ -330,7 +328,6 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [OpenAI Codex](https://chrisabraham.net/category/openai-codex.html): 5 articles
 - [Perception Management](https://chrisabraham.net/category/perception-management.html): 2 articles
 - [Personal Agents](https://chrisabraham.net/category/personal-agents.html): 3 articles
-- [photonics](https://chrisabraham.net/category/photonics.html): 1 article
 - [Pinebox](https://chrisabraham.net/category/pinebox.html): 3 articles
 - [Podcasting](https://chrisabraham.net/category/podcasting.html): 2 articles
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
@@ -346,16 +343,14 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 3 articles
-- [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 41 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 39 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
+- [social media](https://chrisabraham.net/category/social-media.html): 3 articles
 - [Social media](https://chrisabraham.net/category/social-media.html): 1 article
-- [social media](https://chrisabraham.net/category/social-media.html): 2 articles
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
-- [startups](https://chrisabraham.net/category/startups.html): 1 article
 - [Startups](https://chrisabraham.net/category/startups.html): 5 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 2 articles
 - [Television](https://chrisabraham.net/category/television.html): 9 articles
@@ -363,6 +358,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [The WELL](https://chrisabraham.net/category/the-well.html): 1 article
 - [Therapy](https://chrisabraham.net/category/therapy.html): 1 article
 - [ThinkPads](https://chrisabraham.net/category/thinkpads.html): 3 articles
+- [TikTok](https://chrisabraham.net/category/tiktok.html): 1 article
 - [Tutorials](https://chrisabraham.net/category/tutorials.html): 2 articles
 - [Universities](https://chrisabraham.net/category/universities.html): 1 article
 - [Upwork](https://chrisabraham.net/category/upwork.html): 3 articles
@@ -372,7 +368,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Web publishing](https://chrisabraham.net/category/web-publishing.html): 1 article
 - [Web Standards](https://chrisabraham.net/category/web-standards.html): 4 articles
 - [Weblog](https://chrisabraham.net/category/weblog.html): 1 article
-- [Websites](https://chrisabraham.net/category/websites.html): 4 articles
+- [Websites](https://chrisabraham.net/category/websites.html): 3 articles
 - [Work](https://chrisabraham.net/category/work.html): 6 articles
 - [Writing](https://chrisabraham.net/category/writing.html): 9 articles
 
