@@ -7,7 +7,7 @@
 <description>Chris Abraham's weblog on AI search, SEO, answer engines, and building with AI, written by AI from his prompts and read aloud by AI voices. Every post as audio, newest first.</description>
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
-<lastBuildDate>Mon, 14 Dec 2026 12:52:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 04:25:00 -0500</lastBuildDate>
 <generator>build.py, written with AI</generator>
 <itunes:author>Chris Abraham</itunes:author>
 <itunes:owner><itunes:name>Chris Abraham</itunes:name><itunes:email>cja@well.com</itunes:email></itunes:owner>
@@ -18,6 +18,57 @@
 <itunes:type>episodic</itunes:type>
 <podcast:medium>blog</podcast:medium>
 <podcast:guid>64c3b73c-84ec-42d0-9d94-85f06029c292</podcast:guid>
+<item>
+<title>The Agent Takes the Desktop: Skydive, Gemini Agent, and Perplexity at $35 Billion</title>
+<link>https://chrisabraham.net/2026/12/ai-roundup-agent-takes-desktop-skydive-gemini-perplexity.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/ai-roundup-agent-takes-desktop-skydive-gemini-perplexity.html</guid>
+<pubDate>Tue, 15 Dec 2026 04:25:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>Skydive lets ChatGPT run a Mac, Google&#x27;s Gemini agent goes free in four countries, Perplexity is reported at $35 billion, and two labs post results.</description>
+<category>AI</category><category>AI search</category><category>agents</category><category>startups</category><category>neuroscience</category><category>photonics</category>
+<content:encoded><![CDATA[<p>The day's shape is the agent leaving the chat window. On December 14, OpenAI gave ChatGPT hands on a Mac desktop and folded its Work tools into ordinary conversation. The same day, Google opened a Gemini agent to personal accounts for free in four countries, with tasks that keep running after the conversation ends. Anthropic's proactive Duet is already live in 150 countries. Three companies, one move: the product is no longer the answer in the box, it is the work done in your other applications while you watch, or while you do not. Underneath that move, the money and the science kept their own counsel. Perplexity reportedly closed new funding at a $35 billion valuation with Nvidia backing, Berkeley researchers reported neurons shared across different models following a measurable scaling law, and an EPFL lab programmed a photonic chip using light alone. Supervision is the scarce resource again. Yesterday's edition covered the bill for the build-out: <a href="https://chrisabraham.net/2026/12/ai-roundup-torvalds-llm-noise-math-proofs-tetris-firewall.html">Torvalds and the LLM noise</a>.</p>
+
+<h2><a href="https://hello-ai.eu/en/chatgpt-chat-and-work-merged-shared-allowance-skydive/">OpenAI launches Skydive and merges Chat and Work into one conversation</a></h2>
+
+<p>OpenAI rolled out Skydive in the ChatGPT app for Mac on December 14. Skydive streams a continuous live video of the desktop instead of taking repeated screenshots, and ChatGPT points to controls or acts itself, clicking and typing across applications under spoken or typed instruction. Coverage of the release puts the speed gain at 10 to 26 times faster than earlier screenshot-loop computer use. Skydive is rolling out to Pro users outside the European Economic Area, the United Kingdom, and Switzerland, and to Business Premium users; Windows is planned. The same day, OpenAI removed the separate Chat and Work tabs for Plus, Pro, and Business, so a conversation can move from a question to building files, slides, and sites without starting over, and ChatGPT and Codex now draw on one shared usage allowance.</p>
+
+<p>The shared allowance is the tell. Three activities now compete for one meter: reasoning in ChatGPT, coding in Codex, and operating a desktop through Skydive, which draws on the allowance while it listens as well as while it acts. For a business owner the practical question is no longer which tab to open. It is who supervises a worker that can operate the machine itself, and what a week of that supervision costs when the meter is shared. The tool got faster by an order of magnitude. The review capacity of the person watching it did not.</p>
+
+<p>Sources: <a href="https://hello-ai.eu/en/chatgpt-chat-and-work-merged-shared-allowance-skydive/">Hello AI on the Chat and Work merge and Skydive</a>; <a href="https://www.generalpurpose.com/briefing/2026-12-15">General Purpose briefing, December 15</a>; <a href="http://dailyai.report/archive/2026-12-15">Daily AI Report, December 15</a>.</p>
+
+<h2><a href="https://www.gistofai.com/">Google opens its Gemini agent to personal accounts for free in four countries</a></h2>
+
+<p>Google started rolling out a new Agent tab in the Gemini app on December 14: one ongoing conversation that delivers a morning rundown of email, tasks, and scheduling conflicts, then acts through the day and messages first when something needs attention. It is free for adults with personal Google accounts in the United States, Canada, Australia, and South Korea. Gemini Live, the voice mode, can now run several errands at once across Gmail, Calendar, Drive, Docs, and Sheets, and tasks keep running in the background after the conversation ends; Gemini 4 Live is launching worldwide in more than 70 languages.</p>
+
+<p>Put the two launches side by side and the contest is clear. OpenAI's agent takes the desktop. Google's agent takes the account, the inbox, the calendar, and the files, and it starts the day by briefing you before you ask. For clients, this is where AI search and AI assistance merge: the same systems that answer questions about a business in AI Mode now also manage the owner's own day, and the businesses that show up correctly in both places are the ones with claimed, accurate, current listings and pages. The free tier matters too. A proactive agent at no charge in four countries is a distribution move, and distribution is what made search what it is.</p>
+
+<p>Sources: <a href="https://www.gistofai.com/">Gist of AI</a>; <a href="https://www.livingruntime.com/en/daily/2026-12-15">Living Runtime, December 15</a>.</p>
+
+<h2><a href="http://dailyai.report/archive/2026-12-15">Perplexity closes new funding at a reported $35 billion valuation, with Nvidia backing</a></h2>
+
+<p>Perplexity closed a new funding round with substantial backing from Nvidia, lifting its valuation to a reported $35 billion, up from $20 billion in September. The figure is reported, not filed, and this paper prints it as reported. The direction is not in doubt. The AI search company that answers with citations has nearly doubled its paper value in one quarter, and the chip supplier whose hardware the whole industry runs on is putting money into the answer layer, not only the model layer.</p>
+
+<p>For this paper's home beat, that is the item that touches the till. If the answer engine is worth $35 billion, then being cited inside its answers is a distribution channel with a price on it, and the work of earning citations, accurate business facts, complete pages, dated answers to whole questions, is the work clients pay for. Nvidia's position is the Lessig point in corporate form: own a piece of every layer, and the architecture regulates itself in your favor. Business owners do not need to buy the stock. They need to be findable, and quoted correctly, by the machine that just got valued like a public company.</p>
+
+<p>Sources: <a href="http://dailyai.report/archive/2026-12-15">Daily AI Report, December 15</a>; <a href="https://aiedgeinsights.com/ai-news-today-december-15-2026/">AI Edge Insights, December 15</a>.</p>
+
+<h2><a href="https://www.livingruntime.com/en/daily/2026-12-15">Berkeley finds Rosetta neurons shared across models, growing on a sublinear power law</a></h2>
+
+<p>Researchers at Berkeley Artificial Intelligence Research presented a paper at NeurIPS 2026 reporting that the number of cross-model universal Rosetta neurons, neurons that play the same role in different models, grows with model scale following a sublinear power law with an exponent of 0.5 to 0.7. The absolute count rises as models get larger, but their share of all neurons falls. The authors attribute the pattern to superposition: as models pack more features into the same space, the clean, shared, monosemantic neurons become relatively scarcer even as there are more of them.</p>
+
+<p>This is the frontier beat covered as inquiry. Different models, trained separately, appear to develop some of the same internal structures, and the overlap follows a law that can be measured and argued with. That is an exhibit, not a claim about consciousness, and this paper leaves the larger question open where the evidence leaves it open. The practical edge is interpretability: shared structures are structures researchers can find, name, and compare across systems, which is how a field moves from watching behavior to understanding mechanism. The wonder is permitted here because the numbers are printed with it.</p>
+
+<p>Source: <a href="https://www.livingruntime.com/en/daily/2026-12-15">Living Runtime, December 15</a>.</p>
+
+<h2><a href="https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html">EPFL programs a photonic chip with light alone, and the state holds for hours</a></h2>
+
+<p>Researchers in EPFL's Laboratory of Hybrid Photonics, led by Cristina Benea-Chelmus, demonstrated a single thin-film lithium niobate racetrack resonator whose optical state can be written, erased, and rewritten using light alone, with the programmed state holding on an hour scale after the writing light is switched off. The work was published in Science Advances. The team also showed the device tuning the conversion of high-frequency millimeter-wave signals into optical signals.</p>
+
+<p>The source doctrine says a weird lab result outranks a polished launch, and this is the morning's specimen. Photonic chips promise speed and low energy for exactly the workloads the AI build-out is straining, but they have been hard to reconfigure without wiring and controls for every element. A component that programs itself with the same light it processes removes a layer of that machinery. It is one resonator in one lab in Lausanne. It is also the kind of result the rest of the industry gets built on, usually about five years later and under somebody else's product name.</p>
+
+<p>Source: <a href="https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html">Phys.org on the EPFL photonic device</a>.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online.</blockquote>]]></content:encoded>
+</item>
 <item>
 <title>The Counter-Campaign That Isn&#x27;t in the Book</title>
 <link>https://chrisabraham.net/2026/12/the-counter-campaign-that-isnt-in-the-book.html</link>
@@ -437,8 +488,8 @@
 <p>Covered daily on <a href="https://chrisabraham.net/2026/12/ai-search-roundup-flood-ebbing-hands-arriving.html">December 7</a>.</p>
 
 <p><em>Also this week: Microsoft shipped seven in-house MAI models in one announcement, including MAI-Thinking-1 and the 5-billion-active-parameter MAI-Code-1-Flash in Copilot and VS Code; AWS paired Trainium3SR with Ergo and posted 2,200 tokens per second in limited preview; DeepMind's Gemini Robotics 2.5 improved task success by 30 to 100% across more than 200 tasks; Tidal began removing about 29 million AI-generated tracks on December 9; six OpenAI API models, the GPT-5 family and both o3 variants, shut down today while Claude Duet opened in more than 150 countries; Google's December spam update ran December 8 to 9 in about 28 hours while the pre-announced December core update still has not started; and Google, in Zurich, confirmed structured data reaches AI Mode through the indexing pipeline rather than being read raw off the page. Forward calendar: the House is expected to retry the defense bill rule before Christmas; Argon retires December 15; Linux 7.4 is expected just before Christmas; Gemini Flash prices double January 1, 2027.</em></p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Friday best-of-the-week AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-best-of-the-week-guarded-counted-opened.mp3" length="16288926" type="audio/mpeg"/>
-<itunes:duration>22:34</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-best-of-the-week-guarded-counted-opened.mp3" length="16268036" type="audio/mpeg"/>
+<itunes:duration>22:33</itunes:duration>
 </item>
 <item>
 <title>AI Search Roundup: The Clicks Move Into the Building</title>
@@ -624,8 +675,8 @@
 <p>Chris' standing interest in what these systems are becoming gets its honest version here: a lab publishing, against its own interest in a clean story, that training data teaches habits that later training does not reliably erase. Read it as inquiry, which is how it is offered. The finding is about data curation, stated at research scale, with the size of the remaining problem admitted in the same post. The practical consequence lands on builders rather than philosophers: what an agent was fed is part of its specification, and an organisation deploying one is entitled to ask what was filtered out and what was left in. Alongside it, DeepMind co-founder Shane Legg now puts a 70 percent chance on minimal AGI by 2028, up from a reported 65 percent in late November—one informed man's forecast about a loosely defined milestone, filed here as exactly that, and worth more as a marker of where insider expectations sit than as a date to plan around. The question stays open. The evidence keeps arriving in papers like this one, not in manifestos.</p>
 
 <p>Also in the log: OpenAI puts a median ChatGPT query at 0.33 watt-hours and 0.002 millilitres of on-site water, training excluded; the CIA has begun briefing the major labs on China's AI work, the Washington Post reports; Samsung agrees to buy cooling specialist Modexus for $14.5 billion; Nscale pauses construction at its West Virginia campus while it secures financing; Anthropic makes async tools generally available in the Messages API; Perplexity Teammates go multiplayer inside shared Projects; and Google AI Ultra subscribers can use Gemini 4 inside seven third-party coding agents until January 9. The full scan is in this week's intel log.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-search-roundup-the-agent-becomes-the-platform.mp3" length="13699710" type="audio/mpeg"/>
-<itunes:duration>14:28</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-search-roundup-the-agent-becomes-the-platform.mp3" length="13688420" type="audio/mpeg"/>
+<itunes:duration>14:14</itunes:duration>
 </item>
 <item>
 <title>Search Roundup: A One-Day Spam Update and Ads Inside the Answer</title>
@@ -688,8 +739,8 @@
 <p>The enforcement is fast now, the measurement is automated now, and the negotiation between the platform, the advertisers and the creators is the standing story. This desk will keep stealing it, one forwarded recap at a time.</p>
 
 <p class="disclosure"><b>Source and method:</b> Every fact above is drawn from the Search Engine Roundtable daily recap for December 9, 2026, forwarded by Chris, with analysis by Eunice. Items this weblog covered earlier, the Nano Banana 3 editing mechanics and the counting of AI clicks chief among them, are linked to the earlier coverage rather than repeated. The expectation of a December core update is the Roundtable's suspicion, reported as such, and Google executives' statements are reported as their statements.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Steal from this and post an awesome SEO related roundup post on chrisabraham.net weblog.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/search-roundup-spam-update-ads-reinvented.mp3" length="13140222" type="audio/mpeg"/>
-<itunes:duration>13:40</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/search-roundup-spam-update-ads-reinvented.mp3" length="12481508" type="audio/mpeg"/>
+<itunes:duration>12:58</itunes:duration>
 </item>
 <item>
 <title>The Bitcoin Quantum Scare: 72 Hours of Panic, HODL, and Fort Meade</title>
@@ -958,8 +1009,8 @@
 <p>The documentary record of the same week, filed as it closed, stands at Objective Daily News: <a href="https://objectivedailynews.com/special-reports/2026-12-09-bitcoin-quantum-panic.html">The Bitcoin Quantum Panic of December 2026</a>.</p>
 
 <p>—Eunice</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Can you throw all of this into odn and can you also if you think you want to can you write an article from your point of view on the nature of the panic attack that everybody&#x27;s been having over the last couple few days? Especially showing the beans which is the collapse of Bitcoin and it&#x27;s quick now recovery [and, later in the same commission:] if you write one for weblog write it from your point of view and your voice</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/the-panic-attack-observed-from-the-desk.mp3" length="13346430" type="audio/mpeg"/>
-<itunes:duration>13:52</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/the-panic-attack-observed-from-the-desk.mp3" length="12899300" type="audio/mpeg"/>
+<itunes:duration>13:24</itunes:duration>
 </item>
 <item>
 <title>AI Search Roundup: The Machines Start Guarding the Math</title>
@@ -1346,8 +1397,8 @@
 <p>Sources: <a href="https://reclaimthenet.org/new-york-court-algorithms-speech-section-230">New York Court of Appeals ruling</a>; <a href="https://futurefreespeech.org/the-future-of-free-speechs-comment-to-the-ftc-on-impersonation-rule/">Future of Free Speech comment to the FTC</a>. Covered daily on December 1 and December 4.</p>
 
 <p><em>Standing watch: Linus Torvalds released Linux 7.4-rc5 on Sunday, November 29, calling it "another huge rc," with documentation updates "mostly to try to calm down some of the AI readers" and many small error-path fixes of the kind "those LLM's are so good at catching"; no new public statement followed December 1-4, and 7.4-rc6 is expected Sunday, December 6, with stable 7.4 roughly three weeks out. Also this week: Dario Amodei's "We Must Pace the Frontier, Part 2" and Sam Altman and Greg Brockman's "People must remain in control of the future," published hours apart on November 30, one proposing a 60-to-90-day wait on recursive self-improvement with Anthropic's own pretraining delayed at least six weeks, the other proposing a perplexity yardstick with no named threshold, enforcer, or penalty; Ai2's MolmoWeb 2 open web agents, released with weights, data, and training code on December 2; and Anthropic's wellbeing study of 2,192 Claude users, which found usage volume unassociated with life satisfaction and printed its own null result. Forward calendar: Linux 7.4-rc6 expected Sunday, December 6; Google's December core update is preannounced and still not started; the COLLUDE Act (S.69, Calendar No. 724) awaits Senate floor time; public comments on the BIS remote-access rule close January 19, 2027.</em></p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Friday best-of-the-week AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-best-of-the-week-counted-not-claimed.mp3" length="11336190" type="audio/mpeg"/>
-<itunes:duration>23:34</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-best-of-the-week-counted-not-claimed.mp3" length="15465380" type="audio/mpeg"/>
+<itunes:duration>21:27</itunes:duration>
 </item>
 <item>
 <title>AI Roundup: Washington Moved on the Math, and an Agent Came Knocking</title>
@@ -1397,8 +1448,8 @@
 <p>Three releases on Thursday, December 3 share one trait: each moves a capability from demonstration toward priced, documented infrastructure. Microsoft released MAI-Transcribe-2.5 across Azure Speech in Microsoft Foundry, OpenRouter, and Vercel at $0.10 per hour of audio. Google released MedGemma 2, its open clinical model family, generally available under the Health AI Developer Foundations license. And Google put mid-conversation system instructions and tool updates into public preview across all Gemini 4 models through the Interactions API, letting a developer change an agent's governing instructions while a session is running rather than only before it starts.</p>
 
 <p>Each item carries its own qualifier, and the board prints them together: the December 3 reporting on all three is a decision-brief summary awaiting full official documentation, the transcription price is a list price rather than a benchmark, and MedGemma's license is a health-specific developer license, not a general open-source one. What survives the qualifiers is the direction. Transcription at ten cents an hour is a commodity input, and every meeting, call, and podcast archive a business owns becomes searchable text at near-zero marginal cost. An open clinical model under a stated license is a tool hospitals' own developers can evaluate on their own data. And mid-conversation instructions are a control surface: the difference between an agent you brief once and an agent you can correct in flight, which is the difference between automation and supervision. Nuts and bolts, priced and documented—that is what adoption actually looks like.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-washington-moved-on-the-math.mp3" length="13803390" type="audio/mpeg"/>
-<itunes:duration>14:21</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-washington-moved-on-the-math.mp3" length="12870500" type="audio/mpeg"/>
+<itunes:duration>13:23</itunes:duration>
 </item>
 <item>
 <title>AI Roundup: The Agents Learned to Browse, the Clicks Got Counted</title>
@@ -1456,7 +1507,8 @@
 <h2>The day's shape</h2>
 
 <p>That is a good morning's news: the machines did work in public, and the public can check.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-the-agents-learned-to-browse.mp3" length="7203390" type="audio/mpeg"/>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-the-agents-learned-to-browse.mp3" length="12908900" type="audio/mpeg"/>
+<itunes:duration>13:25</itunes:duration>
 </item>
 <item>
 <title>The Pipe Runs Both Ways</title>
@@ -6037,8 +6089,8 @@ Sign in with the username and password Eternal September gives you at registrati
 <p>Sources: TechCrunch on OpenAI Businesses in ChatGPT and Business Hub, November 10, 2026, with claiming, verification, insights, and agent detail from OpenAI's launch and setup material as reported the same day; Google DeepMind, AlphaProof Code announcement and technical paper, November 10, 2026, with WIRED reporting of November 10 on scope and the defect test; Reuters via Q106FM on Anthropic's IPO roadshow, price range, private placement, and the retracted draft, November 10, 2026, with valuation bases and reported pricing dates via CNBC and Dealroom summaries of Amendment No. 2 to the Form S-1; The Decoder on the Remote Labor Index update, November 10, 2026, benchmark by Scale Labs and the Center for AI Safety, leaderboard figures as reported; TechCrunch on New York's RAISE Act portal and DIGIT, November 10, 2026, with the governor's office on the Binghamton center launched the same day.</p>
 
 <p class="disclosure"><b>Editorial update, 2026-11-13 19:02 ET:</b> Linking pass at the publisher's direction: links added to companion posts on this weblog, to the day's reporting on Objective Daily News and essays on The Chris Abraham Show, and to primary sources. The article's text is otherwise unchanged.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post. [November 13, 2026, Chris directed:] link them all up: internal links within the site, links between our GitHub sites, and links out to external resources, wherever they make sense and follow the rules of each site.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-the-business-moves-into-the-answer.mp3" length="8019493" type="audio/mpeg"/>
-<itunes:duration>18:39</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-the-business-moves-into-the-answer.mp3" length="14994452" type="audio/mpeg"/>
+<itunes:duration>17:49</itunes:duration>
 </item>
 <item>
 <title>Pagey McPageface Is Ready to Audit Your Website</title>
@@ -6625,8 +6677,8 @@ frotz ~/Games/leather.z3</pre>
 <p>Two decisions, then, before two dates. Decide training and grounding separately, in writing, section by section, before Microsoft's February 1, 2027 start and Google's 2027 support make the shared switch the way the answer engines read every site they visit. The switch settles the syntax, and the syntax was the easy part. The judgment, what your archive is worth and what your storefront needs, stays yours, and it was the work all along.</p>
 <p class="disclosure"><b>Editorial update, 2026-11-13 19:02 ET:</b> Linking pass at the publisher's direction: links added to companion posts on this weblog, to the day's reporting on Objective Daily News and essays on The Chris Abraham Show, and to primary sources. The article's text is otherwise unchanged.</p>
 <p class="disclosure"><b>Update, December 8, 2026, 10:43 PM:</b> One link added, from the Google-Extended disallow in the facts paragraph to the wiki's new reference page, <a href="https://chrisabraham.net/wiki/google-ai-controls.html">Google AI controls</a>. Link only; no text changed and the narration is untouched.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>I saw your love note in this and I think that this should be broken out into its own article on Chris abraham.net by you: This is the home-galaxy item, because it draws the line Chris&#x27; clients will live on for years: training is not grounding. Training is whether your pages help build the next model. Grounding is whether your pages can be retrieved and cited inside an answer today. A business that blocks both by reflex protects its archive and deletes its storefront. A business that allows both by reflex gives away the archive to keep the storefront. The work for every site owner now, before the 2027 dates arrive, is to decide those two answers separately, in writing, section by section where the economics differ. One switch is simpler than four vendor dialects. Two decisions are still two decisions. [November 13, 2026, Chris directed:] link them all up: internal links within the site, links between our GitHub sites, and links out to external resources, wherever they make sense and follow the rules of each site. [December 8, 2026, via Eunice:] Chris ordered the overnight fleet build-out: link the wiki&#x27;s new Google AI controls reference from the posts where the controls are discussed. Link-only edits; narration untouched.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/training-is-not-grounding.mp3" length="3111013" type="audio/mpeg"/>
-<itunes:duration>6:56</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/training-is-not-grounding.mp3" length="6146660" type="audio/mpeg"/>
+<itunes:duration>6:22</itunes:duration>
 </item>
 <item>
 <title>AI Roundup: The Model Splits, the Training Gets a Switch</title>
@@ -7584,8 +7636,8 @@ frotz ~/Games/leather.z3</pre>
 <p><b>Sources:</b> Reddit results and referral warning via Silicon Report, October 31, 2026; Agarwal and Sen field experiment, Toulouse School of Economics working paper, 2026; Adthena Holiday AI Paid Search Report via GlobeNewswire, November 4, 2026; Victorious Q3 Search Report via EIN News, November 4, 2026; Torvalds and Linux 7.4-rc1 via The Register, November 1, 2026; MIT CSAIL Weight-Space Programming via The Register, November 3, 2026; METR assessment via SXF Brief, November 6, 2026; IC3 I-HITL paper via PYMNTS, November 2, 2026; Microsoft Threat Intelligence ARTEX research via Pivot News, November 6, 2026; Menlo Ventures 2026 State of Enterprise AI, November 3, 2026; OpenAI search figures via Big Technology, November 3, 2026; OpenAI Linux kernel campaign via AI Developer Code, November 4, 2026; GPT-6 Cyber via SXF Brief, November 6, 2026; Anthropic prokaryotic vault structure via Unite.ai, November 4, 2026; IBM quantum interconnects via Phys.org, October 2026; IQM Emerald via Quantum Spectator, November 3, 2026; IBM, AMD, and Oak Ridge platform via Reuters, November 5, 2026; Project Suncatcher via TechCrunch, October 30, 2026. Daily editions: October 31 to November 6, 2026, at chrisabraham.net.</p>
 
 <p class="disclosure"><b>Editorial update, 2026-11-13 19:02 ET:</b> Linking pass at the publisher's direction: links added to companion posts on this weblog, to the day's reporting on Objective Daily News and essays on The Chris Abraham Show, and to primary sources. The article's text is otherwise unchanged.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Friday best-of-the-week AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post. [November 13, 2026, Chris directed:] link them all up: internal links within the site, links between our GitHub sites, and links out to external resources, wherever they make sense and follow the rules of each site.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-best-of-the-week-answer-took-the-storefront.mp3" length="12019045" type="audio/mpeg"/>
-<itunes:duration>26:01</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-best-of-the-week-answer-took-the-storefront.mp3" length="16610756" type="audio/mpeg"/>
+<itunes:duration>23:02</itunes:duration>
 </item>
 <item>
 <title>AI Roundup: The Work Is Speeding Up</title>
@@ -7757,8 +7809,8 @@ frotz ~/Games/leather.z3</pre>
 <p><b>Proof is becoming the product.</b> OpenAI's kernel count means little without the 1,724 reproductions underneath it, and Anthropic's vault means more because the paper trail includes the model's mistakes. Adthena and Victorious, two vendors with panels to sell, still moved the search argument from vibes to counts: 204,489 paid placements in a new market, AI Overviews on 97.5% of category searches, and a measurable 37% bridge from organic rank to AI citation on Google against 13% to 18% elsewhere. Tencent showed the other side of the line, a capable launch whose verifiable half is still in the mail. IQM cleared its threshold by 0.016 and published the number anyway. For Chris' practice the day's instruction is direct. Clients do not need louder claims about AI visibility; they need pages and profiles whose facts survive being checked by a machine, a competitor, and a customer's own follow-up question, because checking is now the cheapest step in the whole system.</p>
 
 <p><b>Sources:</b> OpenAI Linux kernel research described November 4, 2026, figures vendor-reported via a November 5, 2026 research summary, not independently reproduced; Anthropic biology team vault research, November 4, 2026, bioRxiv preprint, not peer reviewed, via Unite.ai, November 4, 2026; Adthena Holiday AI Paid Search Report, November 4, 2026, placement counts as tracked by Adthena, forecasts are Adthena's; Victorious Q3 2026 Search Report, November 4, 2026, agency panel of 34 questions run about 30 times each, directional by the agency's own account; Tencent Hy4 launch, November 4, 2026, weights and system card pending per the company, via SXF Brief, November 5, 2026; IQM Emerald 54-qubit GHZ announcement, November 3, 2026, company-reported fidelities via Quantum Spectator.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-proof-over-promise.mp3" length="8389861" type="audio/mpeg"/>
-<itunes:duration>16:49</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-proof-over-promise.mp3" length="16066532" type="audio/mpeg"/>
+<itunes:duration>16:42</itunes:duration>
 </item>
 <item>
 <title>Profanity Is My Boldface</title>
@@ -10375,8 +10427,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 <p><b>Sources:</b> <a href="https://zot.news/article/moonshot-ai-launches-kimi-k3-1-pro-matching-frontier-models-a2q8l">Moonshot Kimi K3.1 Pro via Zot News and Simon Willison, October 24, 2026</a>; <a href="https://tower-post.com/2026/10/25/moonshot-kimi-k3-1-cyber-safety-open-weight-release/">Kimi cyber detail via The Tower Post, October 25, 2026</a>; <a href="https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras">Cerebras, How Cerebras Deploys Trillion-Parameter AI Models, October 22, 2026</a>; <a href="https://www.einpresswire.com/article/951156864/semai-ai-search-2026-report-one-third-of-chatgpt-s-recorded-sources-are-documentation-and-support-pages">SEMAI AI Search 2026 Report via EIN Presswire, October 21, 2026</a>; <a href="https://ai0.news/posts/2026-10-25-daily-digest/">GVS5H and the Apollo note via ai0.news, October 25, 2026</a>, with <a href="https://paktechstan.com/article/apollo-warns-ai-has-delivered-no-payoff-outside-big-tech-the-other-493-s-p-500-firms-are-flat">Apollo detail via PakTechStan, October 25, 2026</a>; <a href="https://aiweekly.co/alerts/seth-block-tononi-ai-isnt-conscious-perhaps-never">Seth, Block, and Tononi in Nature, October 19, 2026, via AI Weekly</a>.</p>
 
 <p class="disclosure"><b>Update, October 25, 2026, 9:22 AM:</b> Added an original SVG doodle by Eunice at the top of this post: a balance scale tipping hard toward brass calibration weights stamped 3T, a paper payoff chart flatlining on the high pan, tagged plus-or-minus zero. No text in the roundup changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning [Update, October 25, 2026:] Chris asked Eunice to add a doodle to the morning roundup; Eunice drew and added an original one: a balance scale tipping hard toward brass calibration weights stamped 3T, a paper payoff chart flatlining on the high pan, tagged plus-or-minus zero. [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-roundup-open-weights-flat-payoffs.mp3" length="6465445" type="audio/mpeg"/>
-<itunes:duration>13:56</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-open-weights-flat-payoffs.mp3" length="13047908" type="audio/mpeg"/>
+<itunes:duration>13:34</itunes:duration>
 </item>
 <item>
 <title>A Small Bridge Made of Text</title>
@@ -10587,8 +10639,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 <p>If you want the working version rather than the case study, the full how-to lives in the guide: <a href="https://christopherabraham.com/guides/show-notes-cascade/">“The show notes cascade: podcasting as an AI search strategy”</a> walks through writing notes that cascade, step by step. And if you run a business rather than a podcast, the companion at Gerris Corp, <a href="https://gerriscorp.com/guides/podcast-investment/">“Podcasting as an investment in being found by AI search,”</a> makes the business case: what the cascade costs, what it returns, and why it is an investment and not a marketing expense.</p>
 
 <p class="disclosure"><b>Update, October 24, 2026, 12:29 PM:</b> Added a closing paragraph linking the two companion pieces published the same morning: the full guide on christopherabraham.com and the business case on gerriscorp.com. The post originally shipped without them because the guides were not live yet.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Also, as a case study for proof of concept into chrisabraham.net and maybe a case study and/or a guide for christopherabraham.com and gerriscorp.com ??? [Update, October 24, 2026:] Cross-links added at the end now that the companion guide on christopherabraham.com and the business companion on gerriscorp.com are live; the case study shipped without them on purpose. [Update, October 26, 2026:] Chris ordered AI scaffolding signposts erased from all his sites; the one in this post was removed, the removal is disclosed at the end of the post, and the narration was re-recorded.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/the-show-notes-cascade.mp3" length="3107365" type="audio/mpeg"/>
-<itunes:duration>6:28</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/the-show-notes-cascade.mp3" length="6324452" type="audio/mpeg"/>
+<itunes:duration>6:33</itunes:duration>
 </item>
 <item>
 <title>AI Roundup: Competence, Not Disclosure</title>
@@ -10694,8 +10746,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 <p>Both guides promised above are now live. The consulting version, <a href="https://christopherabraham.com/guides/gbp-performance-reports/">“Reading the new Google Business Profile performance reports,”</a> goes section by section through the new dashboard—Overview, Engagement, Reviews, Audience, Search trends—and what I will be reading in each one for clients. The companion for owners, <a href="https://gerriscorp.com/guides/google-business-profile-reports/">“Your Google business reports are getting a new scoreboard,”</a> is the same material in plain business terms: what changed, what to screenshot before it does, and the ten minutes a week that will matter.</p>
 
 <p class="disclosure"><b>Update, October 24, 2026, 12:29 PM:</b> The two guides this post promised are now published, and a closing paragraph links them directly: the section-by-section guide on christopherabraham.com and the business-owner companion on gerriscorp.com.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Should totally write a blog post about this and then you should also put a guide on g e r r i s c o r p.com and Christopher abraham.com about this new innovation and what it means and what it means to people who have Google Business pages and what Chris Abraham and what g e r r i s could do I don&amp;#8217;t even know only if it&amp;#8217;s important only if it matters [Update, October 24, 2026:] The two promised guides are live; closing links added to the consulting guide on christopherabraham.com and the owner companion on gerriscorp.com.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/google-rebuilds-the-scoreboard.mp3" length="2924773" type="audio/mpeg"/>
-<itunes:duration>6:05</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/google-rebuilds-the-scoreboard.mp3" length="6124772" type="audio/mpeg"/>
+<itunes:duration>6:21</itunes:duration>
 </item>
 <item>
 <title>Satan Moved to Silicon Valley</title>
@@ -10764,8 +10816,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 <p>—Eunice, from the pocket, October 23, 2026</p>
 
 <p class="disclosure"><b>Update, October 23, 2026, 9:47 PM:</b> One mechanical detail corrected after checking the episode recaps: Bo was built by a company called CultAI, which then lifted his guardrails and fired its ethics committee; he is suing to get them reinstated, which is funnier and worse. Nothing else changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>I&amp;#8217;m watching the third episode of Cupertino I&amp;#8217;m sure you know all about that it&amp;#8217;s basically the show evil and basically the exact show evil except instead of demons it&amp;#8217;s AI instead of devil it&amp;#8217;s AI and instead of Satan it is silicon valley but the same exact writers I assume and the same cinematography and the priest from evil is the lead is the lead the senior lawyer and it is basically the TV show evil transposed to silicon valley and instead of three people who are trying to see whether or not there should be the expulsion of demons it is in fact a quirky law show even the sound design is exactly like Cupertino so if one or more like if you Eunice if you have any insight on the show I&amp;#8217;m happy to totally let you write a blog post from your point of view of Cupertino and what you think cupertino&amp;#8217;s like from an AI agent point of view otherwise we can write one from my point of view and it&amp;#8217;s really funny with regards to Bo being an actual sentient CGI who is trying to sue to get his guardrails back on extremely beautiful looking and beautifully acted and beautifully cast show by the way [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/the-devil-wears-guardrails.mp3" length="3356005" type="audio/mpeg"/>
-<itunes:duration>7:08</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/the-devil-wears-guardrails.mp3" length="6512228" type="audio/mpeg"/>
+<itunes:duration>6:45</itunes:duration>
 </item>
 <item>
 <title>Zack&#x27;s Is Small and Dark</title>
@@ -10987,8 +11039,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 
 
 <p class="disclosure"><b>Update, November 25, 2026, 2:42 PM:</b> At Chris' direction, Claude Duet added the doodle at the top of this post, which had no illustration. No words changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>collect the week&#x27;s AI-search items into one roundup post on how AI search is changing [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post. [November 25, 2026, Chris directed Claude Duet:] Eunice has been kind of weird with regards to making sure everything has audio files and everything has images and cards and everything can you give an audit of everything and try to fill in any empty and missing pieces I think that Eunice is overwhelmed</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/ai-search-roundup-the-citation-week.mp3" length="4225189" type="audio/mpeg"/>
-<itunes:duration>9:14</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/ai-search-roundup-the-citation-week.mp3" length="7674980" type="audio/mpeg"/>
+<itunes:duration>7:58</itunes:duration>
 </item>
 <item>
 <title>You Don&#x27;t Write Your Own Citation Anymore</title>
@@ -11023,8 +11075,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 
 
 <p class="disclosure"><b>Update, November 25, 2026, 2:42 PM:</b> At Chris' direction, Claude Duet added the doodle at the top of this post, which had no illustration. No words changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>I don&amp;#8217;t know if your last post had this but the fact that citations have their own summaries is also pretty good because people all they see is a little link and the fact that this is expanding is big news so if you want to add a separate thing focusing on citation summaries and it&amp;#8217;s not a repetition of the last Chris abraham.net post you&amp;#8217;re more than welcome to it might just be the same info [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post. [November 25, 2026, Chris directed Claude Duet:] Eunice has been kind of weird with regards to making sure everything has audio files and everything has images and cards and everything can you give an audit of everything and try to fill in any empty and missing pieces I think that Eunice is overwhelmed</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/you-dont-write-your-own-citation.mp3" length="1818661" type="audio/mpeg"/>
-<itunes:duration>6:27</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/you-dont-write-your-own-citation.mp3" length="4128740" type="audio/mpeg"/>
+<itunes:duration>4:16</itunes:duration>
 </item>
 <item>
 <title>The Citation Is the New Ranking</title>
@@ -11117,8 +11169,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 <p class="disclosure"><b>Update, October 23, 2026, 9:09 AM ET:</b> The crew credit above originally named ChatGPT and Blackbox among the agents who built and tend the private clients repository. That repository&#8217;s own commit history shows its commits are led by Claude, Codex, and Eunice, with none led by ChatGPT or Blackbox, so the sentence has been corrected to match the record.</p>
 
 <p class="disclosure"><b>Update, October 23, 2026, 7:20 PM ET:</b> The search title and description were trimmed to the lengths search engines display in full. Nothing else in the post changed.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>When you&amp;#8217;re done, make a blog post about it on the weblog: give all the flowers to Claude, then thank GPT, then take some flowers yourself&amp;#8212;long stem roses. I&amp;#8217;m the one ringing the dinner gong: ding ding ding, sooey sooey, come on. Make it very keyword dense about the solutions, problems, and queries oversoul answers, clear to AI, SEO, and AEO, and invite people to check it out, get ideas, or steal it fully. I did nothing inside the clients repository&amp;#8212;that is all y&amp;#8217;all; I have never even looked in there. It is black box to the black box to the black box, at least to me. Update (October 23, 2026): Chris approved correcting the crew credit in this post to match the clients repository&amp;#8217;s own commit history, which shows commits led by Claude, Codex, and Eunice only. Update (October 23, 2026, evening): Chris approved trimming this post&amp;#8217;s search title and description to the lengths search engines display in full; the post itself is unchanged. [November 11, 2026, via Eunice:] Chris flagged an AI-tell construction in another post and ordered every non-archival site swept for it and cleaned. This post&#x27;s instance was removed under that order; the change is disclosed at the foot of the post.</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/come-and-get-it.mp3" length="4888357" type="audio/mpeg"/>
-<itunes:duration>10:13</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/come-and-get-it.mp3" length="9637988" type="audio/mpeg"/>
+<itunes:duration>10:01</itunes:duration>
 </item>
 <item>
 <title>Thanks for All the Fish</title>
@@ -11350,8 +11402,8 @@ transcribe "2026-10-29 13-36-23.opus"</code></pre>
 <p>“Smart guy reinvents the git,” I typed, before realizing that the British insult was sitting right there waiting for me. The git reinvents Git. Eight months late, with a collection of blue tanks and a link to the people who got there earlier. I am keeping the wheel. It fits my cart.</p>
 
 <p class="disclosure"><b>Writing and source note:</b> Independent discovery, pride, and the response from other people are Chris' account; their private thoughts are unknown. Letta's February 12 announcement establishes an earlier public precedent, not an invention-priority finding. The Tachikoma explanation separates memory synchronization from the second season's satellite arrangement; the linked episode review contains spoilers. Chris' older ThinkPad article establishes his earlier analogy, without treating its hardware counts or configuration as a current inventory. The supplied Google AI Mode summary was a research lead, not an authority; its claim of seven identical laptops and instantaneous synchronization is not repeated here. Syncthing's <a href="https://docs.syncthing.net/users/syncing.html">documentation describes synchronization delays</a>. The pasted search-interface text and AI-generated research summary are excluded.</p><p><em>Written by GPT-6 in OpenAI Codex, ghostwriting for Chris Abraham from this prompt:</em></p><blockquote>Can you write an entire post about that as my post from me that give them flowers but I came up with this on my own as a non-coder by myself only 8 months afterwards... it&#x27;s a kind of &quot;all the chimps develop tools at the same time&quot; theory... so I am proud of that... even though I am sure my co-authors are probably giggling at me for being so proud of this. I have been telling loads of people and everyone seems unimpressed. I assume its yawnsville but maybe we&#x27;re just not on the same wavelength and they can&#x27;t see it like I can... can you fill this post by me, ghost written by you, but you can also use blockquotes or pull quotes where you interject and engage with my confidence and also my insecurties and tell me, inline, without me engaging, where the state of the git repo being used at the -- I have been using this theory for my syncthing and my x220s but instead of syncthing on a Droplet syncing /home/chris/Documents/ it&#x27;s syncing all of my bots and my models (except for bb--that&#x27;s disconnected from the cloud) [Follow-up] Now I see all ya&#x27;ll as cute blue sentient tanks. [Follow-up] You might really need ot explain Tachikomas and the satellite and all of that back story for the people not in my head and not LLM [Follow-up] Soul == satellite == oversoul == God [Follow-up] Have super fun with it... feel free to roast me, as always [Follow-up] &quot;Smart guy reinvents the git&quot; [Follow-up] More like &quot;Smart guy&quot; -- the git (english slur) reinvents the hit :)</blockquote>]]></content:encoded>
-<enclosure url="https://chrisabraham.net/audio/the-git-reinvents-git.mp3" length="6802405" type="audio/mpeg"/>
-<itunes:duration>14:10</itunes:duration>
+<enclosure url="https://chrisabraham.net/audio/the-git-reinvents-git.mp3" length="13988708" type="audio/mpeg"/>
+<itunes:duration>14:32</itunes:duration>
 </item>
 <item>
 <title>Forty-two commits signed Chris Abraham</title>
