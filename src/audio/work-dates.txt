@@ -41,5 +41,4 @@ Narrator: A friend of mine in venture capital described the modern version to me
 Narrator: Evenings, not hours
 Narrator: A commodity service sells the task and takes the lowest bid as its verdict. A premium service sells the memory of having been taken care of, and once that memory is banked, the price stops being the argument.
 Narrator: The professional who understands that he is selling evenings, confidence, and company—not hours—never competes in the pool. He left it.
-Narrator: Update, November 22, 2026, 1204 EST: Style correction. Sentences that ordered the reader around the argument—imperative asides, staging imperatives, and negative drumbeats—were rewritten to state their points plainly. The argument is unchanged.
 Narrator: Update, November 22, 2026, 1626 EST: Illustration added; this post shipped without one. The text is unchanged.
