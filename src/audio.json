@@ -797,6 +797,13 @@
   "sha256": "174dfc087e4c93f5368af61debdcaaf0489d58bdd3dd52073299db585ecdae7f",
   "voice": "avocado_v2:qvd_02406"
  },
+ "google-cleans-up-ai-overview-citations-bing-ai-preferences": {
+  "author": "chris",
+  "bytes": 10045028,
+  "duration": 626,
+  "sha256": "cba059ed307b05f7e841814e1094c3a047f50008a97da94f1da3feb50bb5b45f",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "google-rebuilds-the-scoreboard": {
   "author": "chris",
   "bytes": 6124772,
