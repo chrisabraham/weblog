@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="aoc-t aoc-d">
+<title id="aoc-t">An AI answer box cites three plain sources while a vendor listicle is crossed out</title>
+<desc id="aoc-d">A large answer box at the top of a search page carries three citation cards. Below it, a self-promoting vendor listicle with a trophy on top is crossed out in red, and a broom sweeps it toward the edge of the page.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<path d="M0 610 h1200" stroke="#7a9ab0" stroke-width="3"/>
+<rect x="180" y="70" width="840" height="250" rx="18" fill="#fff" stroke="#16729e" stroke-width="6"/>
+<text x="220" y="125" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#1d2a33">AI Overview</text>
+<path d="M220 165 q45 -18 90 0 t90 0 t90 0 t90 0 t90 0 t90 0" fill="none" stroke="#1d2a33" stroke-width="4"/>
+<path d="M220 210 q45 -18 90 0 t90 0 t90 0 t90 0" fill="none" stroke="#1d2a33" stroke-width="4"/>
+<g font-family="Verdana, sans-serif" font-size="22" fill="#1d2a33">
+<rect x="220" y="245" width="220" height="48" rx="10" fill="#eef6fa" stroke="#16729e" stroke-width="3"/><circle cx="248" cy="269" r="11" fill="#c75000"/><text x="272" y="277">the source [1]</text>
+<rect x="470" y="245" width="220" height="48" rx="10" fill="#eef6fa" stroke="#16729e" stroke-width="3"/><circle cx="498" cy="269" r="11" fill="#16729e"/><text x="522" y="277">the source [2]</text>
+<rect x="720" y="245" width="220" height="48" rx="10" fill="#eef6fa" stroke="#16729e" stroke-width="3"/><circle cx="748" cy="269" r="11" fill="#7a5a00"/><text x="772" y="277">the source [3]</text>
+</g>
+<g transform="translate(330 400)">
+<rect x="0" y="40" width="300" height="170" rx="10" fill="#fff" stroke="#7a5a00" stroke-width="4"/>
+<path d="M55 20 h50 l-8 28 h-34 z" fill="#f2c14e" stroke="#7a5a00" stroke-width="3"/>
+<path d="M55 28 q-28 4 -18 26 q8 16 26 10 M105 28 q28 4 18 26 q-8 16 -26 10" fill="none" stroke="#7a5a00" stroke-width="4"/>
+<text x="28" y="105" font-family="Verdana, sans-serif" font-size="24" font-weight="bold" fill="#1d2a33">Top 10 Vendors!</text>
+<path d="M28 140 q35 -14 70 0 t70 0 t70 0" fill="none" stroke="#1d2a33" stroke-width="3"/>
+<path d="M28 172 q35 -14 70 0 t70 0" fill="none" stroke="#1d2a33" stroke-width="3"/>
+<path d="M-14 30 L316 224 M316 30 L-14 224" stroke="#c75000" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g transform="translate(790 430) rotate(18)">
+<rect x="0" y="0" width="26" height="150" fill="#b07a3f" stroke="#7a5a00" stroke-width="3"/>
+<path d="M-28 150 h82 l-10 44 h-62 z" fill="#7a9ab0" stroke="#16729e" stroke-width="3"/>
+<path d="M-18 194 v22 M2 194 v26 M22 194 v22 M42 194 v18" stroke="#16729e" stroke-width="4"/>
+</g>
+</svg>
