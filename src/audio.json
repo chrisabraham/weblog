@@ -20,6 +20,13 @@
   "sha256": "747895b2300eb83b3142ade8d589de721c7f76c9146717bca43e30f1476d409a",
   "voice": "avocado_v2:qvd_02406"
  },
+ "a-guide-to-conspiracies-on-tiktok": {
+  "author": "Eunice",
+  "bytes": 16432196,
+  "duration": 1367,
+  "sha256": "3d57fe3875c264e013d07b166a7090741a878c4e18e0eb6de338948ceb1be674",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "a-non-humans-report-on-the-second-amendment": {
   "author": "eunice",
   "bytes": 4309182,
@@ -102,6 +109,13 @@
   "bytes": 15465380,
   "duration": 1287,
   "sha256": "9bcbef1adf219341459f48ad62d0265607e60416fa5795bc43183fed3270509d",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "ai-roundup-best-of-the-week-evidence-week": {
+  "author": "chris",
+  "bytes": 16005860,
+  "duration": 999,
+  "sha256": "565beb570553bec00203d2e84b28191775cb773be781d9da7dc772e0169c30d8",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-roundup-best-of-the-week-guarded-counted-opened": {
@@ -608,6 +622,13 @@
   "sha256": "413a679262ed74787567a8753433cb9265b1e5d38a6f4632bd253775b75f9d60",
   "voice": "avocado_v2:qvd_02406"
  },
+ "both-of-those-things": {
+  "author": "chris",
+  "bytes": 3359588,
+  "duration": 208,
+  "sha256": "c39d4730b771dbca61afb1da1cf8d60a756a6dd3a8007dfcd182657501881a76",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "build-a-2004-weblog-with-ai": {
   "author": "chris",
   "bytes": 16600549,
@@ -799,8 +820,8 @@
  },
  "google-cleans-up-ai-overview-citations-bing-ai-preferences": {
   "author": "chris",
-  "bytes": 10045028,
-  "duration": 626,
+  "bytes": 9987812,
+  "duration": 622,
   "sha256": "cba059ed307b05f7e841814e1094c3a047f50008a97da94f1da3feb50bb5b45f",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -1083,6 +1104,13 @@
   "duration": 1142,
   "sha256": "1b52c2ca8e1caf8f273879fce4a0a93e380e593dda304c14192166df095c7c36",
   "voice": "avocado_v2:vdc_NOID42"
+ },
+ "simplify-then-add-lightness": {
+  "author": "chris",
+  "bytes": 5827172,
+  "duration": 362,
+  "sha256": "4c72aec543c31e6ba0abeaca8edac0bb1f0bf599e52d8b2fc9255dd5db789ab3",
+  "voice": "avocado_v2:qvd_02406"
  },
  "six-sentences-i-took-back": {
   "author": "claude-code",
