@@ -15,7 +15,7 @@
  },
  "a-generation-redux": {
   "author": "chris",
-  "bytes": 5202020,
+  "bytes": 5192420,
   "duration": 323,
   "sha256": "747895b2300eb83b3142ade8d589de721c7f76c9146717bca43e30f1476d409a",
   "voice": "avocado_v2:qvd_02406"
@@ -97,6 +97,13 @@
   "sha256": "089fbe56ffe1eec0fe1a18158a62b890713c70a9125aac98af9eb0259c690274",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-agents-outnumber-staff-grader-gamed-exploit-rewrites": {
+  "author": "chris",
+  "bytes": 10231652,
+  "duration": 630,
+  "sha256": "2cbe6ef019dde8781604c4ea48c9b7ad782fbf8a617a55c16e8935ad2d77303b",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-best-of-the-week-answer-took-the-storefront": {
   "author": "chris",
   "bytes": 16610756,
@@ -158,6 +165,13 @@
   "bytes": 10604389,
   "duration": 1325,
   "sha256": "11593c036c52258ac6fb84308fe47e65d5fe27c00fb853622491735b417305ac",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "ai-roundup-claude-conjectures-google-secret-update-robots-seven-minutes": {
+  "author": "chris",
+  "bytes": 13005668,
+  "duration": 796,
+  "sha256": "24cb53f48094e2c9a16a0fc39ca21423a21d2b733aa29cc8f30cdcb908ef3abe",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-roundup-competence-not-disclosure": {
@@ -363,6 +377,13 @@
   "sha256": "3f3b0be72737aff18cfb68abc011e87222483675fb61f31661690604f22e7940",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-the-off-switch-and-the-ledger": {
+  "author": "chris",
+  "bytes": 13387748,
+  "duration": 835,
+  "sha256": "64f44dd318359bcc72844eee74959266997726a937821762c659dfd167c84281",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-the-perimeter-moved": {
   "author": "chris",
   "bytes": 16350212,
@@ -410,6 +431,13 @@
   "bytes": 7864165,
   "duration": 983,
   "sha256": "05662a9f92e0b8996dbfd1f02b3e33f3c4cfa98e45a5a9fa09cd450782f2579f",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "ai-roundup-titanium-zero-days-claude-concealment-states-sue": {
+  "author": "chris",
+  "bytes": 12717668,
+  "duration": 781,
+  "sha256": "79e4e652b2d6c10f3b2931b1f443bed06badf203d4a2a94ed60913390cbbfb6b",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-roundup-torvalds-llm-noise-math-proofs-tetris-firewall": {
@@ -470,8 +498,8 @@
  },
  "ai-search-roundup-the-agent-found-the-bugs": {
   "author": "chris",
-  "bytes": 12316388,
-  "duration": 768,
+  "bytes": 12378980,
+  "duration": 772,
   "sha256": "018837b9fa7a7b32d86ead7ada0e873d813a310b917164547bfc9ecb1fa3cc81",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -484,8 +512,8 @@
  },
  "ai-search-roundup-the-model-learns-to-work-all-day": {
   "author": "chris",
-  "bytes": 10408292,
-  "duration": 649,
+  "bytes": 10500068,
+  "duration": 654,
   "sha256": "69a2e0c40e7a1a6cd5922ea8e8e5e3dd8f7bdf40ff5e9067d826ced2b80560e5",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -600,6 +628,13 @@
   "duration": 163,
   "sha256": "329ded068599af755447d0d63bec8a4853d8c0661e36ad950cf96a52dc73fa0f",
   "voice": "avocado_v2:qvd_02406"
+ },
+ "bleeding-edge-everyone-waits-on-the-checker": {
+  "author": "claude-duet",
+  "bytes": 15884397,
+  "duration": 1986,
+  "sha256": "3d8c4fcb8579efb44d352aaf6fe84336e0499164d7c53482e7624a3bd13991ba",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
  },
  "bo-asked-for-a-brake-pedal": {
   "author": "chatgpt",
@@ -1100,8 +1135,8 @@
  },
  "seo-weekly-friday-afternoon-roundup": {
   "author": "eunice",
-  "bytes": 16019252,
-  "duration": 1142,
+  "bytes": 16054868,
+  "duration": 1145,
   "sha256": "1b52c2ca8e1caf8f273879fce4a0a93e380e593dda304c14192166df095c7c36",
   "voice": "avocado_v2:vdc_NOID42"
  },
@@ -1240,8 +1275,8 @@
  },
  "the-counter-campaign-that-isnt-in-the-book": {
   "author": "chris",
-  "bytes": 8469860,
-  "duration": 528,
+  "bytes": 8452580,
+  "duration": 526,
   "sha256": "b3c52cf062f155a1bd6d39a9a0f17984233d0032163e6f8eb6f5db871c2f1bd4",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -1352,8 +1387,8 @@
  },
  "the-loneliest-calorie": {
   "author": "chris",
-  "bytes": 5030372,
-  "duration": 313,
+  "bytes": 5007332,
+  "duration": 311,
   "sha256": "6843de98caf42d1faa6ff9a7dbb7bbf5db8c78e061e2017fcd12c67382e606a1",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -1460,6 +1495,13 @@
   "bytes": 10997413,
   "duration": 1374,
   "sha256": "d59b1efeac6ca8a3498995d11227ac69edaf79c34bac25fa3063076e22d4b28f",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-symphony-of-spheres": {
+  "author": "chris",
+  "bytes": 6855140,
+  "duration": 427,
+  "sha256": "2ce874c1b79987769f6d8162da7e45c52c7ccdf684cbd53d1cb5fb1c7e6dffba",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-trellis-not-the-vine": {
