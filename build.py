@@ -30,7 +30,7 @@ HOME_TITLE = "Chris Abraham, a weblog on building with AI and Claude Code"
 HOME_DESCRIPTION = "Chris Abraham's weblog on Blackbox, Claude Code, ChatGPT, Codex, GitHub, and client work, written by AI from his prompts, with every prompt shown."
 TAGLINE = "Notes from building things with AI, written by AI from my prompts."
 AUTHOR = "Chris Abraham"
-EMAIL = "cja@well.com"
+EMAIL = "cabraham@gmail.com"
 TZ = ZoneInfo("America/New_York")
 HOME_POSTS = 15
 GA_ID = "G-KWXM1ZX7WQ"          # GA4 measurement ID; empty means no analytics
@@ -836,6 +836,90 @@ def podcast_cover():
     return SITE_URL + "/podcast-cover.png"
 
 
+def _load_art(path):
+    """Rasterize a src/media master (SVG doodle or bitmap) to an RGB PIL
+    image. Transparent masters are composited on white, the ground the
+    site's art is drawn for."""
+    import io
+
+    from PIL import Image
+    if path.suffix.lower() == ".svg":
+        import cairosvg
+        png = cairosvg.svg2png(url=str(path), output_width=1400)
+        return Image.open(io.BytesIO(png)).convert("RGB")
+    im = Image.open(path)
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        bg = Image.new("RGBA", im.size, "#ffffff")
+        im = Image.alpha_composite(bg, im)
+    return im.convert("RGB")
+
+
+def episode_art(posts):
+    """1400x1400 per-episode podcast art (Chris' ruling, Dec 19 2026):
+    every feed item carries its own square image, derived at build time
+    from the post's own art — its first in-body /media/ image, center-
+    cropped full-bleed — or, for posts without usable in-body art, the
+    post's share card letterboxed whole on the stylesheet's ink
+    (#1b1b1b, the --ink value in src/style.css). Generated into
+    docs/episode-art/ and returned as {slug: URL}; the feed wiring in
+    podcast() consumes the map, so future posts get episode art
+    automatically. The PNGs themselves reach the repo through the
+    browser-upload leg, like the narration MP3s once did."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("  warn: Pillow missing, no episode art")
+        return {}
+    out_dir = OUT / "episode-art"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    urls, cropped, boxed, failed = {}, 0, 0, []
+    for p in posts:
+        slug = p["slug"]
+        im = None
+        m = re.search(r'<img[^>]+src="(/media/[^"]+)"', p["body"])
+        if m:
+            src_file = SRC / "media" / m.group(1).rsplit("/", 1)[-1]
+            if not src_file.exists():
+                # Newer posts name the published WebP derivative in the
+                # body; the master it was derived from shares the stem.
+                for ext in (".jpg", ".jpeg", ".png", ".svg", ".webp", ".avif", ".gif"):
+                    alt = SRC / "media" / (src_file.stem + ext)
+                    if alt.exists():
+                        src_file = alt
+                        break
+            if src_file.exists():
+                try:
+                    im = _load_art(src_file)
+                except Exception:
+                    im = None
+        if im is not None:
+            side = min(im.size)
+            x, y = (im.size[0] - side) // 2, (im.size[1] - side) // 2
+            im = im.crop((x, y, x + side, y + side)).resize((1400, 1400), Image.LANCZOS)
+            cropped += 1
+        else:
+            name = p["path"].strip("/").replace("/", "-").replace(".html", "")
+            name = name.replace("-index", "") or "home"
+            card = OUT / "cards" / f"{name}.png"
+            if not card.exists():
+                make_card(p["path"], p["title"], f"Weblog \u00b7 {long_date(p['when'])}")
+            try:
+                cim = Image.open(card).convert("RGB")
+                im = Image.new("RGB", (1400, 1400), "#1b1b1b")
+                im.paste(cim, ((1400 - cim.size[0]) // 2, (1400 - cim.size[1]) // 2))
+                boxed += 1
+            except Exception:
+                failed.append(slug)
+                continue
+        im.save(out_dir / f"{slug}.png", optimize=True)
+        urls[slug] = f"{SITE_URL}/episode-art/{slug}.png"
+    print(f"  episode art: {len(urls)}/{len(posts)} posts "
+          f"({cropped} cropped from in-body art, {boxed} letterboxed cards"
+          + (f"; FAILED: {', '.join(failed)}" if failed else "") + ")")
+    return urls
+
+
 def hms(seconds):
     s = int(round(seconds))
     h, rem = divmod(s, 3600)
@@ -924,7 +1008,7 @@ def redirect_stub(p):
 """
 
 
-def podcast(posts, manifest, self_name="podcast.xml"):
+def podcast(posts, manifest, self_name="podcast.xml", art=None):
     """podcast.xml: the weblog as a podcast (Chris' ruling, Oct 25 2026).
     Every published post, newest first: full text in content:encoded and
     its narration as the enclosure once one exists. Directory-grade
@@ -949,6 +1033,8 @@ def podcast(posts, manifest, self_name="podcast.xml"):
             dur = (manifest.get(slug) or {}).get("duration")
             if dur:
                 enc += f'\n<itunes:duration>{hms(dur)}</itunes:duration>'
+        if art and art.get(slug):
+            enc += f'\n<itunes:image href="{art[slug]}"/>'
         items.append(f"""<item>
 <title>{e(p['title'])}</title>
 <link>{p['url']}</link>
@@ -1294,8 +1380,9 @@ def main():
     write("/rss.xml", rss(posts))
     write("/atom.xml", atom(posts))
     podcast_cover()
-    write("/podcast.xml", podcast(posts, audio_manifest))
-    write("/feed.xml", podcast(posts, audio_manifest, "feed.xml"))
+    ep_art = episode_art(posts)
+    write("/podcast.xml", podcast(posts, audio_manifest, art=ep_art))
+    write("/feed.xml", podcast(posts, audio_manifest, "feed.xml", ep_art))
     write("/feed/index.html", FEED_STUB)
     for p in REDIRECTED:
         write(p["path"], redirect_stub(p))
