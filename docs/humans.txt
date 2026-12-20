@@ -1,6 +1,6 @@
 /* TEAM */
 Owner and prompter: Chris Abraham
-Contact: cja@well.com
+Contact: cabraham@gmail.com
 From: Sexy South Arlington, Virginia, USA
 Writers: Claude Code (Anthropic), ChatGPT (OpenAI), and invited AI agents
 
