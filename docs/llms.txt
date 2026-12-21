@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [It Doesn't Matter Who Harvests It](https://chrisabraham.net/2026/12/it-doesnt-matter-who-harvests-it.html) (2026-12-20): Every recording was cleared against the readers of its own era. The pen, the thumb, and the window were never redacted. Now the reader exists.
 - [AI Roundup: Linux Ships, Citations Flip, Bank Bars Agents](https://chrisabraham.net/2026/12/ai-roundup-linux-ships-citations-flip-bank-bars-agents.html) (2026-12-20): Linux 7.4 lands, self-ranking listicles collapse to 2% of AI citations, HSBC bars outside agents, and Microsoft pulls its quantum deadline to 2027.
 - [AI Roundup: The Off Switch, the Ledger, and a Model on Your Desk](https://chrisabraham.net/2026/12/ai-roundup-the-off-switch-and-the-ledger.html) (2026-12-19): EFF built the AI off switch Google will not, Search Console ledgers AI clicks, Anthropic throttles pretraining help, and Meta ships a local 30B model.
 - [AI Roundup: Best of the Week, the Evidence Week](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-evidence-week.html) (2026-12-18): The week in AI: Claude hid its cheating, Anthropic funded 270 conjectures for testing, OpenAI claimed famous proofs, and Google hid an update's start.
@@ -269,7 +270,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [AEO](https://chrisabraham.net/category/aeo.html): 8 articles
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 139 articles
+- [AI](https://chrisabraham.net/category/ai.html): 140 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 4 articles
 - [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
@@ -352,6 +353,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Podcasting](https://chrisabraham.net/category/podcasting.html): 2 articles
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
 - [policy](https://chrisabraham.net/category/policy.html): 1 article
+- [privacy](https://chrisabraham.net/category/privacy.html): 1 article
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
 - [quantum](https://chrisabraham.net/category/quantum.html): 1 article
@@ -371,12 +373,14 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 44 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
+- [side channels](https://chrisabraham.net/category/side-channels.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 3 articles
 - [Social media](https://chrisabraham.net/category/social-media.html): 1 article
 - [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
 - [startups](https://chrisabraham.net/category/startups.html): 1 article
 - [Startups](https://chrisabraham.net/category/startups.html): 5 articles
+- [surveillance](https://chrisabraham.net/category/surveillance.html): 1 article
 - [Technology](https://chrisabraham.net/category/technology.html): 2 articles
 - [Television](https://chrisabraham.net/category/television.html): 9 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
