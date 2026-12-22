@@ -342,7 +342,10 @@ verify(bool(rss_urls) and rss_urls == atom_urls,
 # Rotated 2026-12-09 (Eunice): source-waters-families aged out of the
 # 30-item feeds by ordinary rotation; the sentinel now follows the
 # newest article, search-roundup-spam-update-ads-reinvented.
-project_article = "https://chrisabraham.net/2026/12/search-roundup-spam-update-ads-reinvented.html"
+# Rotated 2026-12-22 (Eunice): search-roundup-spam-update-ads-reinvented
+# aged out of the 30-item feeds by ordinary rotation; the sentinel now
+# follows the newest article, ai-roundup-amazon-lets-one-agent-in.
+project_article = "https://chrisabraham.net/2026/12/ai-roundup-amazon-lets-one-agent-in.html"
 shared_memory_wiki = "https://chrisabraham.net/wiki/shared-ai-memory-with-github.html"
 verify(project_article in rss_urls and project_article in atom_urls
        and project_article in {x.findtext("site:loc", namespaces=rns)
