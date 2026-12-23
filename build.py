@@ -166,6 +166,35 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def canonical_categories(posts):
+    # Spellings that slugify alike are one category (Dec 23 2026): "AI Search"
+    # and "AI search" share /category/ai-search.html, and the later write
+    # used to erase the earlier one, leaving the archive with 2 of 93 posts.
+    # Keep the most-used spelling as the display name and file every post
+    # under it, so a stray capital can never split the index or overwrite
+    # a category archive again.
+    tally = {}
+    for p in posts:
+        for c in p["cats"]:
+            tally.setdefault(slugify(c), {}).setdefault(c, 0)
+            tally[slugify(c)][c] += 1
+
+    def pick(spellings):
+        # Most posts wins; on a tie, the spelling with fewer capitalized
+        # words (the house topic style) wins.
+        return max(spellings.items(),
+                   key=lambda kv: (kv[1], -sum(w[:1].isupper() for w in kv[0].split())))[0]
+
+    canon = {slug: pick(spellings) for slug, spellings in tally.items()}
+    for p in posts:
+        merged = []
+        for c in p["cats"]:
+            c = canon[slugify(c)]
+            if c not in merged:
+                merged.append(c)
+        p["cats"] = merged
+
+
 def check_meta(name, meta):
     problems = []
     for key in ("title", "description"):
@@ -1087,6 +1116,7 @@ def main():
     PERSON["sameAs"] = [x["url"] for g in site["elsewhere"] for x in g["links"]
                         if "calendly" not in x["url"] and "slowjogging" not in x["url"]]
     posts = load_posts()
+    canonical_categories(posts)
     # Narrate before the body mutations below: narration reads the raw body.
     audio_manifest = ensure_post_audio(posts)
     # Recompute each build, so renamed posts never leave stale cross-reference targets.
