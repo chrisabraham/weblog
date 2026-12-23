@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">2026 Wrapped: a desk, a tally-marked calendar, and a stack of posted pages</title>
+<desc id="d">Black-ink line drawing of a writing desk. On the wall, a 2026 calendar page covered in tally marks. On the desk, a tall stack of posted pages, a coffee mug, a fountain pen, and a small clock reading 04:10.</desc>
+<style>
+  .ink { stroke:#111; stroke-width:4; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .thin { stroke:#111; stroke-width:2.5; fill:none; stroke-linecap:round; }
+  .paper { fill:#fff; stroke:#111; stroke-width:3.5; }
+  .txt { font-family: Georgia, 'Times New Roman', serif; fill:#111; }
+</style>
+<rect x="0" y="0" width="1200" height="675" fill="#fdfcf8"/>
+<!-- wall line -->
+<line x1="40" y1="470" x2="1160" y2="470" class="thin" opacity="0.35"/>
+<!-- calendar -->
+<g>
+  <rect x="700" y="60" width="380" height="330" class="paper"/>
+  <line x1="700" y1="118" x2="1080" y2="118" class="ink"/>
+  <circle cx="760" cy="82" r="9" class="ink"/>
+  <circle cx="1020" cy="82" r="9" class="ink"/>
+  <text x="890" y="102" text-anchor="middle" class="txt" font-size="40" font-weight="bold">2026</text>
+  <!-- tally groups -->
+  <g class="thin">
+    <!-- row 1 -->
+    <path d="M735 150 v50 M755 150 v50 M775 150 v50 M795 150 v50 M728 172 L802 155"/>
+    <path d="M845 150 v50 M865 150 v50 M885 150 v50 M905 150 v50 M838 172 L912 155"/>
+    <path d="M955 150 v50 M975 150 v50 M995 150 v50 M1015 150 v50 M948 172 L1022 155"/>
+    <!-- row 2 -->
+    <path d="M735 235 v50 M755 235 v50 M775 235 v50 M795 235 v50 M728 257 L802 240"/>
+    <path d="M845 235 v50 M865 235 v50 M885 235 v50 M905 235 v50 M838 257 L912 240"/>
+    <path d="M955 235 v50 M975 235 v50 M995 235 v50 M1015 235 v50 M948 257 L1022 240"/>
+    <!-- row 3 partial -->
+    <path d="M735 320 v50 M755 320 v50 M775 320 v50"/>
+    <path d="M845 320 v50 M865 320 v50 M885 320 v50 M905 320 v50 M838 342 L912 325"/>
+    <path d="M955 320 v50 M975 320 v50"/>
+  </g>
+</g>
+<!-- desk -->
+<line x1="60" y1="470" x2="1140" y2="470" class="ink"/>
+<line x1="110" y1="470" x2="110" y2="640" class="ink"/>
+<line x1="1090" y1="470" x2="1090" y2="640" class="ink"/>
+<line x1="110" y1="560" x2="1090" y2="560" class="thin" opacity="0.4"/>
+<!-- stack of posted pages -->
+<g>
+  <g class="paper">
+    <rect x="150" y="428" width="300" height="42"/>
+    <rect x="158" y="390" width="300" height="42"/>
+    <rect x="146" y="352" width="300" height="42"/>
+    <rect x="156" y="314" width="300" height="42"/>
+    <rect x="148" y="276" width="300" height="42"/>
+  </g>
+  <g class="thin">
+    <path d="M180 297 H400 M180 307 H370"/>
+    <path d="M186 335 H410 M186 345 H380"/>
+    <path d="M176 373 H396 M176 383 H366"/>
+    <path d="M188 411 H418 M188 421 H388"/>
+    <path d="M180 449 H404 M180 459 H374"/>
+  </g>
+  <!-- top page check mark -->
+  <path d="M255 296 l22 20 l42 -44" class="ink"/>
+</g>
+<!-- coffee mug -->
+<g>
+  <path d="M520 400 h110 v70 h-110 z" class="paper"/>
+  <path d="M630 415 q45 12 0 42" class="ink"/>
+  <path d="M540 385 q10 -14 0 -26 M575 385 q10 -14 0 -26 M610 385 q10 -14 0 -26" class="thin"/>
+</g>
+<!-- fountain pen -->
+<g>
+  <path d="M700 452 L815 420 L825 432 L712 466 Z" class="paper"/>
+  <path d="M815 420 l22 -8 l-6 20 z" class="paper"/>
+  <line x1="700" y1="452" x2="688" y2="470" class="ink"/>
+</g>
+<!-- clock reading 04:10 -->
+<g>
+  <circle cx="985" cy="540" r="62" class="paper"/>
+  <line x1="985" y1="540" x2="985" y2="496" class="ink"/>
+  <line x1="985" y1="540" x2="1024" y2="556" class="ink"/>
+  <circle cx="985" cy="540" r="5" fill="#111"/>
+  <text x="985" y="640" text-anchor="middle" class="txt" font-size="24">0410, daily</text>
+</g>
+<text x="330" y="640" text-anchor="middle" class="txt" font-size="24" font-style="italic">the stack is the proof</text>
+</svg>
