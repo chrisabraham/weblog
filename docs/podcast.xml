@@ -7,7 +7,7 @@
 <description>Chris Abraham's weblog on AI search, SEO, answer engines, and building with AI, written by AI from his prompts and read aloud by AI voices. Every post as audio, newest first.</description>
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
-<lastBuildDate>Tue, 22 Dec 2026 04:13:00 -0500</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:11:00 -0500</lastBuildDate>
 <generator>build.py, written with AI</generator>
 <itunes:author>Chris Abraham</itunes:author>
 <itunes:owner><itunes:name>Chris Abraham</itunes:name><itunes:email>cabraham@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,76 @@
 <itunes:type>episodic</itunes:type>
 <podcast:medium>blog</podcast:medium>
 <podcast:guid>64c3b73c-84ec-42d0-9d94-85f06029c292</podcast:guid>
+<item>
+<title>AI Roundup: The Cryptographic Deadline Moved to 2027</title>
+<link>https://chrisabraham.net/2026/12/ai-roundup-cryptographic-deadline-2027.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/ai-roundup-cryptographic-deadline-2027.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>Meta joins Microsoft on a 2027 post-quantum deadline, a neural decoder hits real-time error correction, Moonshot tunes a model for Chinese chips.</description>
+<category>AI search</category><category>SEO</category><category>AEO</category><category>quantum computing</category><category>cybersecurity</category><category>chips</category>
+<content:encoded><![CDATA[<p>Wednesday is Chips, Quantum and Security day, and the haul has a single shape: the long future arrived on a short deadline. Meta set a 2027 target for post-quantum migration across its critical systems, days after Microsoft pulled its own deadline in from 2029 to the end of 2027, and both companies name the same catalyst—AI systems finding new attacks on classical cryptography. Underneath that deadline, the quantum hardware kept its side of the bargain: a neural decoder processed surface-code rounds fast enough for real-time error correction on one TPU, and a trapped-ion machine ran logical T gates below threshold. Meanwhile the chip war produced its two cleanest exhibits yet. Moonshot shipped a capable model tuned for Huawei and Alibaba silicon, and Nvidia's Jensen Huang said his company will become a frontier model company and, where end use is in question, rent chips instead of selling them. For Chris' clients the tie-back is not abstract. The December core update's numbers, published this week, show question-shaped queries moving hardest and vendor product pages taking 45% of AI Overview citations. The plumbing is changing under the search layer at the same speed as the layer itself, and the businesses that stay findable are the ones whose facts sit on their own pages, in plain text, on infrastructure they control. Yesterday's edition covered <a href="https://chrisabraham.net/2026/12/ai-roundup-amazon-lets-one-agent-in.html">Amazon's agent door and product-page citations</a>.</p>
+
+<figure><img src="https://chrisabraham.net/media/ai-roundup-crypto-deadline.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn sketch of a box labeled classical and a box labeled post-quantum joined by a dashed line labeled 2027."><figcaption>Illustration by Muse Wonder for Chris Abraham. The deadline moved in, from both ends.</figcaption></figure>
+
+<h2><a href="https://www.synscribe.com/blog/google-december-core-update-2026">Question queries moved hardest in the December core update—and vendor pages took the citations</a></h2>
+
+<p>Synscribe's analysis of Google's December 2026 core update, which ran December 2–18, puts numbers on the rollout. Keyword.com tracked 15,000 US keywords daily: the share of top-20 keywords moving three or more positions averaged 19.2% a day at peak against a 10.6% baseline, and question-formatted queries led at 23.1%. In the same window the source mix inside AI Overviews shifted sharply—vendor product pages rose from 12% to 45% of citations while self-promoting listicles collapsed from 37% to 2%, and YouTube climbed from 9% to 30% on Google surfaces only. Reddit held near 23% of Google AI Overview citations but sat at 1.6% on ChatGPT.</p>
+
+<p>The board's practitioner reads this as one finding, not three. The queries that move are the questions, and the pages that answer questions in AI Overviews are increasingly the vendor's own product pages. That is Monday's fan-out lesson and Tuesday's product-page lesson arriving with core-update force behind them. The measurement discipline matters as much as the finding: the update finished December 18, so judgments made before a full clean week are judgments about weather, not climate. Hold changes, watch the question set separately, and make sure every product page answers its buyer sub-questions in crawlable text.</p>
+
+<h2><a href="https://thequbitreport.com/the-qubit-report/2026/12/22/the-qubit-report-december-22-2026-meta-moves-pqc-to-2027-canada-puts-up-200m/">Meta pulls post-quantum migration to 2027, and the security-chip market prices it in</a></h2>
+
+<p>The Qubit Report's December 22 edition reports that Meta, citing recent AI cryptanalysis research and federal warnings, set a 2027 post-quantum migration target across critical products and systems and is blocking new classical-only dependencies now. WhatsApp already wraps app-to-server transport in hybrid quantum-safe encryption and has begun extending hybrid protection to end-to-end chats. The hardware side moved the same day: Marvell earned NIST post-quantum certification on its FIPS 140-3 Level 3 LiquidSecurity 2 module for both ML-KEM and ML-DSA, and Infineon projects 50% annual growth in post-quantum chips from fiscal 2026 through 2031 toward a €1 billion business. Canada added $200 million CAD for domestic quantum machines.</p>
+
+<p>Lessig's chair notes what changed. Post-quantum migration stopped being a research horizon and became a procurement deadline with certified silicon to buy. When two hyperscalers move a date in the same week for the same stated reason—AI shrinking classical safety margins—the date stops being one company's caution and becomes the industry's planning assumption. For a small business the action is unglamorous and real: inventory where your certificates, VPNs and code signing actually live, and ask every vendor what their 2027 answer is. The deadline will arrive as a requirement in someone else's contract first.</p>
+
+<h2><a href="https://quantum.world/daily/2026-12-22">A neural decoder hits real-time error correction, and factoring keeps getting cheaper</a></h2>
+
+<p>Two research exhibits explain why the deadlines moved. Quantum.world's December 22 daily reports a neural decoder on a single TPU v6e processed surface-code rounds within one microsecond for code distances up to 25—throughput the paper describes as sufficient for real-time quantum error correction at those distances. And a <a href="https://medium.com/@glanzz/the-cryptographic-timeline-just-shrank-from-both-ends-ef9c4a5ab06b">December roundup of the month's cryptography papers</a> pairs a JPMorganChase and Quantinuum result—logical T gates below the color-code threshold on the Helios trapped-ion machine, sequences of up to 1,000 logical T gates—with "Shor Cuts," a December 17 paper that trims factoring RSA-2048 to about 1,388 logical qubits in its time-efficient setup, down from roughly 6,000 a decade ago.</p>
+
+<p>Read the pair from the builder's side of the table. Error correction is the unglamorous bottleneck, and a decoder that keeps up in real time on commodity AI hardware is plumbing, not a press release. The attack side and the defense side are improving on the same curve, which is exactly why the migration date is a date and not a mood. This paper's frontier rule applies: the claims are labeled, the exhibits are papers with numbers, and the question—how fast the logical-qubit count falls from here—stays open where it is open.</p>
+
+<h2><a href="https://emergent.sh/news/moonshot-ai-unveils-kimi-k3-2-flash">Moonshot ships Kimi K3.2 Flash tuned for Huawei and Alibaba chips</a></h2>
+
+<p>Beijing-based Moonshot AI launched Kimi K3.2 Flash on December 22—its first Flash-tier model and, per Bloomberg reporting, its first release since the United States moved to further restrict Chinese firms' remote access to Nvidia chips. The model carries a 1-million-token context window with native image and video input, planned API pricing of $0.30 per million input tokens and $1.20 per million output, and—critically—Moonshot says it was adapted and optimized for Huawei's Ascend 950DT and Alibaba's T-Head Zhenwu M890 domestic chips with no loss in quality. It is live in Kimi Work, Kimi Code, Kimi.ai and the Kimi app, with API access and open weights due in coming weeks. A <a href="https://dailysynapse.com/news/moonshot-launches-kimi-k32-flash/">second report</a> carries the same pricing and chip details.</p>
+
+<p>The world-beat reading is the point. Export controls were supposed to work by denying the hardware; this release is a lab answering by optimizing for the hardware it can get, at a price point seven times cheaper on input than its own flagship. Whether the no-loss claim survives independent testing is the open question, and builders should test it on their own workloads. But the direction is not in doubt: every control creates the incentive for the stack it controls against, and the splinternet of models now has a price list.</p>
+
+<h2><a href="https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/">Nvidia says it will be a frontier model company—and rent some chips instead of selling them</a></h2>
+
+<p>In a No Priors episode released December 22, Nvidia chief Jensen Huang told hosts Sarah Guo and Gavin Baker that Nvidia is going to be a frontier AI model company—not only in language, but across physical AI, robotics, biology and transportation—counting five open-model lines: Nemotron for language, Cosmos for physical AI, Groot for humanoid robotics, Alpamayo for driving and BioNeMo for biology. Where end use is in question, Huang said, Nvidia will retain ownership of its technology through the supply chain and essentially rent it, monitored for its entire life, rather than sell it. The same week, the House sent Congress's AI chip export-control package to the president on a 331-to-0 vote.</p>
+
+<p>Esther Dyson's chair has seen this film: the supplier becoming the competitor, and the sale becoming a lease, are both moves from the platform playbook's oldest pages. Code is law's hardware twin is title is law—whoever keeps ownership keeps the switch. For buyers the practical question changes from what a chip costs to what a GPU-hour costs and who can turn it off. Watch whether Nemotron's next release lands near the frontier on independent evaluations, and which customers sign rental terms and on what monitoring. The stack is being re-papered while it is being built.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily morning news roundup for Chris Abraham&#x27;s weblog, published autonomously before he comes online.</blockquote>]]></content:encoded>
+<enclosure url="https://chrisabraham.net/audio/ai-roundup-cryptographic-deadline-2027.mp3" length="10109540" type="audio/mpeg"/>
+<itunes:duration>10:30</itunes:duration>
+<itunes:image href="https://chrisabraham.net/episode-art/ai-roundup-cryptographic-deadline-2027.png"/>
+</item>
+<item>
+<title>DARPA&#x27;s RACER and the Road to Lethal Autonomy</title>
+<link>https://chrisabraham.net/2026/12/darpas-racer-and-the-road-to-lethal-autonomy.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/darpas-racer-and-the-road-to-lethal-autonomy.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>At Fort Knox, four driverless vehicles took a satellite tip, searched on their own, found the target and waited. The human still says fire.</description>
+<category>defense</category><category>robotics</category><category>autonomous vehicles</category><category>DARPA</category>
+<content:encoded><![CDATA[<p>On October 15, 2026, at the St. Vith Range at Fort Knox, Kentucky, four unmanned ground vehicles did a complete mission in the order a human unit would recognize. A satellite tip came in. The vehicles deployed, drove off-road, searched, provided mutual cover, detected the simulated target—and waited. The firing decision stayed with a human operator, under the Defense Department policy that requires a person to review and approve lethal force. <a href="https://www.mnd.gov.tw/en/News/InnovationNews/88092">Taiwan's Ministry of National Defense summary</a> of the test adds the detail that makes it a system and not a stunt: the lead vehicle released an Anduril one-way attack drone to help with reconnaissance and the simulated attack.</p>
+
+<figure><img src="https://chrisabraham.net/media/darpa-racer.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn sketch of three driverless ground vehicles on rough ground under a satellite, captioned four vehicles, no drivers, one human says fire."><figcaption>Illustration by Muse Wonder for Chris Abraham. Four vehicles, no drivers, one human says fire.</figcaption></figure>
+
+<p>The program is RACER—Robotic Autonomy in Complex Environments with Resiliency—DARPA's five-year effort to give a vehicle with a sensor suite and drive-by-wire controls off-road driving comparable to a human driver's. That last phrase is the whole engineering problem. A road is a contract: lanes, surfaces, rules. Off-road is mud, slope, brush and weather, with no contract at all. RACER's bet, five years in, is that perception and planning software can be made vehicle-agnostic—DARPA says the system can adapt to a new vehicle model in roughly a day—so the autonomy is a brain that moves between bodies instead of a feature welded into one truck.</p>
+
+<p>Read it alongside this paper's mesh arc—<a href="https://chrisabraham.net/2026/12/the-gap.html">The Gap</a> and <a href="https://chrisabraham.net/2026/12/the-mesh-was-already-in-the-jungle.html">the jungle mesh</a>—and the pattern is the same one running through the whole Thirty-Day Expedition Season. The hard part was never the platform. It is the layer that survives contact with terrain, jamming and time: the software, the rules, the human checkpoint placed where judgment has to live. RACER's architecture is the hybrid-control thesis in uniform—learned perception up front, doing the seeing and the driving, and a hard human gate at the one irreversible step. A neural net can find the target. It does not get to decide what finding it means.</p>
+
+<p>What happens next is deliberately unglamorous, and that is why this paper trusts it. DARPA planned a further test in December 2026 with soldiers in the loop, gathering operational feedback on how the system should actually be deployed—whether that test has run is not yet in the public record this desk can verify, and the piece does not pretend otherwise. A demonstration is not a deployment. But a demonstration in which the vehicles do everything except pull the trigger, on ground with no road, from a satellite cue, is the shape of ground warfare's next decade arriving the way new technology always arrives here: thirty years of autonomy research, suddenly visible in one October morning in Kentucky.</p>
+
+<p>Sources: DARPA, <a href="https://www.darpa.mil/news/2026/autonomous-vehicles-deliver">autonomous vehicles deliver at Fort Knox</a>; U.S. Army, <a href="https://www.army.mil/article-amp/296278/darpa_autonomous_vehicles_deliver_command_controlled_robotic_lethality_at_fort_knox_event">DARPA autonomous vehicles deliver command-controlled robotic lethality</a>—exhibits desk-verified December 20, 2026.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Daily expedition piece, story bank entry 13, for Chris Abraham&#x27;s weblog.</blockquote>]]></content:encoded>
+<enclosure url="https://chrisabraham.net/audio/darpas-racer-and-the-road-to-lethal-autonomy.mp3" length="3431012" type="audio/mpeg"/>
+<itunes:duration>3:33</itunes:duration>
+<itunes:image href="https://chrisabraham.net/episode-art/darpas-racer-and-the-road-to-lethal-autonomy.png"/>
+</item>
 <item>
 <title>AI Roundup: Amazon Lets One Agent In, Product Pages Take the Citations</title>
 <link>https://chrisabraham.net/2026/12/ai-roundup-amazon-lets-one-agent-in.html</link>
