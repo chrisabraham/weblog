@@ -283,13 +283,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
 - [AI](https://chrisabraham.net/category/ai.html): 142 articles
-- [AI agents](https://chrisabraham.net/category/ai-agents.html): 7 articles
-- [AI Agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
+- [AI agents](https://chrisabraham.net/category/ai-agents.html): 9 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 91 articles
-- [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
-- [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
-- [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
+- [AI search](https://chrisabraham.net/category/ai-search.html): 93 articles
+- [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
 - [Art](https://chrisabraham.net/category/art.html): 1 article
@@ -323,8 +320,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [EFF](https://chrisabraham.net/category/eff.html): 1 article
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [essays](https://chrisabraham.net/category/essays.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 26 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 27 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 25 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
@@ -337,8 +333,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 13 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
-- [history](https://chrisabraham.net/category/history.html): 2 articles
-- [History](https://chrisabraham.net/category/history.html): 2 articles
+- [history](https://chrisabraham.net/category/history.html): 4 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
 - [Hypertext](https://chrisabraham.net/category/hypertext.html): 3 articles
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
@@ -364,8 +359,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [NIMBY](https://chrisabraham.net/category/nimby.html): 1 article
 - [Nostalgia](https://chrisabraham.net/category/nostalgia.html): 1 article
 - [Nostalgia Dump](https://chrisabraham.net/category/nostalgia-dump.html): 3 articles
-- [open source](https://chrisabraham.net/category/open-source.html): 4 articles
-- [Open Source](https://chrisabraham.net/category/open-source.html): 1 article
+- [open source](https://chrisabraham.net/category/open-source.html): 5 articles
 - [OpenAI](https://chrisabraham.net/category/openai.html): 2 articles
 - [OpenAI Codex](https://chrisabraham.net/category/openai-codex.html): 5 articles
 - [Perception Management](https://chrisabraham.net/category/perception-management.html): 2 articles
@@ -378,9 +372,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
 - [quantum](https://chrisabraham.net/category/quantum.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 15 articles
-- [Quantum Computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
-- [Quantum computing](https://chrisabraham.net/category/quantum-computing.html): 1 article
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 17 articles
 - [radio](https://chrisabraham.net/category/radio.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
@@ -395,12 +387,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 47 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
-- [social media](https://chrisabraham.net/category/social-media.html): 3 articles
-- [Social media](https://chrisabraham.net/category/social-media.html): 1 article
-- [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
+- [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
-- [startups](https://chrisabraham.net/category/startups.html): 1 article
-- [Startups](https://chrisabraham.net/category/startups.html): 5 articles
+- [Startups](https://chrisabraham.net/category/startups.html): 6 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 2 articles
 - [Television](https://chrisabraham.net/category/television.html): 9 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
