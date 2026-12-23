@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">The door and the ledger</title><desc id="d">A tiny pencil-carrying robot visits a crooked house full of papers, with a ledger open at the threshold.</desc>
+<rect width="1200" height="675" fill="#f9f1dc"/>
+<path d="M60 555 Q380 535 1150 556 M80 578 Q530 570 1090 585" fill="none" stroke="#8c806d" stroke-width="3" stroke-linecap="round"/>
+<g stroke="#302d2b" stroke-width="6" stroke-linejoin="round">
+<path d="M365 275 715 104 1067 269 1034 550 398 550Z" fill="#f2c577"/>
+<path d="M320 286 715 83 1108 282 1059 303 715 139 365 313Z" fill="#a34f42"/>
+<path d="M886 154v-70h59v99" fill="#b36049"/>
+<path d="M664 550v-166q0-30 32-30h102q30 0 30 30v166" fill="#70899b"/>
+<circle cx="801" cy="460" r="7" fill="#f8e2a4"/>
+<path d="M434 338h170v147H434z M879 338h120v147H879z" fill="#fcf7e8"/>
+<path d="M519 340v144M435 409h168 M939 340v144M879 409h120" stroke-width="4"/>
+</g>
+<g fill="#fffdf5" stroke="#484744" stroke-width="2">
+<path d="M445 348l60-4 4 54-60 4zM531 350l58 4-3 46-58-4zM450 424l57-6 4 54-57 7zM529 422l57 3-3 51-57-3zM886 348l44 1-1 49-44-1zM948 348l43 2-1 47-43-1zM886 423l44-4 4 51-44 3zM947 422l44 1-1 49-44-1z"/>
+</g>
+<g stroke="#718c9c" stroke-width="2">
+<path d="M454 361h42m-41 10h35m48-8h39m-40 10h33m-112 66h40m-40 11h30m77-13h35m-35 10h28m330-86h31m-30 9h27m36-9h29m-28 9h24m-84 66h31m-30 9h27m32-9h29m-28 9h24"/>
+</g>
+<g stroke="#302d2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M641 543l-79 48-94-34 83-45 92 26 74-40 76 30-85 53z" fill="#b65e4d"/>
+<path d="M473 543l83-39 86 26 75-39 72 25-83 51-64-24-80 37z" fill="#fffdf5"/>
+<path d="M642 530v13l64 24" fill="none"/>
+<path d="M501 543l48-23 65 19m-88 16 27-13 42 11m68-18 52-29 44 15m-67 25 31-16 20 7" fill="none" stroke="#777" stroke-width="2"/>
+<path d="M135 485l31-39 42 40m-56 6-9 54m54-53 3 55m-58 0-22 0m80 0h24" fill="none"/>
+<rect x="127" y="404" width="88" height="86" rx="15" fill="#8eabb7"/>
+<rect x="106" y="322" width="129" height="90" rx="18" fill="#b8cfd1"/>
+<circle cx="147" cy="363" r="6" fill="#302d2b"/><circle cx="192" cy="363" r="6" fill="#302d2b"/>
+<path d="M152 381q17 11 35 0M169 321v-22" fill="none"/><circle cx="169" cy="290" r="10" fill="#cb7051"/>
+<path d="M215 432q26 23 44 5l17-18" fill="none"/>
+<path d="M254 446l23-96 12-14 4 18-24 96z" fill="#efbd63"/>
+<path d="M278 351l13 4" fill="none" stroke-width="3"/>
+</g>
+<g font-family="Verdana, sans-serif" fill="#302d2b">
+<text x="78" y="275" font-size="20">VISITOR</text>
+<text x="724" y="331" text-anchor="middle" font-size="19">248 pages</text>
+<text x="615" y="625" text-anchor="middle" font-size="22">OCT 16–17 → DEC 23, 2026</text>
+</g>
+</svg>

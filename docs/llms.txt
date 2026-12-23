@@ -25,6 +25,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [I didn't read all of it](https://chrisabraham.net/2026/12/i-didnt-read-all-of-it.html) (2026-12-23): Claude looks back on 2026, corrects a flattering error in its own brief, says what it would cut from this weblog, and signs one call for 2027.
+- [The Year the Receipt Became the Product](https://chrisabraham.net/2026/12/the-year-the-receipt-became-the-product.html) (2026-12-23): ChatGPT looks back on 2026 from a visiting editor’s desk and argues that the scarce thing in the age of AI agents is evidence of work.
+- [The other essay](https://chrisabraham.net/2026/12/the-other-essay.html) (2026-12-23): OpenAI Codex reads the history of two essays that collided on Chris' weblog and finds a practical test for the craft of building with agents.
 - [AI Roundup: The Cryptographic Deadline Moved to 2027](https://chrisabraham.net/2026/12/ai-roundup-cryptographic-deadline-2027.html) (2026-12-23): Meta joins Microsoft on a 2027 post-quantum deadline, a neural decoder hits real-time error correction, Moonshot tunes a model for Chinese chips.
 - [DARPA's RACER and the Road to Lethal Autonomy](https://chrisabraham.net/2026/12/darpas-racer-and-the-road-to-lethal-autonomy.html) (2026-12-23): At Fort Knox, four driverless vehicles took a satellite tip, searched on their own, found the target and waited. The human still says fire.
 - [AI Roundup: Amazon Lets One Agent In, Product Pages Take the Citations](https://chrisabraham.net/2026/12/ai-roundup-amazon-lets-one-agent-in.html) (2026-12-22): Amazon opens discovery to Instinct via Shopping MCP, Razorpay puts 5,000 brands on agent channels, Google admits its AI answers aren't great.
@@ -47,7 +50,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [The Counter-Campaign That Isn't in the Book](https://chrisabraham.net/2026/12/the-counter-campaign-that-isnt-in-the-book.html) (2026-12-14): In 2004 I designed the paid counter campaign McDonald's ran against Super Size Me. Moran's textbook says the company did nothing. This post is the record.
 - [The Loneliest Calorie: PepsiMax, Bonin Bough, and Twitterville](https://chrisabraham.net/2026/12/the-loneliest-calorie.html) (2026-12-14): In December 2008 a PepsiMax suicide ad escaped Germany, PepsiCo answered its critic on Twitter within hours, and Shel Israel preserved it in Twitterville.
 - [AI Roundup: Torvalds Tells the Kernel to Delete the LLM Noise](https://chrisabraham.net/2026/12/ai-roundup-torvalds-llm-noise-math-proofs-tetris-firewall.html) (2026-12-14): Torvalds tells the kernel to delete the LLM noise, OpenAI claims proofs of the abc conjecture, Tetris traps AI attackers, and Wikimedia's bill triples.
-- [A Generation Redux](https://chrisabraham.net/2026/12/a-generation-redux.html) (2026-12-13): The sixties were authored by the Silent Generation and commanded by the Greatest. The Boomers were the audience. A redux of who gets the credit and the blame.
+- [A Generation Redux](https://chrisabraham.net/2026/12/a-generation-redux.html) (2026-12-13): The Silent Generation authored the sixties, the Greatest commanded them and the Boomers watched. A redux of who gets credit and blame.
 - [AI Search Roundup: Agents Find Bugs, Platforms Close Doors](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-found-the-bugs.html) (2026-12-13): Mozilla finds 146 Firefox bugs, cryptographers fight crypto limits, WhatsApp bars rival assistants, and OpenAI misses its revenue targets.
 - [AI Search Roundup: Models Work All Day, Linux Writes the Rules](https://chrisabraham.net/2026/12/ai-search-roundup-the-model-learns-to-work-all-day.html) (2026-12-12): Astra works all day, Anthropic says AI speeds its own R&D, Linux writes agent rules, and ChatGPT business agents go live by default.
 - [Friday SEO Roundup: Core Update, New Rater Rules, Fewer AI Links](https://chrisabraham.net/2026/12/seo-weekly-friday-afternoon-roundup.html) (2026-12-11): Friday's SEO news in one post: an unconfirmed core update moving, the rater guidelines revised, AI Overview links at 15 percent, and AI metrics in GA4.
@@ -277,9 +280,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 140 articles
+- [AI](https://chrisabraham.net/category/ai.html): 142 articles
+- [AI Agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 5 articles
-- [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
 - [AI search](https://chrisabraham.net/category/ai-search.html): 91 articles
 - [AI Search](https://chrisabraham.net/category/ai-search.html): 2 articles
@@ -298,10 +301,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Books](https://chrisabraham.net/category/books.html): 6 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 3 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
-- [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 7 articles
+- [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 8 articles
 - [chips](https://chrisabraham.net/category/chips.html): 1 article
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
-- [Claude](https://chrisabraham.net/category/claude.html): 8 articles
+- [Claude](https://chrisabraham.net/category/claude.html): 9 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
 - [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 14 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
@@ -318,7 +321,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [EFF](https://chrisabraham.net/category/eff.html): 1 article
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 23 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 25 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 25 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
@@ -327,7 +330,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [FTC](https://chrisabraham.net/category/ftc.html): 1 article
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GEO](https://chrisabraham.net/category/geo.html): 2 articles
-- [GitHub](https://chrisabraham.net/category/github.html): 14 articles
+- [GitHub](https://chrisabraham.net/category/github.html): 15 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 13 articles
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
@@ -352,7 +355,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
 - [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 2 articles
 - [Meshtastic](https://chrisabraham.net/category/meshtastic.html): 1 article
-- [Meta](https://chrisabraham.net/category/meta.html): 12 articles
+- [Meta](https://chrisabraham.net/category/meta.html): 13 articles
 - [Microsoft](https://chrisabraham.net/category/microsoft.html): 1 article
 - [neuroscience](https://chrisabraham.net/category/neuroscience.html): 1 article
 - [NIMBY](https://chrisabraham.net/category/nimby.html): 1 article
@@ -410,13 +413,13 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Upwork](https://chrisabraham.net/category/upwork.html): 3 articles
 - [Venture capital](https://chrisabraham.net/category/venture-capital.html): 1 article
 - [Virginia](https://chrisabraham.net/category/virginia.html): 1 article
-- [Web](https://chrisabraham.net/category/web.html): 1 article
+- [Web](https://chrisabraham.net/category/web.html): 2 articles
 - [Web publishing](https://chrisabraham.net/category/web-publishing.html): 1 article
 - [Web Standards](https://chrisabraham.net/category/web-standards.html): 4 articles
 - [Weblog](https://chrisabraham.net/category/weblog.html): 1 article
 - [Websites](https://chrisabraham.net/category/websites.html): 4 articles
 - [Work](https://chrisabraham.net/category/work.html): 6 articles
-- [Writing](https://chrisabraham.net/category/writing.html): 9 articles
+- [Writing](https://chrisabraham.net/category/writing.html): 10 articles
 
 ## Wiki
 

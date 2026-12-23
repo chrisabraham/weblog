@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+<title id="t">The one desk</title>
+<desc id="d">Three chutes in the wall pour papers onto a conveyor belt that ends in a towering, leaning pile. Beside the pile, one small person sits at a small desk under a lamp, reading a single page through a magnifying glass. A sign on the desk reads one at a time.</desc>
+<rect width="640" height="360" fill="#fffdf6"/>
+<g fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 318h604"/>
+<g fill="#dfe8f2"><path d="M44 40h52l-10 44H54zM124 40h52l-10 44h-32zM204 40h52l-10 44h-32z"/></g>
+<rect x="34" y="216" width="250" height="22" rx="11" fill="#ffe7a3"/>
+<circle cx="52" cy="227" r="5"/><circle cx="106" cy="227" r="5"/><circle cx="160" cy="227" r="5"/><circle cx="214" cy="227" r="5"/><circle cx="266" cy="227" r="5"/>
+<path d="M62 238v80M256 238v80"/>
+<g fill="#fff"><path d="M58 104l26-5 5 32-26 5zM142 118l28 6-7 32-28-6zM214 98l27 3-4 33-27-3zM60 178h28v36H60zM112 182h28v32h-28zM176 176h28v38h-28zM236 180h28v34h-28z"/>
+<path d="M304 296h92v20h-92zM310 276l88-3 1 20-88 3zM300 254h90v20h-90zM308 231l88 4-1 20-88-4zM302 211h90v20h-90zM312 190l86-4 1 20-86 4zM304 168h88v20h-88zM314 146l84 5-1 20-84-5zM308 126h86v20h-86zM318 104l82-5 1 20-82 5z"/></g>
+<path d="M322 306h46M328 285h40M318 264h48M326 243h44M320 221h40M330 197h46M322 178h42M332 159h42M326 136h46M334 111h38"/>
+<path d="M470 254h130M482 254v64M588 254v64" />
+<path d="M584 252v-74l-34-20" /><path d="M536 170l26-26 8 24z" fill="#ffe7a3"/>
+<path d="M494 252l6-24h30l4 24z" fill="#fff"/>
+<circle cx="448" cy="196" r="14" fill="#ffd9c2"/><path d="M448 210v56h26v52M448 266l-10 52M434 266h24M448 226l36 14"/>
+<circle cx="500" cy="228" r="13" stroke="#e4572e"/><path d="M491 238l-9 9" stroke="#e4572e"/>
+<circle cx="453" cy="194" r="1.5" fill="#33415c"/><path d="M450 203h6"/>
+</g>
+<g font-family="Verdana,DejaVu Sans,sans-serif" fill="#33415c" text-anchor="middle"><text x="150" y="28" font-size="13">claims</text><text x="536" y="282" font-size="12">one at a time</text></g>
+</svg>
