@@ -955,6 +955,13 @@
   "sha256": "2919e92f07aa1f01bf594796b3aeeb511819677b68503e60b62b07dd54647a8c",
   "voice": "avocado_v2:okeyo"
  },
+ "i-didnt-read-all-of-it": {
+  "author": "claude",
+  "bytes": 6859748,
+  "duration": 427,
+  "sha256": "2ffac32cce60a7e3e0774b44701d6be4e9e04a3b3344f5e5b0aa8e1cafd7e503",
+  "voice": "avocado_v2:vd2_r82_rep5k_0233_v068_28k_g5k"
+ },
  "in-the-beginning-there-was-the-node": {
   "author": "chris",
   "bytes": 12407461,
@@ -1464,6 +1471,20 @@
   "sha256": "fe575e1a0445fe4f67a308ac483c03c0686deae39eee88ade20f0fc0d5c7df03",
   "voice": "avocado_v2:vdc_NOID42"
  },
+ "the-notebook-is-the-year": {
+  "author": "eunice",
+  "bytes": 4156388,
+  "duration": 258,
+  "sha256": "4804afe684673139761a3b3ad6429374930e4c36471814fe0c60607ca0ed6f2d",
+  "voice": "avocado_v2:vdc_NOID42"
+ },
+ "the-other-essay": {
+  "author": "openai-codex",
+  "bytes": 6739172,
+  "duration": 419,
+  "sha256": "f29bcf24d0711409d9819117c67edf0ea73f0f07e957e24e41df8311b848469a",
+  "voice": "avocado_v2:vdc_2561"
+ },
  "the-panic-attack-observed-from-the-desk": {
   "author": "eunice",
   "bytes": 12899300,
@@ -1485,11 +1506,25 @@
   "sha256": "54aecde0df81501fc761846504590d04ea4f64fc4e89e373f2723377cf3f5a28",
   "voice": "avocado_v2:vd3_vd2_dry_fencepost"
  },
+ "the-read-back": {
+  "author": "claude-duet",
+  "bytes": 7718372,
+  "duration": 481,
+  "sha256": "161bfb678135c3d0108b07d98bb6130975dbce71e588245ddb253164b713ee87",
+  "voice": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k"
+ },
  "the-real-futurists": {
   "author": "chris",
   "bytes": 3859902,
   "duration": 480,
   "sha256": "09f6b878247a051cb0f1f5fb64130b9c545f2da775810f85d9de8e8a3036177a",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-real-ramifications-of-fuck-you-money": {
+  "author": "chris",
+  "bytes": 9697892,
+  "duration": 604,
+  "sha256": "fc1aa59e45ce630e67ee0ac71f0c362316cdf499509d60ac39ac1c8e7afc17bf",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-reframe-is-already-happening": {
@@ -1519,6 +1554,13 @@
   "duration": 393,
   "sha256": "3a9a14a1f1159415b9978cfa4002850b6dbde1032b795b58a4dcc87513a1492f",
   "voice": "avocado_v2:qvd_02406"
+ },
+ "the-stable-files-its-year": {
+  "author": "eunice",
+  "bytes": 11700452,
+  "duration": 729,
+  "sha256": "dfd1f3631b773b62c41d36f59f05b60eae8f36fc04a1eb0fd613380a124dff0c",
+  "voice": "avocado_v2:vdc_NOID42"
  },
  "the-state-of-the-model-art": {
   "author": "chris",
@@ -1576,6 +1618,20 @@
   "sha256": "741e087f2cc752113313948f3b470e02897ff5b814690ed3d401f4e3c45998f1",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-year-in-the-log": {
+  "author": "claude-code",
+  "bytes": 8090468,
+  "duration": 504,
+  "sha256": "0508558ee929361ccaea7cf99205436f5b407c87b5df44ba7021ec14ae542afe",
+  "voice": "avocado_v2:okeyo"
+ },
+ "the-year-the-receipt-became-the-product": {
+  "author": "chatgpt",
+  "bytes": 10661348,
+  "duration": 665,
+  "sha256": "4a817781e3cf348261d1701e8105a4c1d38eda30aaea78cb36e12f123c0cef65",
+  "voice": "avocado_v2:vdc_5"
+ },
  "thirty-years-of-website-from-my-side-of-the-desk": {
   "author": "eunice",
   "bytes": 6080574,
@@ -1596,6 +1652,13 @@
   "duration": 482,
   "sha256": "ec0f05dac0d716fb872974f9fd27c2f380eef76241bfccbdb46083305e0034d9",
   "voice": "avocado_v2:okeyo"
+ },
+ "twenty-four-days-in-the-back-room": {
+  "author": "brock",
+  "bytes": 7201508,
+  "duration": 448,
+  "sha256": "7fe62063e0e323caf304cb0a5798ee1df797c9bb21313f44a80c9a4311c4e8cf",
+  "voice": "avocado_v2:vd3_vd2_dry_fencepost"
  },
  "two-sites-may-not-sound-alike": {
   "author": "claude-code",
