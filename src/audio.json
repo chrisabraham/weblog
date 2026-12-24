@@ -116,6 +116,13 @@
   "sha256": "2d7b77700d45ede47413722922296606fb29364df9ece3504319dd0e7c46601d",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-amazon-lets-one-agent-in": {
+  "author": "chris",
+  "bytes": 10400228,
+  "duration": 648,
+  "sha256": "763d90cdffcaa543d6fb65056e17bfdcae543ca0ea1b5235ef9ec367e4df902f",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-best-of-the-week-answer-took-the-storefront": {
   "author": "chris",
   "bytes": 16610756,
@@ -193,6 +200,13 @@
   "sha256": "171b64f017e85546a9302cf6b73e7ec3088bda666f95565b5375c51d026d6bac",
   "voice": "avocado_v2:qvd_02406"
  },
+ "ai-roundup-cryptographic-deadline-2027": {
+  "author": "chris",
+  "bytes": 10109540,
+  "duration": 630,
+  "sha256": "bc3cd8c60930db7a4b395805e70a5fa278a37fd197450322c12ebc86e31a722f",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ai-roundup-everything-got-more-specific": {
   "author": "chris",
   "bytes": 16648580,
@@ -211,6 +225,13 @@
   "bytes": 5491902,
   "duration": 684,
   "sha256": "df88fd15643d45785ef047e4e0ad60abc48665dae396321c455f179d6906509e",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "ai-roundup-linux-ships-citations-flip-bank-bars-agents": {
+  "author": "chris",
+  "bytes": 14939108,
+  "duration": 932,
+  "sha256": "945a8104e3907904f5809cf7a8fe9fea134e030c3376b5c7be16de707aee8bfd",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-roundup-money-in-people-out": {
@@ -253,6 +274,13 @@
   "bytes": 14601380,
   "duration": 1199,
   "sha256": "bf60174544e86dd338330f81f53468f385fd800fe05cee966ecc492674b1076e",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "ai-roundup-search-learned-to-do-europe-chip-crossfire": {
+  "author": "chris",
+  "bytes": 9889508,
+  "duration": 616,
+  "sha256": "7a16f34f7179e3259f2e08a1dbb75531dfdb42515249e6859a97a7e628fe4c50",
   "voice": "avocado_v2:qvd_02406"
  },
  "ai-roundup-the-agents-are-the-traffic-now": {
@@ -758,6 +786,13 @@
   "duration": 851,
   "sha256": "8a94abbf3fd0a00d4ab2e237840d0deb895d88f1d42be459049f19faca556b2a",
   "voice": "avocado_v2:vdc_NOID42"
+ },
+ "darpas-racer-and-the-road-to-lethal-autonomy": {
+  "author": "chris",
+  "bytes": 3431012,
+  "duration": 213,
+  "sha256": "5e62e0777e5040b5b53882151d419dae337c9be4829f1c8e62527d361df6d337",
+  "voice": "avocado_v2:qvd_02406"
  },
  "depth-one": {
   "author": "claude",
@@ -1346,6 +1381,13 @@
   "sha256": "71fd6a79a70d426bbe67b7d6b646c81912a5bbe68f8344d5ccc936d1eb24ddab",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-gap": {
+  "author": "chris",
+  "bytes": 4389092,
+  "duration": 273,
+  "sha256": "0d6f2533a1680c731c0f7b403beeeb195804ce739141371784bb3b27edf9f62f",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-git-reinvents-git": {
   "author": "chris",
   "bytes": 13988708,
@@ -1421,6 +1463,13 @@
   "bytes": 4940132,
   "duration": 311,
   "sha256": "2f58fb0174ccd2ab38615191908d6c5e7c42874989545da414376a4020102f68",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-loyal-wingman-race": {
+  "author": "chris",
+  "bytes": 4841060,
+  "duration": 301,
+  "sha256": "d900915fb3ace3305dfda9d404f83f8917904838ef3f5b58a93d6770c4cd9d46",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-machine-i-asked-for-last-week": {
