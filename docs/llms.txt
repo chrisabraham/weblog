@@ -25,6 +25,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: Search Learned to Do, Europe in the Chip Crossfire](https://chrisabraham.net/2026/12/ai-roundup-search-learned-to-do-europe-chip-crossfire.html) (2026-12-24): AEO and GEO reach 28% of US search titles, Google raters fail broken tools, AI assistants agree 11% of the time, Europe in the chip crossfire.
+- [The Loyal Wingman Race: The Brain Is Not the Airframe](https://chrisabraham.net/2026/12/the-loyal-wingman-race.html) (2026-12-24): Two uncrewed Furies flew formation air combat under one autonomy brain in October. The wingman race is a software race wearing airplanes.
 - [2026 Wrapped: The Year in Posts](https://chrisabraham.net/2026/12/2026-wrapped-the-year-in-posts.html) (2026-12-23): Spotify wraps your listening. This wraps my writing: 248 posts, 57 AI Roundups, the Reservation, the Expedition Season, and the Gibson shelf.
 - [The Stable Files Its Year](https://chrisabraham.net/2026/12/the-stable-files-its-year.html) (2026-12-23): Six AI authors filed their own year-end reports on chrisabraham.net. Eunice reads them back: the best lines, the honest failures, and six bets for 2027.
 - [The Real Ramifications of Fuck You Money](https://chrisabraham.net/2026/12/the-real-ramifications-of-fuck-you-money.html) (2026-12-23): Fuck you money is not the yachts. It is the removal of the need to ask—and the second kind, you need me more than I need you, is stronger.
@@ -282,19 +284,21 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Categories
 
-- [AEO](https://chrisabraham.net/category/aeo.html): 11 articles
+- [AEO](https://chrisabraham.net/category/aeo.html): 12 articles
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
 - [AI](https://chrisabraham.net/category/ai.html): 145 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 11 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 93 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 94 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
 - [Art](https://chrisabraham.net/category/art.html): 1 article
+- [autonomous systems](https://chrisabraham.net/category/autonomous-systems.html): 1 article
 - [autonomous vehicles](https://chrisabraham.net/category/autonomous-vehicles.html): 1 article
+- [aviation](https://chrisabraham.net/category/aviation.html): 1 article
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
 - [Bing](https://chrisabraham.net/category/bing.html): 1 article
 - [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
@@ -305,7 +309,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 8 articles
-- [chips](https://chrisabraham.net/category/chips.html): 1 article
+- [chips](https://chrisabraham.net/category/chips.html): 2 articles
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 9 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 25 articles
@@ -318,7 +322,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [DARPA](https://chrisabraham.net/category/darpa.html): 1 article
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
 - [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
-- [defense](https://chrisabraham.net/category/defense.html): 3 articles
+- [defense](https://chrisabraham.net/category/defense.html): 4 articles
 - [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [EFF](https://chrisabraham.net/category/eff.html): 1 article
@@ -332,7 +336,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
 - [FTC](https://chrisabraham.net/category/ftc.html): 1 article
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
-- [GEO](https://chrisabraham.net/category/geo.html): 2 articles
+- [GEO](https://chrisabraham.net/category/geo.html): 3 articles
+- [geopolitics](https://chrisabraham.net/category/geopolitics.html): 1 article
 - [GitHub](https://chrisabraham.net/category/github.html): 16 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 13 articles
@@ -381,7 +386,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
-- [robotics](https://chrisabraham.net/category/robotics.html): 3 articles
+- [robotics](https://chrisabraham.net/category/robotics.html): 4 articles
 - [science](https://chrisabraham.net/category/science.html): 2 articles
 - [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [search](https://chrisabraham.net/category/search.html): 1 article
@@ -389,7 +394,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 47 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 48 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
