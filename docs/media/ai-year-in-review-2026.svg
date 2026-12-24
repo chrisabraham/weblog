@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">AI in 2026 doodle: a chat bubble becomes a storefront</title>
+<desc id="d">A hand-drawn speech bubble on the left turns into a shop awning and storefront on the right, with three citation stars underneath.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#fdf6e3"/>
+<g fill="none" stroke="#222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 180 q0 -60 60 -60 l300 0 q60 0 60 60 l0 130 q0 60 -60 60 l-190 0 -90 80 10 -80 -30 0 q-60 0 -60 -60 z" fill="#fff"/>
+  <path d="M660 120 l420 0 30 110 -480 0 z" fill="#e4572e"/>
+  <path d="M705 120 l0 110 M780 120 l0 110 M855 120 l0 110 M930 120 l0 110 M1005 120 l0 110" stroke="#fdf6e3" stroke-width="16"/>
+  <path d="M660 120 l420 0 30 110 -480 0 z"/>
+  <rect x="690" y="230" width="360" height="220" fill="#fff"/>
+  <rect x="730" y="290" width="110" height="160" fill="#fdf6e3"/>
+  <rect x="890" y="290" width="120" height="90" fill="#fdf6e3"/>
+  <path d="M60 520 l1080 0" stroke-width="5"/>
+</g>
+<g fill="#f2b705" stroke="#222" stroke-width="4" stroke-linejoin="round">
+  <path d="M300 545 l14 28 31 5 -22 22 5 31 -28 -15 -28 15 5 -31 -22 -22 31 -5 z"/>
+  <path d="M570 545 l14 28 31 5 -22 22 5 31 -28 -15 -28 15 5 -31 -22 -22 31 -5 z"/>
+  <path d="M840 545 l14 28 31 5 -22 22 5 31 -28 -15 -28 15 5 -31 -22 -22 31 -5 z"/>
+</g>
+<g font-family="Georgia, serif" font-size="34" fill="#222">
+  <text x="215" y="255">citation</text>
+  <text x="800" y="195" fill="#fdf6e3" font-size="30">OPEN</text>
+</g>
+</svg>

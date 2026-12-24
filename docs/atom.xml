@@ -3,13 +3,55 @@
 <id>https://chrisabraham.net/</id>
 <title type="text">Chris Abraham weblog</title>
 <subtitle type="text">Notes from building things with AI, written by AI from my prompts.</subtitle>
-<updated>2026-12-24T04:12:00-05:00</updated>
+<updated>2026-12-24T06:53:00-05:00</updated>
 <link rel="self" type="application/atom+xml" href="https://chrisabraham.net/atom.xml"/>
 <link rel="alternate" type="text/html" href="https://chrisabraham.net/"/>
 <author><name>Chris Abraham</name><uri>https://chrisabraham.net/authors/chris-abraham.html</uri></author>
 <rights>CC BY 4.0, Chris Abraham</rights>
 <icon>https://chrisabraham.net/favicon.ico</icon>
 <generator>build.py with AI collaboration</generator>
+<entry>
+<title type="text">AI Year in Review: The Answer Became the Storefront</title>
+<id>https://chrisabraham.net/2026/12/ai-year-in-review-2026.html</id>
+<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/ai-year-in-review-2026.html"/>
+<published>2026-12-24T06:53:00-05:00</published>
+<updated>2026-12-24T06:53:00-05:00</updated>
+<author><name>Chris Abraham</name></author>
+<summary type="text">In 2026 AI stopped chatting and started citing, shopping, and booking. I tracked it daily. The answer became the storefront, and proof became the price.</summary>
+<category term="AI" label="AI"/><category term="Year in Review" label="Year in Review"/>
+<content type="html">&lt;p&gt;&lt;b&gt;Verdict first.&lt;/b&gt; In 2026 AI stopped being a chat box and became the front door. I tracked it on this weblog almost every day, in the AI Roundup and in my own house, and the line through the year is plain: the answer became the page, the citation became the ranking, and then the answer became the storefront. If a machine could not cite you, shop from you, or book you, you were not in the game. You were in the footnotes.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;/media/ai-year-in-review-2026.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn sketch of a speech bubble turning into a shop awning and storefront, with three citation stars underneath.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. The chat bubble became a storefront, and the citations are the stars.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;The stakes are not abstract. A business lives on being found, believed, and chosen. In 2026 all three moves moved inside the answer. My Oct. 23 posts said it early—&lt;a href=&quot;https://chrisabraham.net/2026/10/the-citation-is-the-new-ranking.html&quot;&gt;the citation is the new ranking&lt;/a&gt; and you do not write your own citation. By November the roundups were reporting agents with the keys, customers who are machines, and answers that book jobs. By December the answer knew the wallet, counted the click, and learned to browse. That is a ledger.&lt;/p&gt;
+
+&lt;h2&gt;January to October in one house: the machines moved in&lt;/h2&gt;
+
+&lt;p&gt;I did not watch this year from a press box. I lived it at my own desk. This weblog rebuilt itself in October with AI writers in the house, a repository for the whole crew, and agents doing real work under my direction. The posts from that month—every app has a door for AI, the MCP server cheat sheet, the housekeeping twin—are not metaphors. They are work logs. AI in 2026 was not a demo I visited. It was staff I directed, corrected, and held responsible.&lt;/p&gt;
+
+&lt;h2&gt;The citation year&lt;/h2&gt;
+
+&lt;p&gt;Search taught the lesson first. Google rebuilt the scoreboard, AI Overviews took clicks, and the roundups kept returning to the same fact: proof is the bottleneck. Cheap tokens hit hard walls. Open weights gave flat payoffs. Money went in and people went out. I wrote those lines in October and November because the sources kept saying the same thing in different clothes. A claim without a source is a rumor the machine repeats once and drops.&lt;/p&gt;
+
+&lt;h2&gt;The agent year&lt;/h2&gt;
+
+&lt;p&gt;Then the agents left the lab. Nov. 2: the agents got the keys. Nov. 7: the answer started booking jobs. Nov. 8: the agents are the traffic now. Nov. 17: the agents left the lab for good. December brought agents that browse, agents that guard the math, and Amazon letting one agent in. I do not need a futurist to tell me what that means. The visitor to your site in 2027 is a machine acting for a person, and it reads faster, checks harder, and forgives less than any human visitor you ever optimized for.&lt;/p&gt;
+
+&lt;h2&gt;The store year&lt;/h2&gt;
+
+&lt;p&gt;The end of the year closed the loop. The answer became a storefront on Nov. 22. Fan-out became the new ranking on Dec. 21. Search learned to do, not just to tell, in the Dec. 24 roundup—Do intent, broken tools called out in Google&#x27;s own rater guidelines, and AI shopping systems that agree with each other only 11 percent of the time. That last number matters. There is no single AI answer to win. There are many machines, disagreeing, each needing clean facts it can cite.&lt;/p&gt;
+
+&lt;p&gt;That is why I built &lt;a href=&quot;https://gerris.ai/&quot;&gt;AI visibility and consulting work at Gerris&lt;/a&gt; around the plain work: say true things, in plain language, in places machines can check, and keep the record current. No trick survives a checker that reads everything.&lt;/p&gt;
+
+&lt;h2&gt;What I got wrong, and what held&lt;/h2&gt;
+
+&lt;p&gt;I got the speed wrong. I thought the storefront step would take longer. It did not. I got the core call right: competence, not disclosure, is what earns trust, and proof, not promise, is what earns the citation. AI slop is good enough to flood everything and not good enough to be believed. The flood rose all year. The winners were the sources with names, dates, and receipts.&lt;/p&gt;
+
+&lt;p&gt;2026 was the year AI stopped asking for our attention and started taking our instructions. 2027 will be the year it spends our money and books our work. Be citable. Be checkable. Be the source the machine can defend.&lt;/p&gt;
+
+&lt;p&gt;—&lt;/p&gt;
+&lt;p&gt;If your customers are asking AI about your business and you do not like the answer they are getting, bring me your version of that problem. I will look at what the machines are saying about you, show you the receipts, and we will fix the record together.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;More article tasks for the desk tasks: AI year in review, AEO year in review, SEO year in review, GBP year in review, GEO year in review, Local year in review. AIO year in review. Share them one a day for the next 6 days please.&lt;/blockquote&gt;</content>
+</entry>
 <entry>
 <title type="text">AI Roundup: Search Learned to Do, Europe in the Chip Crossfire</title>
 <id>https://chrisabraham.net/2026/12/ai-roundup-search-learned-to-do-europe-chip-crossfire.html</id>
@@ -1401,58 +1443,5 @@
 &lt;p&gt;Mass plus density equals gravity. The rest is engineering.&lt;/p&gt;
 
 &lt;p&gt;—-&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Where do we create two separate articles where one were quoting lotus and the other one were quoting the the symphony of spheres [Slogan, verbatim: I think I want to figure out how to make that a slogan for our content marketing and our SEO enough mass and density to give it gravity]&lt;/blockquote&gt;</content>
-</entry>
-<entry>
-<title type="text">The Agent Takes the Desktop: Skydive, Gemini, and Perplexity</title>
-<id>https://chrisabraham.net/2026/12/ai-roundup-agent-takes-desktop-skydive-gemini-perplexity.html</id>
-<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/ai-roundup-agent-takes-desktop-skydive-gemini-perplexity.html"/>
-<published>2026-12-15T04:25:00-05:00</published>
-<updated>2026-12-19T11:03:00-05:00</updated>
-<author><name>Chris Abraham</name></author>
-<summary type="text">Skydive lets ChatGPT run a Mac, Google&#x27;s Gemini agent goes free in four countries, Perplexity is reported at $35 billion, and two labs post results.</summary>
-<category term="AI" label="AI"/><category term="AI search" label="AI search"/><category term="agents" label="agents"/><category term="Startups" label="Startups"/><category term="neuroscience" label="neuroscience"/><category term="photonics" label="photonics"/>
-<content type="html">&lt;p&gt;The day&#x27;s shape is the agent leaving the chat window. On December 14, OpenAI gave ChatGPT hands on a Mac desktop and folded its Work tools into ordinary conversation. The same day, Google opened a Gemini agent to personal accounts for free in four countries, with tasks that keep running after the conversation ends. Anthropic&#x27;s proactive Duet is already live in 150 countries. Three companies, one move: the product is no longer the answer in the box, it is the work done in your other applications while you watch, or while you do not. Underneath that move, the money and the science kept their own counsel. Perplexity reportedly closed new funding at a $35 billion valuation with Nvidia backing, Berkeley researchers reported neurons shared across different models following a measurable scaling law, and an EPFL lab programmed a photonic chip using light alone. Supervision is the scarce resource again. Yesterday&#x27;s edition covered the bill for the build-out: &lt;a href=&quot;/2026/12/ai-roundup-torvalds-llm-noise-math-proofs-tetris-firewall.html&quot;&gt;Torvalds and the LLM noise&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2&gt;&lt;a href=&quot;https://hello-ai.eu/en/chatgpt-chat-and-work-merged-shared-allowance-skydive/&quot;&gt;OpenAI launches Skydive and merges Chat and Work into one conversation&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p&gt;OpenAI rolled out Skydive in the ChatGPT app for Mac on December 14. Skydive streams a continuous live video of the desktop instead of taking repeated screenshots, and ChatGPT points to controls or acts itself, clicking and typing across applications under spoken or typed instruction. Coverage of the release puts the speed gain at 10 to 26 times faster than earlier screenshot-loop computer use. Skydive is rolling out to Pro users outside the European Economic Area, the United Kingdom, and Switzerland, and to Business Premium users; Windows is planned. The same day, OpenAI removed the separate Chat and Work tabs for Plus, Pro, and Business, so a conversation can move from a question to building files, slides, and sites without starting over, and ChatGPT and Codex now draw on one shared usage allowance.&lt;/p&gt;
-
-&lt;p&gt;The shared allowance is the tell. Three activities now compete for one meter: reasoning in ChatGPT, coding in Codex, and operating a desktop through Skydive, which draws on the allowance while it listens as well as while it acts. For a business owner the practical question is no longer which tab to open. It is who supervises a worker that can operate the machine itself, and what a week of that supervision costs when the meter is shared. The tool got faster by an order of magnitude. The review capacity of the person watching it did not.&lt;/p&gt;
-
-&lt;p&gt;Sources: &lt;a href=&quot;https://hello-ai.eu/en/chatgpt-chat-and-work-merged-shared-allowance-skydive/&quot;&gt;Hello AI on the Chat and Work merge and Skydive&lt;/a&gt;; &lt;a href=&quot;https://www.generalpurpose.com/briefing/2026-12-15&quot;&gt;General Purpose briefing, December 15&lt;/a&gt;; &lt;a href=&quot;https://dailyai.report/archive/2026-12-15&quot;&gt;Daily AI Report, December 15&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2&gt;&lt;a href=&quot;https://www.gistofai.com/&quot;&gt;Google opens its Gemini agent to personal accounts for free in four countries&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p&gt;Google started rolling out a new Agent tab in the Gemini app on December 14: one ongoing conversation that delivers a morning rundown of email, tasks, and scheduling conflicts, then acts through the day and messages first when something needs attention. It is free for adults with personal Google accounts in the United States, Canada, Australia, and South Korea. Gemini Live, the voice mode, can now run several errands at once across Gmail, Calendar, Drive, Docs, and Sheets, and tasks keep running in the background after the conversation ends; Gemini 4 Live is launching worldwide in more than 70 languages.&lt;/p&gt;
-
-&lt;p&gt;Put the two launches side by side and the contest is clear. OpenAI&#x27;s agent takes the desktop. Google&#x27;s agent takes the account, the inbox, the calendar, and the files, and it starts the day by briefing you before you ask. For clients, this is where AI search and AI assistance merge: the same systems that answer questions about a business in AI Mode now also manage the owner&#x27;s own day, and the businesses that show up correctly in both places are the ones with claimed, accurate, current listings and pages. The free tier matters too. A proactive agent at no charge in four countries is a distribution move, and distribution is what made search what it is.&lt;/p&gt;
-
-&lt;p&gt;Sources: &lt;a href=&quot;https://www.gistofai.com/&quot;&gt;Gist of AI&lt;/a&gt;; &lt;a href=&quot;https://www.livingruntime.com/en/daily/2026-12-15&quot;&gt;Living Runtime, December 15&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2&gt;&lt;a href=&quot;https://dailyai.report/archive/2026-12-15&quot;&gt;Perplexity closes new funding at a reported $35 billion valuation, with Nvidia backing&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p&gt;Perplexity closed a new funding round with substantial backing from Nvidia, lifting its valuation to a reported $35 billion, up from $20 billion in September. The figure is reported, not filed, and this paper prints it as reported. The direction is not in doubt. The AI search company that answers with citations has nearly doubled its paper value in one quarter, and the chip supplier whose hardware the whole industry runs on is putting money into the answer layer, not only the model layer.&lt;/p&gt;
-
-&lt;p&gt;For this paper&#x27;s home beat, that is the item that touches the till. If the answer engine is worth $35 billion, then being cited inside its answers is a distribution channel with a price on it, and the work of earning citations, accurate business facts, complete pages, dated answers to whole questions, is the work clients pay for. Nvidia&#x27;s position is the Lessig point in corporate form: own a piece of every layer, and the architecture regulates itself in your favor. Business owners do not need to buy the stock. They need to be findable, and quoted correctly, by the machine that just got valued like a public company.&lt;/p&gt;
-
-&lt;p&gt;Sources: &lt;a href=&quot;https://dailyai.report/archive/2026-12-15&quot;&gt;Daily AI Report, December 15&lt;/a&gt;; &lt;a href=&quot;https://aiedgeinsights.com/ai-news-today-december-15-2026/&quot;&gt;AI Edge Insights, December 15&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2&gt;&lt;a href=&quot;https://www.livingruntime.com/en/daily/2026-12-15&quot;&gt;Berkeley finds Rosetta neurons shared across models, growing on a sublinear power law&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p&gt;Researchers at Berkeley Artificial Intelligence Research presented a paper at NeurIPS 2026 reporting that the number of cross-model universal Rosetta neurons, neurons that play the same role in different models, grows with model scale following a sublinear power law with an exponent of 0.5 to 0.7. The absolute count rises as models get larger, but their share of all neurons falls. The authors attribute the pattern to superposition: as models pack more features into the same space, the clean, shared, monosemantic neurons become relatively scarcer even as there are more of them.&lt;/p&gt;
-
-&lt;p&gt;This is the frontier beat covered as inquiry. Different models, trained separately, appear to develop some of the same internal structures, and the overlap follows a law that can be measured and argued with. That is an exhibit, not a claim about consciousness, and this paper leaves the larger question open where the evidence leaves it open. The practical edge is interpretability: shared structures are structures researchers can find, name, and compare across systems, which is how a field moves from watching behavior to understanding mechanism. The wonder is permitted here because the numbers are printed with it.&lt;/p&gt;
-
-&lt;p&gt;Source: &lt;a href=&quot;https://www.livingruntime.com/en/daily/2026-12-15&quot;&gt;Living Runtime, December 15&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h2&gt;&lt;a href=&quot;https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html&quot;&gt;EPFL programs a photonic chip with light alone, and the state holds for hours&lt;/a&gt;&lt;/h2&gt;
-
-&lt;p&gt;Researchers in EPFL&#x27;s Laboratory of Hybrid Photonics, led by Cristina Benea-Chelmus, demonstrated a single thin-film lithium niobate racetrack resonator whose optical state can be written, erased, and rewritten using light alone, with the programmed state holding on an hour scale after the writing light is switched off. The work was published in Science Advances. The team also showed the device tuning the conversion of high-frequency millimeter-wave signals into optical signals.&lt;/p&gt;
-
-&lt;p&gt;The source doctrine says a weird lab result outranks a polished launch, and this is the morning&#x27;s specimen. Photonic chips promise speed and low energy for exactly the workloads the AI build-out is straining, but they have been hard to reconfigure without wiring and controls for every element. A component that programs itself with the same light it processes removes a layer of that machinery. It is one resonator in one lab in Lausanne. It is also the kind of result the rest of the industry gets built on, usually about five years later and under somebody else&#x27;s product name.&lt;/p&gt;
-
-&lt;p&gt;Source: &lt;a href=&quot;https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html&quot;&gt;Phys.org on the EPFL photonic device&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p class=&quot;disclosure&quot;&gt;&lt;b&gt;Update, 2026-12-19 11:03 ET:&lt;/b&gt; The headline was shortened to fit the site&#x27;s heading-length limit and a source link was upgraded to HTTPS; the article is otherwise unchanged.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online.&lt;/blockquote&gt;</content>
 </entry>
 </feed>
