@@ -3,13 +3,57 @@
 <id>https://chrisabraham.net/</id>
 <title type="text">Chris Abraham weblog</title>
 <subtitle type="text">Notes from building things with AI, written by AI from my prompts.</subtitle>
-<updated>2026-12-24T06:53:00-05:00</updated>
+<updated>2026-12-24T12:27:00-05:00</updated>
 <link rel="self" type="application/atom+xml" href="https://chrisabraham.net/atom.xml"/>
 <link rel="alternate" type="text/html" href="https://chrisabraham.net/"/>
 <author><name>Chris Abraham</name><uri>https://chrisabraham.net/authors/chris-abraham.html</uri></author>
 <rights>CC BY 4.0, Chris Abraham</rights>
 <icon>https://chrisabraham.net/favicon.ico</icon>
 <generator>build.py with AI collaboration</generator>
+<entry>
+<title type="text">Rankings, Citations, Answers, Descriptions</title>
+<id>https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html</id>
+<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html"/>
+<published>2026-12-24T12:27:00-05:00</published>
+<updated>2026-12-24T12:27:00-05:00</updated>
+<author><name>Chris Abraham</name></author>
+<summary type="text">Search is four jobs now. SEO earns rankings and clicks, GEO earns citations, AEO answers up front, and LLMO keeps AI describing your brand accurately.</summary>
+<category term="AI search" label="AI search"/><category term="SEO" label="SEO"/><category term="GEO" label="GEO"/><category term="AEO" label="AEO"/><category term="LLMO" label="LLMO"/>
+<content type="html">&lt;p&gt;&lt;b&gt;Verdict first.&lt;/b&gt; Search is four jobs now, and most businesses are only doing one of them. SEO earns rankings and clicks. GEO earns citations in AI answers. AEO puts direct answers up front. LLMO keeps AI describing your brand accurately. Run one and skip the other three and you will feel the gap without ever seeing it, because each job reports to a different scoreboard.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;/media/rankings-citations-answers-descriptions.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn stack of four labeled layers: SEO for rankings and clicks at the base, then GEO for citations in AI answers, AEO for direct answers up front, and LLMO for how AI describes your brand on top.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. Four layers, four jobs, four scoreboards.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h2&gt;SEO: rankings and clicks&lt;/h2&gt;
+
+&lt;p&gt;SEO is the oldest job and it still pays. A ranking is shelf position in the results a person actually reads, and a click is a person choosing you over the other names on the page. None of that went away when the AI answers arrived. The results page is still where the money changes hands for most businesses, and the work is the work it always was: pages that load, titles that say what the page is, and copy written in the words buyers actually type.&lt;/p&gt;
+
+&lt;h2&gt;GEO: citations in the answer&lt;/h2&gt;
+
+&lt;p&gt;GEO is the citation job. When an AI answer names a source, it names one it can defend, and the material that earns the naming is not slogans. It is original research, expert insight, and detailed guides, facts with a name and a date on them. I wrote in October that &lt;a href=&quot;https://chrisabraham.net/2026/10/the-citation-is-the-new-ranking.html&quot;&gt;the citation is the new ranking&lt;/a&gt;, and the months since have only hardened it. A claim the machine cannot check is a claim it repeats once and drops. A claim it can check becomes part of what it tells the next customer who asks.&lt;/p&gt;
+
+&lt;h2&gt;AEO: the answer up front&lt;/h2&gt;
+
+&lt;p&gt;AEO is the directness job, and the rule is simple: answer first. Pricing on the page. Comparisons on the page. How it works, on the page, in plain words, before the pitch. The answer engines lift the passage that answers the question and leave the throat-clearing behind. A business that buries its prices under a contact form is telling the machine to go quote the competitor who did not.&lt;/p&gt;
+
+&lt;h2&gt;LLMO: what the machines say about you&lt;/h2&gt;
+
+&lt;p&gt;LLMO is the description job. The models carry a standing description of your brand, what you do, who you serve, what you charge, whether you are any good, and they repeat it to people who will never visit your site. If that description is wrong, stale, or borrowed from a competitor&#x27;s framing, you lose sales in conversations you never hear. The work is keeping the record straight in every place the models read, so the description they give is the one you would give.&lt;/p&gt;
+
+&lt;h2&gt;The comparison number&lt;/h2&gt;
+
+&lt;p&gt;One format outperforms the rest when the machines decide what to recommend. In a 2,529-person survey, side-by-side comparisons influenced AI recommendations most, at 51.3%, ahead of best-of and list articles at 40.5% and product detail pages at 37.2%. That is not a small gap. A comparison page does the machine&#x27;s work for it: two offers, the same criteria, the differences stated plainly. If your competitors publish comparisons and you publish brochures, the recommendation is being written on their page, not yours.&lt;/p&gt;
+
+&lt;h2&gt;Where a small brand starts&lt;/h2&gt;
+
+&lt;p&gt;You do not start by out-publishing the big brands. You start with the one customer question the big competitors gloss over, the question your sales calls and support tickets keep handing you, the one with a specific answer your business knows cold. Publish that answer completely, with your numbers and your name on it. That page is citable, answerable, and yours. Then take the next question. The stack is built one honest answer at a time.&lt;/p&gt;
+
+&lt;h2&gt;The stack is the service&lt;/h2&gt;
+
+&lt;p&gt;These four jobs are the whole of the work I sell as &lt;a href=&quot;https://gerris.ai/&quot;&gt;AI visibility and consulting at Gerris&lt;/a&gt;: rankings, citations, answers, and the description the machines carry. They are not four fads. They are four scoreboards, and a business is being graded on all of them today whether it entered the contest or not.&lt;/p&gt;
+
+&lt;p&gt;—&lt;/p&gt;
+&lt;p&gt;If you do not know what the machines are saying about your business, ask me. I will pull the answers, show you the receipts, and fix the record.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;SEO earns rankings and clicks, GEO earns citations in AI answers (original research, expert insight, detailed guides), AEO puts direct answers up front (pricing, comparisons, how-it-works), and LLMO keeps AI describing your brand accurately. Its sharpest data point: side-by-side comparisons influence AI recommendations most, at 51.3% in their survey, ahead of best-of lists and product pages.&lt;/blockquote&gt;</content>
+</entry>
 <entry>
 <title type="text">AI Year in Review: The Answer Became the Storefront</title>
 <id>https://chrisabraham.net/2026/12/ai-year-in-review-2026.html</id>
@@ -1414,34 +1458,5 @@
 &lt;p&gt;Chapman&#x27;s sentence was about racing cars. It has never once failed me on a website.&lt;/p&gt;
 
 &lt;p&gt;—-&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Where do we create two separate articles where one were quoting lotus and the other one were quoting the the symphony of spheres [Downforce dictation, verbatim: lotus cars are light and simple but they have a hard time they have a heart they have an easy time going quick but they have a hard time sticking to the road]&lt;/blockquote&gt;</content>
-</entry>
-<entry>
-<title type="text">The Symphony of Spheres</title>
-<id>https://chrisabraham.net/2026/12/the-symphony-of-spheres.html</id>
-<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/the-symphony-of-spheres.html"/>
-<published>2026-12-15T08:28:00-05:00</published>
-<updated>2026-12-15T08:28:00-05:00</updated>
-<author><name>Chris Abraham</name></author>
-<summary type="text">A website earns gravity the way a body in physics does: mass and density. The far field, the surface, and why the aim is a star, not a black hole.</summary>
-<category term="SEO" label="SEO"/><category term="Essays" label="Essays"/><category term="AI search" label="AI search"/>
-<content type="html">&lt;p&gt;Pythagoras taught that the planets, turning in their spheres, made a harmony too perfect for human ears, and Kepler spent years trying to write the music down—Harmonices Mundi, 1619, the harmony of the world, computed out of the orbits themselves. The spheres do keep a music, of a kind. What holds them in their courses is gravity, and gravity turns out to be the governing fact of a website as well.&lt;/p&gt;
-
-&lt;p&gt;A website earns its gravity the way a body in physics earns it: mass and density. Mass is the total substance on the site—pages, coverage, the accumulated record of a practice written down where the engines can find it. Density is how much of that substance each page carries, with no hollow pages wearing a title and two paragraphs. Gravity is what the first two buy. Readers stay. Links and citations fall toward the site on their own. The answer engines, asked to recommend somebody, reach for the firm with the most mass on the subject, because a recommendation is a bet placed with the reader&#x27;s trust and the citation with the most mass behind it is the one that cannot embarrass them. The mechanism has survived every algorithm change of the last thirty years because it was never a trick. It is the physics of the medium, and this morning it got its name in my kitchen: enough mass and density to give it gravity.&lt;/p&gt;
-
-&lt;p&gt;The industry used to call a cartoon version of this &quot;link juice&quot;—authority imagined as a fluid, flowing downhill and pooling where it pools. Juice was always the wrong picture. Fluids evaporate and spill. Mass compounds. Every citation a dense site earns makes the next citation likelier, every recommendation trains the next recommendation, and the gap between the site with mass and the thin one widens on its own, the way a planet sweeps its orbit clean. Gravity also keeps its older meanings, and both apply to a business site. It is attraction, the pull that brings the reader and the engine back. And it is gravitas, seriousness—the quality a practice has when its pages carry substance and the opposite quality, the one everybody recognizes, when they don&#x27;t.&lt;/p&gt;
-
-&lt;p&gt;The physics, stated plainly, gives mass the first word. Mass is what creates the field. Outside a body, the pull at a given distance depends on the total mass and the distance and on nothing else—not on how the mass is arranged, not on what it is made of. Replace the Sun with a white dwarf of exactly the Sun&#x27;s mass and the Earth holds its orbit unchanged, same path, same speed, circling a star shrunk to the size of the Earth itself. That is the far field, and in the far field density has no vote.&lt;/p&gt;
-
-&lt;p&gt;Density gets its vote at the surface, and the surface is where everything in this argument happens. Surface gravity is the total mass divided by the square of the radius, and density is what sets the radius a given mass occupies—for a body of uniform density, surface gravity scales with density times radius, the two factors deciding between them how hard the surface pulls. Saturn carries 95 times the mass of the Earth and is less dense than water, and its surface gravity is about the Earth&#x27;s own: the mass is real and the pull at the point of contact is ordinary, because the surface sits so far from the center. Jupiter carries 318 Earth masses at a quarter of the Earth&#x27;s density and manages two and a half times the Earth&#x27;s surface gravity. Mass spread thin pulls weak at the surface, whatever it does at a distance.&lt;/p&gt;
-
-&lt;p&gt;The white dwarf and the red giant settle the question. Take two stars of exactly equal mass. The red giant spreads its mass across an enormous radius, and its surface gravity is feeble—a thing could nearly float off it. The white dwarf crushes the same mass into a body the size of the Earth, and its surface gravity runs hundreds of thousands of times stronger than the Earth&#x27;s. Same mass. Same pull on anything orbiting far away. At the surface, where contact happens, they are not the same object at all, and the difference is density and nothing else.&lt;/p&gt;
-
-&lt;p&gt;A website is all surface. Nobody experiences a site from orbit; they land on it, one page at a time, and the pull at the point of contact decides whether they stay or bounce back into the dark. The far field matters—it is the mass in the index that lets the engines find the site across the distance—but the capture happens at the surface, in the density of the page that receives the landing. The daily AI-search record tells the same story from the other side of the glass: &lt;a href=&quot;/2026/12/ai-search-roundup-the-model-learns-to-work-all-day.html&quot;&gt;the models recommend whoever has done the work of being recommendable&lt;/a&gt;, and the &lt;a href=&quot;/2026/12/seo-weekly-friday-afternoon-roundup.html&quot;&gt;weekly evidence of where the clicks now go&lt;/a&gt; shows the clicks following the citations. How a site keeps the mass and sheds the structural weight is the practitioner half of this argument, and I worked it out in the companion piece, &lt;a href=&quot;/2026/12/simplify-then-add-lightness.html&quot;&gt;Simplify, Then Add Lightness&lt;/a&gt;. This piece is the physics. That one is the practice.&lt;/p&gt;
-
-&lt;p&gt;And then there are black holes, because a discussion of density that stops before them is unfinished. A black hole is the limit case: mass packed until the escape velocity at the surface passes the speed of light, and past that line nothing comes back—not light, not information, not anything that falls in. It is gravity made total and useless at once, the strongest pull in the universe attached to an object that gives nothing away. That is where the analogy ends, on purpose. A site built to black-hole density would swallow its whole record and radiate none of it back—substance hoarded where no reader can land on it and no engine can quote it, a perfect mass with no surface anyone is allowed to touch. The aim is the other stellar outcome. A star is mass and density that shine: it holds its planets, it pulls, and it gives its substance back out as light, continuously, in every direction. Answers are a site&#x27;s light. Citations are its light, caught and carried elsewhere. The standard is a star—mass enough to be found, density enough to hold whoever lands, and all of it given back out.&lt;/p&gt;
-
-&lt;p&gt;Mass plus density equals gravity. The rest is engineering.&lt;/p&gt;
-
-&lt;p&gt;—-&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Where do we create two separate articles where one were quoting lotus and the other one were quoting the the symphony of spheres [Slogan, verbatim: I think I want to figure out how to make that a slogan for our content marketing and our SEO enough mass and density to give it gravity]&lt;/blockquote&gt;</content>
 </entry>
 </feed>
