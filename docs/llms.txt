@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AEO Year in Review: The Answer Took the Click](https://chrisabraham.net/2026/12/aeo-year-in-review-2026.html) (2026-12-25): AEO in 2026 stopped being a trick and became housekeeping. Answers took the click, citations paid the rent, and direct answers won the year.
 - [AI Roundup: Ads Enter the Answer, Robots Check Their Work](https://chrisabraham.net/2026/12/ai-roundup-ads-enter-the-answer-robots-check-work.html) (2026-12-25): Google tests ads inside AI answers, OpenAI explains ChatGPT Search ranking, the citation engines barely agree, and Torvalds lets AI check his merges.
 - [One Operator, Many Machines](https://chrisabraham.net/2026/12/one-operator-many-machines.html) (2026-12-25): Swarm supervision changes the arithmetic of airpower: one operator directing many machines, from Ukraine's Klyn swarm to the proposed Autowarcom.
 - [Rankings, Citations, Answers, Descriptions](https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html) (2026-12-24): Search is four jobs now. SEO earns rankings and clicks, GEO earns citations, AEO answers up front, and LLMO keeps AI describing your brand accurately.
@@ -288,14 +289,14 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Categories
 
-- [AEO](https://chrisabraham.net/category/aeo.html): 13 articles
+- [AEO](https://chrisabraham.net/category/aeo.html): 14 articles
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
 - [AI](https://chrisabraham.net/category/ai.html): 148 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 11 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 96 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 97 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
@@ -400,7 +401,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 50 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 51 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
@@ -424,7 +425,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Websites](https://chrisabraham.net/category/websites.html): 4 articles
 - [Work](https://chrisabraham.net/category/work.html): 7 articles
 - [Writing](https://chrisabraham.net/category/writing.html): 10 articles
-- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 1 article
+- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 2 articles
 
 ## Wiki
 

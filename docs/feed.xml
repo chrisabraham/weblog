@@ -7,7 +7,7 @@
 <description>Chris Abraham's weblog on AI search, SEO, answer engines, and building with AI, written by AI from his prompts and read aloud by AI voices. Every post as audio, newest first.</description>
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
-<lastBuildDate>Fri, 25 Dec 2026 04:14:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:35:00 -0500</lastBuildDate>
 <generator>build.py, written with AI</generator>
 <itunes:author>Chris Abraham</itunes:author>
 <itunes:owner><itunes:name>Chris Abraham</itunes:name><itunes:email>cabraham@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,54 @@
 <itunes:type>episodic</itunes:type>
 <podcast:medium>blog</podcast:medium>
 <podcast:guid>64c3b73c-84ec-42d0-9d94-85f06029c292</podcast:guid>
+<item>
+<title>AEO Year in Review: The Answer Took the Click</title>
+<link>https://chrisabraham.net/2026/12/aeo-year-in-review-2026.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/aeo-year-in-review-2026.html</guid>
+<pubDate>Fri, 25 Dec 2026 05:35:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>AEO in 2026 stopped being a trick and became housekeeping. Answers took the click, citations paid the rent, and direct answers won the year.</description>
+<category>AEO</category><category>AI search</category><category>SEO</category><category>Year in Review</category>
+<content:encoded><![CDATA[<p><b>Verdict first.</b> Answer engine optimization had its year in 2026, and the year stripped it down to the studs. AEO is not a trick, a file, or a markup spell. It is the work of putting a direct answer on the page, in the words the buyer asks, on a site the engines already trust, so the answer they generate cites you instead of your competitor. I tracked that work on this weblog all year, post by post, and the record is consistent from October to December: the answer took the click, the citation became the payment, and the businesses that stated their facts plainly got quoted. The ones that hid their facts got summarized by somebody else.</p>
+
+<figure><img src="https://chrisabraham.net/media/aeo-year-in-review-2026.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn question at the top feeds one large answer box, and three citation cards stand underneath it, each with a check mark."><figcaption>Illustration by Muse Wonder for Chris Abraham. One question, one answer, and the sources that get cited underneath it.</figcaption></figure>
+
+<p>The stakes are a business owner&#8217;s stakes. A customer asks Google, ChatGPT, Claude, or Perplexity a buying question. The machine answers it in one paragraph and moves on. If your price, your service, and your name are not in that paragraph, you did not lose a ranking. You lost the sale before your site ever loaded. My own definition on this site has not moved all year: <a href="https://chrisabraham.net/wiki/answer-engine-optimization.html">answer engine optimization</a> is making information understandable and citable by the systems that produce answers, and it shares one foundation with plain SEO&#8212;a crawlable site, indexable pages, and statements a reader can verify.</p>
+
+<h2>October: the citation became the ranking</h2>
+
+<p>The year&#8217;s AEO argument started here in October. On October 23 I wrote that <a href="https://chrisabraham.net/2026/10/the-citation-is-the-new-ranking.html">the citation is the new ranking</a>, after Google said it was moving source links higher inside AI Mode and AI Overviews and testing a short list of official places for tasks that have one right destination. The same day brought the harder half of the lesson: <a href="https://chrisabraham.net/2026/10/you-dont-write-your-own-citation.html">you do not write your own citation anymore</a>. Google&#8217;s citation cards began carrying summaries the AI wrote itself, per query, from whatever it judged most relevant on the page. A page that states its facts plainly summarizes clean. A page wrapped in fog summarizes into a guess, and the guess drifts toward the loudest competitor in the room.</p>
+
+<p>That pair of posts set the whole year&#8217;s work order. You cannot control the caption the machine writes about you. You control the record underneath it: who you are, what you do, where you do it, and what it costs, stated once and stated the same way everywhere.</p>
+
+<h2>November: the click loss got a causal number</h2>
+
+<p>In November the argument stopped being a correlation. This site&#8217;s examination of <a href="https://chrisabraham.net/2026/11/ai-overviews-causal-click-loss.html">AI Overviews and the causal click loss</a> laid out the randomized field experiment by Agarwal and Sen: on searches where an Overview appeared, showing it reduced outbound organic clicks by 39.8 percent and raised zero-click searches by 34.5 percent. The trackers around it agreed on scale&#8212;Semrush&#8217;s commercial panel reached 88 percent AI Overview coverage, weighted to 97.08 percent by search volume. The answer is not a decoration on top of the results. For buying questions, the answer is most of the results.</p>
+
+<p>November also brought the rules in writing. On November 24 Google published how its AI features choose links, and I covered it as <a href="https://chrisabraham.net/2026/11/google-wrote-down-the-citation-rules.html">Google wrote down the citation rules</a>: ranked results first, related searches to cover the rest of the question, then links attached to the claims they support, with no additional requirements and no special optimizations necessary. Eligibility is the gate&#8212;a page must be indexed and able to show a snippet, and a site must be included in Search generative AI features in Search Console. The glamorous end of AEO turned out to be a settings page most owners have never opened.</p>
+
+<h2>December: fan-out, cleanup, and a report you can open</h2>
+
+<p>December measured the mechanism. The December 21 roundup reported Surfer SEO&#8217;s study of 10,000 keywords and 33,000 fan-out queries: <a href="https://chrisabraham.net/2026/12/ai-roundup-fan-out-is-the-new-ranking.html">fan-out is the new ranking</a>, with pages ranking for at least one fan-out query 161 percent more likely to be cited in an AI Overview, while about 68 percent of cited pages ranked in the top ten for neither the main query nor a fan-out. One question becomes many searches. A business that answers only the head term is absent from most of the searches that build the answer.</p>
+
+<p>December also cleaned house. On December 16 Google&#8217;s Rajan Patel confirmed a year of citation quality work, with self-promoting vendor listicles cited far less than a year ago, and the Generative AI report from Search Console arrived in Google Analytics, so AI search performance became a report an owner can open instead of a rumor. And the engines still disagree with each other: this site&#8217;s December 25 roundup carried a citation study finding only 23.5 percent overlap between engines. There is no single answer to win. There are several machines, each reading the record, each needing facts it can check.</p>
+
+<h2>What AEO is not, after a year of exhibits</h2>
+
+<p>The folklore died in 2026 and the record on this site killed it. An llms.txt file is not a ranking charm. FAQ schema is not a traffic spell. Statistics stuffed into sentences are not a strategy. Google said in its own guide that optimizing for generative AI search is still optimizing for the search experience, and my December 24 stack post put the division of labor plainly: <a href="https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html">SEO ranks, GEO gets cited, AEO answers, LLMO describes</a>. AEO&#8217;s share of that stack is directness&#8212;pricing on the page, comparisons on the page, how it works on the page, before the pitch. The fleet&#8217;s own <a href="https://gerris.ai/guides/what-is-answer-engine-optimization/">guide to answer engine optimization at Gerris</a> says the same thing in guide form, because a guide and a verdict should not contradict each other.</p>
+
+<h2>What I got wrong, and what held</h2>
+
+<p>I got the novelty wrong. Early in the year I treated AEO as a new discipline with new tools. The exhibits say it is the old discipline with a new scoreboard: footprint, plain language, direct answers, and housekeeping, graded inside a paragraph instead of a list. What held was the doctrine I have run since 2014. The engines are literal. If the phrase is not on the page, in the form the buyer asks it, the page does not exist for that question. No thesaurus. 2026 did not repeal that rule. It raised the price of breaking it, from a lost click to a lost description of your own business, read aloud by a machine at the moment of decision.</p>
+
+<p>2027 will not bring a trick that replaces this work. It will bring more answers, more engines disagreeing, and more reports an owner can actually open. The businesses that win it are already doing the boring part: one page per real question, the answer up front, the facts current, and the record consistent enough that any honest summary lands right.</p>
+
+<p>&#8212;</p>
+
+<p>If the machines are answering questions about your business and you have never read what they say, bring me one of those questions. I will pull the answer, show you who got cited and why, and we will fix your pages until the answer is yours.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>More article tasks for the desk tasks: AI year in review, AEO year in review, SEO year in review, GBP year in review, GEO year in review, Local year in review. AIO year in review. Share them one a day for the next 6 days please.</blockquote>]]></content:encoded>
+<itunes:image href="https://chrisabraham.net/episode-art/aeo-year-in-review-2026.png"/>
+</item>
 <item>
 <title>AI Roundup: Ads Enter the Answer, Robots Check Their Work</title>
 <link>https://chrisabraham.net/2026/12/ai-roundup-ads-enter-the-answer-robots-check-work.html</link>
