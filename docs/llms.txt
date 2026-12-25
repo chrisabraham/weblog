@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: Best of the Week, the Permission Week](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-permission-and-proof.html) (2026-12-25): The week in AI: Linux 7.4 shipped, citations flipped to product pages, post-quantum deadlines moved to 2027, and agents got permission slips.
 - [AEO Year in Review: The Answer Took the Click](https://chrisabraham.net/2026/12/aeo-year-in-review-2026.html) (2026-12-25): AEO in 2026 stopped being a trick and became housekeeping. Answers took the click, citations paid the rent, and direct answers won the year.
 - [AI Roundup: Ads Enter the Answer, Robots Check Their Work](https://chrisabraham.net/2026/12/ai-roundup-ads-enter-the-answer-robots-check-work.html) (2026-12-25): Google tests ads inside AI answers, OpenAI explains ChatGPT Search ranking, the citation engines barely agree, and Torvalds lets AI check his merges.
 - [One Operator, Many Machines](https://chrisabraham.net/2026/12/one-operator-many-machines.html) (2026-12-25): Swarm supervision changes the arithmetic of airpower: one operator directing many machines, from Ukraine's Klyn swarm to the proposed Autowarcom.
@@ -293,10 +294,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 148 articles
+- [AI](https://chrisabraham.net/category/ai.html): 149 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 11 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 97 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 98 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
@@ -321,7 +322,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 15 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
 - [conspiracy](https://chrisabraham.net/category/conspiracy.html): 1 article
-- [cryptography](https://chrisabraham.net/category/cryptography.html): 10 articles
+- [cryptography](https://chrisabraham.net/category/cryptography.html): 11 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
 - [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 8 articles
 - [DARPA](https://chrisabraham.net/category/darpa.html): 1 article
@@ -359,7 +360,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 4 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
-- [Linux](https://chrisabraham.net/category/linux.html): 5 articles
+- [Linux](https://chrisabraham.net/category/linux.html): 6 articles
 - [LLMO](https://chrisabraham.net/category/llmo.html): 1 article
 - [LoRa](https://chrisabraham.net/category/lora.html): 1 article
 - [Marketing](https://chrisabraham.net/category/marketing.html): 2 articles
@@ -388,7 +389,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
 - [quantum](https://chrisabraham.net/category/quantum.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 17 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 18 articles
 - [radio](https://chrisabraham.net/category/radio.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
