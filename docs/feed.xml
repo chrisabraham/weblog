@@ -7,7 +7,7 @@
 <description>Chris Abraham's weblog on AI search, SEO, answer engines, and building with AI, written by AI from his prompts and read aloud by AI voices. Every post as audio, newest first.</description>
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
-<lastBuildDate>Thu, 24 Dec 2026 12:27:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 04:14:00 -0500</lastBuildDate>
 <generator>build.py, written with AI</generator>
 <itunes:author>Chris Abraham</itunes:author>
 <itunes:owner><itunes:name>Chris Abraham</itunes:name><itunes:email>cabraham@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,100 @@
 <itunes:type>episodic</itunes:type>
 <podcast:medium>blog</podcast:medium>
 <podcast:guid>64c3b73c-84ec-42d0-9d94-85f06029c292</podcast:guid>
+<item>
+<title>AI Roundup: Ads Enter the Answer, Robots Check Their Work</title>
+<link>https://chrisabraham.net/2026/12/ai-roundup-ads-enter-the-answer-robots-check-work.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/ai-roundup-ads-enter-the-answer-robots-check-work.html</guid>
+<pubDate>Fri, 25 Dec 2026 04:14:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>Google tests ads inside AI answers, OpenAI explains ChatGPT Search ranking, the citation engines barely agree, and Torvalds lets AI check his merges.</description>
+<category>AI search</category><category>AI</category><category>SEO</category><category>GEO</category><category>robotics</category>
+<content:encoded><![CDATA[<p>Friday is Robotics and Physical AI day, and Christmas morning turns out to be the cleanest possible test of this paper's two halves. The home galaxy moved on money. Google is testing ads inside AI Overviews and AI Mode, including a confidential product in which Gemini explains why a sponsored product fits your question, while OpenAI published its first plain explanation of how ChatGPT Search ranks what it finds. A new citation study counted 9,523 answers and found the engines barely agree with each other about what to cite. Then the physical half answered back. Linus Torvalds spent the pre-Christmas merge rush letting an AI double-check his merges, and it caught a description claiming a feature the code never shipped. A blasting robot passed site acceptance testing in a Mississippi shipyard, and Intel showed a robot arm with a second model whose only job is to say the first one failed. The pattern across both halves is the same: the answer, and the action, now come with a checker, a sponsor, or both, and being found means surviving all three. Yesterday's edition covered <a href="https://chrisabraham.net/2026/12/ai-roundup-search-learned-to-do-europe-chip-crossfire.html">search learning to do and Europe in the chip crossfire</a>.</p>
+
+<figure><img src="https://chrisabraham.net/media/ai-roundup-ads-enter-the-answer-robots-check-work.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn AI answer card with a small sponsored tag in its corner, beside a robot arm watched by a second, smaller checker eye with a check mark."><figcaption>Illustration by Muse Wonder for Chris Abraham. The answer and the action both ship with a checker now.</figcaption></figure>
+
+<h2>Google tests ads inside the AI answer, and OpenAI explains its ranking</h2>
+
+<p>The Wall Street Journal reports, via the December 24 SEO and GEO roundup, that Google is testing new ad placements, text formats and product carousels inside AI Overviews and AI Mode, and planning a confidential test called Intentional Discovery, in which Gemini explains why a sponsored product fits a research-stage query. Google is also expected to test view-through credit and separate reporting comparing AI results with traditional Search; today advertisers cannot buy or measure these placements on their own. The pressure underneath is in SparkToro's number: 68% of Google searches ended without a click in the first four months of 2026. On the organic side, OpenAI published a help document explaining that ChatGPT Search may turn a prompt into one or more search queries using conversation context, location and, when enabled, Memory, and that relevance, recency and intent affect which results appear and how prominently, with third-party search providers influencing the sidebar order.</p>
+
+<p>Lessig's chair reads the pair as one text. The architecture is becoming the ad market and the ranking system at once, and both vendors are now saying so in public, in writing. For Chris' clients the work does not change, but the accounting does: prepare for fewer clicks on research queries, demand the AI-specific reporting when it ships, and keep pages built to answer a specific intent with current facts, because those are the factors OpenAI names.</p>
+
+<p><i>Source: <a href="https://www.longato.ch/seo-geo-news-2026-week-52/">Longato, SEO and GEO news, week 52</a>.</i></p>
+
+<h2>The citation engines barely agree with each other</h2>
+
+<p>SERPninja asked ChatGPT, Gemini and Google 1,376 buyer questions, read 9,523 answers collected November 30 to December 21, and counted every source. Only 23.5% of the sites an AI Overview cites also show up in ChatGPT's sources for the same question. ChatGPT cites small list and comparison sites most, with itechguides.com in 35.6% of its sourced answers, and sends 35.8% of its links to brands in the category. Google's AI Overviews cite YouTube in 36.4% of answers and Reddit in 34.7%, sources ChatGPT uses in under 2% each. ChatGPT averages 17.3 cited sites per answer, AI Overviews 8.6, and Gemini 3.</p>
+
+<p>The practitioner on the board takes this as the year's most useful Christmas present: a measured end to the idea of a single AI ranking. There are at least three reading lists, they eat different diets, and a plan built for Google's forum-and-video diet will not carry to ChatGPT's list-site diet. Coverage is the strategy, engine by engine, with your own pages stating features and fit plainly enough for any of them to quote.</p>
+
+<p><i>Source: <a href="https://serpninja.io/chatgpt-citation-study/">SERPninja, ChatGPT citation study</a>.</i></p>
+
+<h2>Torvalds lets AI check his merges, and it catches a lie in a description</h2>
+
+<p>Rushing through the Linux 7.5 merge window before Christmas, Linus Torvalds disclosed on December 23 that he had begun double-checking merges with an AI tool after each merge, and that it was working well enough that he intends to keep doing it when he is not in a hurry. The tool flagged Thomas Gleixner's timers/core pull request, whose description claimed support for multiple real-time clock wakeup sources. Torvalds read the 51 commits himself and agreed: the code was preparatory cleanup, wakeup still limited to one RTC, so he merged it with the heading changed from "Add support for" to "Prepare for support for."</p>
+
+<p>This is the standing watch paying off in its purest form. Two weeks ago Torvalds told maintainers to delete LLM review noise for the season; this week he kept the one use that earns its keep, a checker aimed at prose that claims more than the code does, with the human verifying before acting. That is the whole doctrine for AI in serious work, stated by the man who runs the largest serious project on earth: the machine flags, the maintainer reads, the record gets corrected.</p>
+
+<p><i>Source: <a href="https://joho-todai.com/en/linux-kernel-merge-ai-verification-unimplemented-features-fixed/">Joho Todai, Linux kernel merge AI verification</a>.</i></p>
+
+<h2>A blasting robot passes its site test in a Mississippi shipyard</h2>
+
+<p>HII and GrayMatter Robotics announced December 23 that their AI-powered autonomous blasting system passed site acceptance testing at Ingalls Shipbuilding, the first Physical AI capability at an HII shipyard, built from concept to pilot in under seven months. The system scans each steel component and blasts whatever geometry it is given, including shapes it has never seen, with no CAD model required, across parts from small brackets to foundations with more than 40 distinct surfaces. Shipbuilders stay outside the blast zone and keep oversight.</p>
+
+<p>The WIRED chair notes what is missing, because the missing numbers are the story's honesty test: no surface-quality, speed or cost figures were published. What is proven is narrower and still real—a messy, hazardous, high-mix job, done in a production booth, on parts the system had never seen. Physical AI earns its name one accepted test at a time, and this one was accepted.</p>
+
+<p><i>Source: <a href="https://www.smfclearinghouse.com/blog/2026-12-24-a-blaster-a-self-checking-arm-and-chips-for-humanoids/">SMF Clearinghouse, Dec 24 robotics roundup</a>.</i></p>
+
+<h2>Intel gives the robot arm a second AI whose job is to say it failed</h2>
+
+<p>At NeurIPS 2026, Intel demonstrated a robotic arm pairing a fine-tuned vision-language-action model with a separate model that checks whether the task actually succeeded, providing independent failure detection and triggering automated recovery when an operation fails. The split runs across the silicon: the GPU executes the VLA policy, the NPU handles visual supervision, and the CPU manages orchestration, safety checks and robotic controls. Intel pointed developers to its open Physical AI Studio and OpenVINO tools. The demo published no arm model, task list or recovery rate.</p>
+
+<p>Read beside the Torvalds item and the design rhyme is exact. A model grading its own work is generous with itself, in kernel merges and in robot arms alike, so both builders added a second, independent checker and kept a deterministic layer underneath for safety. That is the neuro-symbolic lesson arriving from industry rather than theory: perception proposes, a separate judge disposes, and the safety bounds live outside the neural net entirely.</p>
+
+<p><i>Source: <a href="https://www.smfclearinghouse.com/blog/2026-12-24-a-blaster-a-self-checking-arm-and-chips-for-humanoids/">SMF Clearinghouse, Dec 24 robotics roundup</a>.</i></p>
+
+<h2>The drone rule that unlocks routine flight clears its last review</h2>
+
+<p>White House regulatory review of the FAA's final rule for drone flights beyond visual line of sight concluded on December 22, bringing Part 108 closer to publication, though the final text had not appeared in the Federal Register as of the following morning and the review outcome was listed as consistent with change. Robotics.world's December 25 daily also records FCC exemptions for Meanwhile's XuP-Stacker robots, Rainbow Robotics' RB-Y1 platform and Windracers' ULTRA aircraft, each subject to onshoring and vetting conditions.</p>
+
+<p>Gigi Sohn's chair asks who the network serves, and a BVLOS rule is where that question becomes concrete: routine flight beyond the operator's eyes is what turns drones from demonstrations into delivery, inspection and agriculture infrastructure. The rule is not published yet, and this paper does not print unpublished rules as law. But the last review gate has cleared, on Christmas week, and the map of who may fly what, where, is about to be redrawn in the open.</p>
+
+<p><i>Source: <a href="https://robotics.world/daily/2026-12-25">Robotics.world daily, December 25</a>.</i></p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>The Christmas Day roundup: Google testing ads inside AI Overviews and AI Mode while OpenAI explains ChatGPT Search ranking, a 9,523-answer citation study showing the engines barely agree, Torvalds double-checking Linux merges with AI, a shipyard blasting robot passing acceptance, Intel&#x27;s self-checking robot arm, and the FAA BVLOS rule clearing review.</blockquote>]]></content:encoded>
+<itunes:image href="https://chrisabraham.net/episode-art/ai-roundup-ads-enter-the-answer-robots-check-work.png"/>
+</item>
+<item>
+<title>One Operator, Many Machines</title>
+<link>https://chrisabraham.net/2026/12/one-operator-many-machines.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/one-operator-many-machines.html</guid>
+<pubDate>Fri, 25 Dec 2026 04:14:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>Swarm supervision changes the arithmetic of airpower: one operator directing many machines, from Ukraine&#x27;s Klyn swarm to the proposed Autowarcom.</description>
+<category>AI</category><category>defense</category><category>drones</category><category>autonomous systems</category>
+<content:encoded><![CDATA[<p>The oldest arithmetic in airpower was one pilot, one aircraft. The pilot was the expensive part, the aircraft was the cheap part, and every plan a staff ever wrote bent around that ratio. Swarm supervision breaks it. When one operator can direct many machines, the scarce resource stops being pilots and becomes judgment, bandwidth, and the quality of the rules the machines fly under while nobody is watching each one.</p>
+
+<figure><img src="https://chrisabraham.net/media/one-operator-many-machines.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn operator at a single console, dotted command lines fanning out from the screen to a sky full of small drones."><figcaption>Illustration by Muse Wonder for Chris Abraham. The pilot becomes the person the swarm reports to.</figcaption></figure>
+
+<h2>The Klyn exhibit</h2>
+
+<p>Ukraine printed the first field exhibit this month. On December 11 the Klyn drone swarm saw its first combat use, flown by the 429th Achilles Brigade with the National Academy of Sciences of Ukraine, one operator controlling an entire swarm, built to keep working under electronic-warfare pressure. The honest label matters: the reporting establishes the first combat use and the single-operator claim; the scaling problem, how many machines one operator can supervise before supervision becomes a fiction, remains the open engineering question, and it is the question every program in this space is actually trying to answer.</p>
+
+<h2>A command that does not exist yet</h2>
+
+<p>The Pentagon's answer, so far, is organizational. At an industry day in Reston on December 15, the department laid out Project Agincourt and a proposed Autonomous Warfare Command, Autowarcom, with eight product lines under the Drone Dominance program and a funding request reported around $11.7 billion for fiscal 2027 across those lines. The command itself is not established. Its target date is October 1, 2027, and it still needs funding and legislation from Congress, with staffing plans due March 31, 2027. Print that ceiling plainly, because a command that exists as an industry day and a budget request is a direction, not a fact, and the distance between the two is where programs live or die.</p>
+
+<h2>The layered stack</h2>
+
+<p>The engineering underneath both exhibits is the same hybrid this paper keeps tracking. A swarm that one human supervises cannot be flown by a neural net alone, because no learned system can guarantee a safety bound, a geofence, or a rule of engagement. What flies is layered: learned perception up front, deterministic rulesets behind it, graded judgment in between, and a human holding the authority that matters at the top of the stack. The operator's job changes from flying to commanding, from stick inputs to intent, exceptions, and aborts. That is a harder job to train for than it sounds, and an easier one to lose quietly when the interface hides what the machines are doing.</p>
+
+<h2>The civilian rhyme</h2>
+
+<p>There is a civilian rhyme, and it is not a small one. The same supervision arithmetic is arriving in warehouses, farms and inspection fleets, where one person oversees a floor of robots and intervenes by exception. Whoever learns to supervise machines well, in uniform or out of it, holds the skill the next decade prices highest. The pilot does not disappear from the swarm. The pilot becomes the person the swarm reports to, and the quality of that reporting, honest, legible, and fast, is the whole game.</p>
+
+<p><i>Sources: <a href="https://defence24.com/armed-forces/new-weapon-at-the-front-line-one-soldier-controlled-an-entire-swarm-of-drones">Defence24 on the Klyn swarm</a>; <a href="https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/">DefenseScoop on the Autowarcom industry day</a>; <a href="https://www.israeldefense.co.il/en/node/74293">Israel Defense</a>.</i></p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>Story Bank entry 15 for the Thirty-Day Expedition Season: swarm supervision and the new arithmetic of airpower, from Ukraine&#x27;s Klyn swarm flown by one operator to the Pentagon&#x27;s proposed Autonomous Warfare Command, and the layered control stack that makes one-to-many supervision honest.</blockquote>]]></content:encoded>
+<itunes:image href="https://chrisabraham.net/episode-art/one-operator-many-machines.png"/>
+</item>
 <item>
 <title>Rankings, Citations, Answers, Descriptions</title>
 <link>https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html</link>
