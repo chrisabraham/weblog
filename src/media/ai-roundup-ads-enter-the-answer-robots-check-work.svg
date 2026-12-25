@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="An AI answer card with a sponsored tag, beside a robot arm watched by a checker eye">
+<rect x="0" y="0" width="1200" height="675" fill="#f8f3e6"/>
+<g fill="none" stroke="#2e3a5c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- answer card -->
+  <rect x="90" y="110" width="560" height="420" rx="26"/>
+  <line x1="140" y1="200" x2="540" y2="200"/>
+  <line x1="140" y1="262" x2="600" y2="262"/>
+  <line x1="140" y1="324" x2="470" y2="324"/>
+  <line x1="140" y1="386" x2="580" y2="386"/>
+  <line x1="140" y1="448" x2="420" y2="448"/>
+  <!-- robot arm base and segments -->
+  <line x1="790" y1="540" x2="1010" y2="540"/>
+  <path d="M840 540 L880 380 L1000 300"/>
+  <circle cx="880" cy="380" r="17"/>
+  <path d="M1000 300 l58 -34 M1000 300 l64 6"/>
+</g>
+<!-- sponsored tag -->
+<g>
+  <rect x="492" y="128" width="140" height="52" rx="10" fill="#e39a2d"/>
+  <text x="562" y="166" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2e3a5c" text-anchor="middle">AD</text>
+</g>
+<!-- checker eye -->
+<g fill="none" stroke="#2e3a5c" stroke-width="7" stroke-linecap="round">
+  <path d="M760 190 Q860 110 960 190 Q860 270 760 190 Z"/>
+  <circle cx="860" cy="190" r="34"/>
+</g>
+<circle cx="860" cy="190" r="13" fill="#2e3a5c"/>
+<!-- check mark -->
+<path d="M985 415 l26 26 l52 -58" fill="none" stroke="#e39a2d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- citation brackets on the card -->
+<g stroke="#e39a2d" stroke-width="6" fill="none" stroke-linecap="round">
+  <path d="M118 486 h34 M118 486 v-30"/>
+  <path d="M622 150 h-34 M622 150 v30"/>
+</g>
+</svg>
