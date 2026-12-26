@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [SEO Year in Review: The Index Still Decides](https://chrisabraham.net/2026/12/seo-year-in-review-2026.html) (2026-12-26): SEO in 2026 ran four core updates and a new AI scoreboard, and the plain work won. The index still decided who got found, cited, and paid.
 - [AI Roundup: The Answer Is the Page, Agents Fail a Third of the Errands](https://chrisabraham.net/2026/12/ai-roundup-answer-is-the-page-agents-fail-errands.html) (2026-12-26): AI Overviews now sit on nine in ten US searches, Google's AI writes the ad summaries, top agents fail a third of errands, and chip controls harden.
 - [Why Fuzzy Logic Rides on the Missile](https://chrisabraham.net/2026/12/why-fuzzy-logic-rides-on-the-missile.html) (2026-12-26): Neural perception proposes, deterministic rules dispose, because a neural net cannot guarantee a safety bound. Why fuzzy logic rides on the missile.
 - [AI Roundup: Best of the Week, the Permission Week](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-permission-and-proof.html) (2026-12-25): The week in AI: Linux 7.4 shipped, citations flipped to product pages, post-quantum deadlines moved to 2027, and agents got permission slips.
@@ -299,7 +300,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [AI](https://chrisabraham.net/category/ai.html): 150 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 99 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 100 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
@@ -405,7 +406,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 52 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 53 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
@@ -429,7 +430,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Websites](https://chrisabraham.net/category/websites.html): 4 articles
 - [Work](https://chrisabraham.net/category/work.html): 7 articles
 - [Writing](https://chrisabraham.net/category/writing.html): 10 articles
-- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 2 articles
+- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 3 articles
 
 ## Wiki
 
