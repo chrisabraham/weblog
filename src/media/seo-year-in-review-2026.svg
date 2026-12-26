@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">SEO year in review 2026 doodle</title>
+<desc id="d">A hand-drawn index card cabinet with four core update cards pulled out, and a magnifying glass over the top card, which reads indexed.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#fdf6e3"/>
+<g stroke="#222" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="180" y="150" width="640" height="420" fill="#e8c87a"/>
+<line x1="180" y1="255" x2="820" y2="255"/>
+<line x1="180" y1="360" x2="820" y2="360"/>
+<line x1="180" y1="465" x2="820" y2="465"/>
+<rect x="430" y="195" width="140" height="28" rx="14" fill="#fff8e1"/>
+<rect x="430" y="300" width="140" height="28" rx="14" fill="#fff8e1"/>
+<rect x="430" y="405" width="140" height="28" rx="14" fill="#fff8e1"/>
+<rect x="430" y="510" width="140" height="28" rx="14" fill="#fff8e1"/>
+</g>
+<g font-family="Verdana, sans-serif" font-size="30" fill="#222">
+<text x="215" y="215">March</text>
+<text x="215" y="320">May</text>
+<text x="215" y="425">November</text>
+<text x="215" y="530">December</text>
+</g>
+<g stroke="#222" stroke-width="5" stroke-linecap="round">
+<rect x="880" y="90" width="230" height="150" fill="#ffffff" transform="rotate(6 995 165)"/>
+<line x1="905" y1="140" x2="1085" y2="128" stroke-width="4"/>
+<line x1="908" y1="180" x2="1088" y2="168" stroke-width="4"/>
+<circle cx="930" cy="330" r="105" fill="rgba(135,206,235,0.35)"/>
+<line x1="1005" y1="405" x2="1120" y2="520" stroke-width="22"/>
+</g>
+<text x="898" y="112" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#b3541e" transform="rotate(6 995 165)">INDEXED</text>
+<text x="180" y="625" font-family="Verdana, sans-serif" font-size="28" fill="#555">Four updates shook the cabinet. The card still has to be in the drawer.</text>
+</svg>
