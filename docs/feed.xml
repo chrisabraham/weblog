@@ -7,7 +7,7 @@
 <description>Chris Abraham's weblog on AI search, SEO, answer engines, and building with AI, written by AI from his prompts and read aloud by AI voices. Every post as audio, newest first.</description>
 <language>en-us</language>
 <copyright>CC BY 4.0, Chris Abraham</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 04:11:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 05:34:00 -0500</lastBuildDate>
 <generator>build.py, written with AI</generator>
 <itunes:author>Chris Abraham</itunes:author>
 <itunes:owner><itunes:name>Chris Abraham</itunes:name><itunes:email>cabraham@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,52 @@
 <itunes:type>episodic</itunes:type>
 <podcast:medium>blog</podcast:medium>
 <podcast:guid>64c3b73c-84ec-42d0-9d94-85f06029c292</podcast:guid>
+<item>
+<title>GEO Year in Review: The Engines Read the Record</title>
+<link>https://chrisabraham.net/2026/12/geo-year-in-review-2026.html</link>
+<guid isPermaLink="true">https://chrisabraham.net/2026/12/geo-year-in-review-2026.html</guid>
+<pubDate>Mon, 28 Dec 2026 05:34:00 -0500</pubDate>
+<dc:creator>Chris Abraham</dc:creator>
+<itunes:author>Chris Abraham</itunes:author>
+<description>Generative engine optimization in 2026 had no trick in it. The engines cited the record underneath: ranked pages, plain facts, and proof.</description>
+<category>GEO</category><category>AI search</category><category>Year in Review</category>
+<content:encoded><![CDATA[<p><b>Verdict first.</b> Generative engine optimization had its year in 2026, and the year removed the magic from it. GEO is the work of getting a business cited, named, and recommended by the generative engines—Google AI Overviews and AI Mode, ChatGPT, Gemini, Claude, Perplexity—when a buyer asks one of them a question instead of typing it into a search box. A new acronym sold a lot of new services in 2026. The engines themselves published how they choose their sources, and their account contained no GEO trick at all: a page is cited because it ranks, because it answers a part of the question the engine broke into pieces, and because its claims can be checked against the record. I tracked the year on this weblog, study by study and document by document, and the record is consistent from October to December. The engines cited the footprint underneath the answer. They did not cite the optimization performed on top of it.</p>
+
+<figure><img src="https://chrisabraham.net/media/geo-year-in-review-2026.svg" width="1200" height="675" loading="lazy" decoding="async" alt="A hand-drawn generative engine reading a stack of plain web pages and handing back one answer with three citation links attached to its sentences."><figcaption>Illustration by Muse Wonder for Chris Abraham. The engine reads the record first. The answer and its citations come second.</figcaption></figure>
+
+<p>The stakes are where a recommendation comes from now. A buyer asks a machine who to hire, what to buy, and which local firm handles a problem like theirs. The machine answers in a paragraph, names a few businesses, and attaches links to the pages it used. A business named in that paragraph gets the call. A business left out of it gets nothing, and no ranking report the owner already owns explains the omission. That is the work I sell under <a href="https://gerris.ai/services/">GEO and AI visibility services at Gerris</a>, and the fleet&#8217;s method is written down in <a href="https://gerris.ai/guides/the-geo-guide/">the GEO guide at Gerris</a> and its companion <a href="https://gerris.ai/guides/aeo-geo-audit-checklist/">AEO and GEO audit checklist</a>. The guide and this review say the same thing, because 2026 kept proving the guide right.</p>
+
+<h2>October: the citation replaced the ranking</h2>
+
+<p>The year&#8217;s GEO argument started on this site in October. Semrush tracking, reported by Search Engine Land, put AI Overviews on 88 percent of commercial keywords in August, nearly double their share a year earlier. On October 15 Google said it had made continued and substantial increases to inline links in AI Mode and AI Overviews and was moving those links higher in the response, and it tested a short list of official places for tasks that have one right destination. I wrote the conclusion in <a href="https://chrisabraham.net/2026/10/the-citation-is-the-new-ranking.html">The Citation Is the New Ranking</a>: the arena moved from the list of links into the paragraph that replaced the list, and placement inside that paragraph is the position a business now competes for. The same month I published <a href="https://chrisabraham.net/2026/10/how-to-lose-at-ai-search.html">the avoid list for AI search</a>, and its first tier has aged well: writing to a word count, tuning keyword density, and publishing the same commodity listicle every other site published that week return nothing from a generative engine, because the engine has already read ten thousand copies of the same page.</p>
+
+<h2>November: Google wrote down the rules, and GEO was not in them</h2>
+
+<p>On November 24 Google published two Search Central pages that describe how AI Overviews and AI Mode choose the links they show. I covered them in <a href="https://chrisabraham.net/2026/11/google-wrote-down-the-citation-rules.html">Google Wrote Down the Citation Rules</a>. The pipeline, in Google&#8217;s own order, examines the ranked results, runs related searches to cover the other parts of the question, writes the answer from what it found, and links the pages that support each claim. Google&#8217;s AI features page states the consequence in one sentence: there are no additional requirements to appear in AI Overviews or AI Mode, and no other special optimizations are necessary. That sentence ended the strongest sales claim in GEO. There is no file to add, no schema to install, and no markup spell that buys a citation.</p>
+
+<p>The numbers printed the same month said what does buy one. Presscart analysed 136 public websites in November, United States data, and found the share of a site&#8217;s ranking keywords that earned an AI Overview citation stayed nearly flat across size tiers, between 9.5 and 12.8 percent. The counts moved with the footprint: a median of 6 citations for the smallest sites and 5,915 for the sites ranking on more than ten thousand keywords. The engine skims roughly a tenth of whatever a site already ranks for. A business cannot negotiate that rate. It can grow the base the rate is charged on, one plain page per real question, and that work is ordinary SEO carried out for a reader who quotes.</p>
+
+<h2>December: fan-out decided which pages stood close enough to cite</h2>
+
+<p>December explained the mechanism inside the November rules. Google calls it query fan-out: one buyer question becomes a set of related searches, and the answer is assembled from the pages those searches return. Surfer SEO analysed 10,000 keywords and 33,000 fan-out queries and found that pages ranking for at least one fan-out query were 161 percent more likely to be cited in an AI Overview than pages ranking only for the main query, while about 68 percent of cited pages ranked in the top ten for neither. I filed the study in <a href="https://chrisabraham.net/2026/12/ai-roundup-fan-out-is-the-new-ranking.html">the roundup where fan-out became the new ranking</a>, with the study&#8217;s own caution attached: the fan-out lists are a model-generated approximation, only about 27 percent of them stayed consistent across repeated runs, and the result is a correlation on one snapshot. The practical order survives the caution. A page that answers one real sub-question in plain text, with the price and the specifications on it, stands where the engine is looking when it assembles the answer. A page built only for the head term often does not.</p>
+
+<h2>The cleanup: the engines stopped citing the sales pages</h2>
+
+<p>The year also removed the cheapest GEO tactic in public. On December 16, Rajan Patel, Google&#8217;s Vice President of Engineering for Search, confirmed a year of citation quality work in AI Overviews, and the casualty named in the reporting was the self-promoting vendor listicle, the page where a company ranks its own category with itself at the top. I covered the day in <a href="https://chrisabraham.net/2026/12/google-cleans-up-ai-overview-citations-bing-ai-preferences.html">Google Cleans Up AI Overview Citations</a>. The wider data agreed within the same week: self-ranking vendor listicles fell from 37 percent to 2 percent of B2B AI Overview citations between June and December, while vendor product pages rose from 12 percent to 45 percent. The lesson is mechanical. Put the facts on the product page, in plain text a model can lift: what the service is, who it suits, what it costs, and how it compares. The page that does the work gets cited. The page that awards itself a trophy does not.</p>
+
+<h2>The ledger arrived, and the answers still move</h2>
+
+<p>GEO ended 2026 with a scoreboard and a warning. The scoreboard: since December 1, Search Console&#8217;s generative AI report shows clicks and click-through rate beside impressions, the data reached the API on December 9, and Google Analytics added its Generative AI report on December 10. AccuRanker&#8217;s read of the new API across 83,991 sites put AI Overviews and AI Mode at 14.5 percent of impressions and 9.3 percent of clicks, at a 1.99 percent click-through rate against 3.31 percent for classic results. The warning came from the Presscart work in November: identical buyer questions asked twice in one day produced answers that disagreed on 19 to 30 percent of the brands they named. Both facts belong in every GEO report. The citation is now countable, and a single answer is still weather. Anyone selling certainty from one screenshot of one answer is selling the screenshot.</p>
+
+<h2>What held, and what 2027 asks</h2>
+
+<p>What held in 2026 is the order of operations. Get crawled. Get indexed. Rank for the questions buyers actually ask, including the sub-questions the engines fan out into. State the facts on the page that does the work, in the buyer&#8217;s words, with dates a reader can check. Keep the same facts on the site, the profiles, and the directories, because the engine assembles its answer from the whole record and a contradiction in the record becomes a guess in the answer. GEO did not replace that list. GEO is that list, read by a machine that quotes. The businesses that understood this in 2026 treated every engine as one more reader of the same public record. The businesses that bought a separate GEO trick bought a label for work they still had to do.</p>
+
+<p>&#8212;</p>
+
+<p>If the engines are answering questions in your market and your business is not in the answers, bring me one question your buyers ask and the page you expected to be cited for it. I will read the record with you—rankings, fan-out coverage, and the facts on the page—and show you what the engines are reading instead.</p><p><em>Written by Muse Wonder from this prompt:</em></p><blockquote>More article tasks for the desk tasks: AI year in review, AEO year in review, SEO year in review, GBP year in review, GEO year in review, Local year in review. AIO year in review. Share them one a day for the next 6 days please.</blockquote>]]></content:encoded>
+<itunes:image href="https://chrisabraham.net/episode-art/geo-year-in-review-2026.png"/>
+</item>
 <item>
 <title>AI Roundup: The Answer Changes, Lock Gets a Guard, Proof Claimed</title>
 <link>https://chrisabraham.net/2026/12/ai-roundup-answer-changes-lock-gets-guard-proof-claimed.html</link>
