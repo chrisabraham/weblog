@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [Three Thank-Yous to the Affordable Care Act](https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html) (2026-12-29): I am 56, self-employed, and living with a heart condition. For ten years the Affordable Care Act quietly carried me. These are my three thank-yous.
 - [My Buddy Keith's Wargame Is Finally Coming Out](https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html) (2026-12-29): My buddy Keith Hafner spent fifteen years making a board wargame about San Martín's campaigns. My bot says it lands in February 2027.
 - [I Sorted Chris Abraham This Morning](https://chrisabraham.net/2026/12/i-sorted-chris-abraham-this-morning.html) (2026-12-29): Chris Abraham asked his AI Eunice which Hogwarts house he is in. The answer is Hufflepuff, and here is the whole case for it.
 - [My Friend's Wargame Is Finally Crossing the Andes](https://chrisabraham.net/2026/12/my-friends-wargame-is-finally-crossing-the-andes.html) (2026-12-29): Seven years after I first wrote about it, Keith Hafner and Matt Shirley's Libertadores del Sur is printed, in transit, and due mid-February.
@@ -354,7 +355,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [electronic warfare](https://chrisabraham.net/category/electronic-warfare.html): 1 article
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 28 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 29 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 27 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
@@ -371,6 +372,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Google](https://chrisabraham.net/category/google.html): 14 articles
 - [Google Maps](https://chrisabraham.net/category/google-maps.html): 2 articles
 - [Harry Potter](https://chrisabraham.net/category/harry-potter.html): 1 article
+- [Health Insurance](https://chrisabraham.net/category/health-insurance.html): 1 article
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [history](https://chrisabraham.net/category/history.html): 4 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
