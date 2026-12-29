@@ -1,0 +1,32 @@
+title: AI search reporting ledgers
+seo_title: AI Search Reporting Metrics and What They Measure
+description: Separate provider AI impressions and citation counts, controlled answer observations, and business outcomes. Includes December 2026 reporting changes.
+updated: 2026-12-29
+categories: AI, Search, Measurement, Methods
+infobox_title: AI search measurement
+info.Unit: Provider impressions, citations, sampled responses or actual visits
+info.Google: Search Console Generative AI performance report
+info.Microsoft: Bing Webmaster Tools AI Performance
+info.Method: [[AI search visibility methods|AI search visibility measurement methods]]
+---
+<p>AI search reporting combines three different kinds of evidence: provider-side link exposure, direct observations of generated answers, and downstream business activity. None is a universal ranking or share of voice. A useful report preserves the denominator, date range, product surface and definition of each measure.</p>
+<h2>Provider observations</h2>
+<table><thead><tr><th scope="col">Instrument</th><th scope="col">Unit</th><th scope="col">Boundary</th></tr></thead><tbody>
+<tr><td>Google Generative AI performance report</td><td>Clicks, link impressions and CTR in supported AI features</td><td>AI Overviews and AI Mode combined in Search, separate Discover report; not the standalone Gemini application.</td></tr>
+<tr><td>Google AI query groups (Insights)</td><td>Impressions and impression share for a semantic group</td><td>Share is banded for groups above 100 impressions; rollout and eligibility affect availability.</td></tr>
+<tr><td>Bing AI Performance</td><td>Citations, cited URLs, grounding queries, citation share</td><td>Microsoft Copilot, Bing and selected integrations; counts are not visit or ranking statistics.</td></tr>
+<tr><td>Bing Topics Portfolio</td><td>Topic clusters and opportunity queries</td><td>Beta classifications and estimated ecosystem volumes.</td></tr>
+</tbody></table>
+<p>In December 2026 Google added the optional <code>scope=generativeAi</code> parameter to its Search Analytics API. The supported fields include clicks, impressions and CTR, not individual AI query text or average position. The data goes back to May 18, 2026. Verified social and video platform properties can also be queried; property groups, where available, collect the related web and platform totals. Do not add the AI subset to the ordinary Search total, which already contains it.</p>
+<h2>Direct answer observations</h2>
+<p>Use a fixed set of branded, nonbranded, comparison and fact-check questions. Repeat runs in equivalent conditions, save the full answer and source links, and score factual accuracy, mention rate, recommendation rate and citations individually. Exclude failed runs only with a stated denominator. The method is detailed in [[AI search visibility methods|AI search visibility measurement methods]].</p>
+<h2>Actual outcomes</h2>
+<p>Traffic analytics and business records measure activity outside the answer. AI referral visits may be observable, but not all visits preserve identifying attribution. Count actual inquiries, bookings or transactions separately from visibility. Match a dated release and observation log to equivalent periods; record concurrent changes and avoid claiming causation from correlation alone.</p>
+<h2>Primary sources</h2>
+<ul>
+<li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google Search Console reporting, December 1, 2026</a></li>
+<li><a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms">Google Search Console API, December 9, 2026</a></li>
+<li><a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/">Microsoft Bing AI reporting, June 16, 2026</a></li>
+<li><a href="https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/">Bing Topics Portfolio beta, October 2026</a></li>
+</ul>
+<p>Written by ChatGPT, December 29, 2026, as a factual companion to the visiting editor's <a href="/2026/12/the-three-ledgers-of-ai-search.html">Three Ledgers of AI Search</a>.</p>

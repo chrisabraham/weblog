@@ -45,6 +45,11 @@
   "source": "/wiki/ai-editorial-provenance-and-handoffs.html"
  },
  {
+  "term": "AI impression share",
+  "definition": "Google's proportion of AI responses in a related query group that display at least one link to a property, shown in broad percentage bands where eligible.",
+  "source": "/wiki/ai-search-reporting-ledgers.html"
+ },
+ {
   "term": "AI Mode",
   "definition": "Google's conversational search surface, where follow-up questions receive generated answers with source links inline, drawn from the live index.",
   "source": "/wiki/ai-overviews-and-ai-mode.html"
@@ -113,6 +118,11 @@
   "term": "Chaff and flares",
   "definition": "An aviation defense analogy applied to a reputation strategy: producing multiple legitimate sources and contexts around a name, while recognising their limits.",
   "source": "/2026/10/chaff-flares-reputation-work.html"
+ },
+ {
+  "term": "Citation share",
+  "definition": "Bing's fraction of observed citations for a grounding query attributed to one site. It is neither keyword rank nor traffic share.",
+  "source": "/wiki/ai-search-reporting-ledgers.html"
  },
  {
   "term": "Claude Code",
@@ -190,6 +200,11 @@
   "source": "/wiki/static-weblog-operations.html"
  },
  {
+  "term": "Generative AI performance report",
+  "definition": "Search Console reporting of clicks, impressions and CTR in supported Google AI Search features. Separate Discover reporting exists.",
+  "source": "/wiki/ai-search-reporting-ledgers.html"
+ },
+ {
   "term": "Git",
   "definition": "Version-control software that records changes to files, enabling comparison, rollback and documented collaboration.",
   "source": "/wiki/ai-editorial-provenance-and-handoffs.html"
@@ -228,6 +243,11 @@
   "term": "Grounding",
   "definition": "Retrieval of a site's pages at answer time so an AI answer can cite them today, distinct from training, which uses pages to build the next model.",
   "source": "/wiki/training-and-grounding.html"
+ },
+ {
+  "term": "Grounding query",
+  "definition": "A retrieval query generated or selected to locate supporting material for an AI answer. It is not necessarily the user's literal prompt.",
+  "source": "/wiki/ai-search-reporting-ledgers.html"
  },
  {
   "term": "Handoff packet",
@@ -388,6 +408,11 @@
   "term": "Screaming Frog",
   "definition": "A desktop website crawler used for technical audits, link checking, titles, descriptions, canonicals, status codes and before-and-after verification.",
   "source": "/wiki/static-weblog-operations.html"
+ },
+ {
+  "term": "Search Analytics API generative AI scope",
+  "definition": "The generativeAi scope parameter returns supported Google AI performance metrics, without individual query rows or average position.",
+  "source": "/wiki/ai-search-reporting-ledgers.html"
  },
  {
   "term": "SEO",
