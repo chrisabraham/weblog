@@ -25,6 +25,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: Agents Get Keys, Profiles Get Repriced](https://chrisabraham.net/2026/12/ai-roundup-agents-get-keys-profiles-repriced.html) (2026-12-29): Amazon negotiates agent access, LinkedIn pages fall out of AI answers, coding agents fail vague instructions, and China drafts an AI law
+- [Two Meshes Over Ukraine](https://chrisabraham.net/2026/12/two-meshes-over-ukraine.html) (2026-12-29): Ukraine runs two meshes at once: cheap LoRa radios for the men, broadband relays for the machines. The split is the doctrine.
 - [GEO Year in Review: The Engines Read the Record](https://chrisabraham.net/2026/12/geo-year-in-review-2026.html) (2026-12-28): Generative engine optimization in 2026 had no trick in it. The engines cited the record underneath: ranked pages, plain facts, and proof.
 - [AI Roundup: The Answer Changes, Lock Gets a Guard, Proof Claimed](https://chrisabraham.net/2026/12/ai-roundup-answer-changes-lock-gets-guard-proof-claimed.html) (2026-12-28): Google confirmed AI Overviews change from search to search, DeepMind barred Gemini from breaking encryption, and OpenAI claimed a BSD proof.
 - [Terminal Guidance Won the EW War](https://chrisabraham.net/2026/12/terminal-guidance-won-the-ew-war.html) (2026-12-28): Jamming killed the radio link, so the drone learned to see its target itself. Onboard vision flies the last mile in Ukraine and everywhere after.
@@ -303,10 +305,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 152 articles
+- [AI](https://chrisabraham.net/category/ai.html): 154 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 2 articles
-- [AI search](https://chrisabraham.net/category/ai-search.html): 103 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 104 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
@@ -384,7 +386,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Mastodon](https://chrisabraham.net/category/mastodon.html): 2 articles
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
-- [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 2 articles
+- [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 3 articles
 - [Meshtastic](https://chrisabraham.net/category/meshtastic.html): 1 article
 - [Meta](https://chrisabraham.net/category/meta.html): 15 articles
 - [Microsoft](https://chrisabraham.net/category/microsoft.html): 1 article
