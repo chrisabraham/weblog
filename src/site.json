@@ -82,7 +82,7 @@
    "status": "live lab",
    "started": "rebuilt 2026",
    "url": "https://gerriscorp.com/",
-   "about": "The site for my firm, Gerris Corp, with its own guides and case studies, kept deliberately distinct from my personal consulting site."
+   "about": "The site for my firm, Gerris, with its own guides and case studies, kept deliberately distinct from my personal consulting site."
   },
   {
    "name": "AI visibility tracker",
@@ -425,7 +425,7 @@
      "feed": ""
     },
     {
-     "name": "Gerris Corp",
+     "name": "Gerris",
      "url": "https://gerriscorp.com/",
      "note": "my firm",
      "feed": ""

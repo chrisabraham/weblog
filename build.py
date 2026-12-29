@@ -38,10 +38,13 @@ INDEXNOW_KEY = "cc740d643ba76c19773b15720256af8c"
 
 PERSON = {
     "@type": "Person",
-    "@id": SITE_URL + "/about.html#chris",
+    # One Person identity across the fleet (Kay, Dec 29, 2026, at Chris' ask: "Unify and fix everything").
+    "@id": "https://christopherabraham.com/#person",
     "name": AUTHOR,
-    "url": SITE_URL + "/about.html",
+    "alternateName": ['Christopher Abraham', 'Christopher James Abraham'],
+    "url": "https://christopherabraham.com/",
 }
+SAME_AS = ['https://chrisabraham.com/', 'https://christopherabraham.com/', 'https://gerriscorp.com/', 'https://gerris.ai/', 'https://gerris.io/', 'https://gerrisgbp.com/', 'https://chrisabraham.net/', 'https://thechrisabrahamshow.com/', 'https://objectivedailynews.com/', 'https://www.linkedin.com/in/chrisabraham', 'https://x.com/chrisabraham', 'https://github.com/chrisabraham', 'https://www.upwork.com/freelancers/chrisjabraham', 'https://www.youtube.com/@ChrisAbrahamShow', 'https://www.youtube.com/chrisabraham', 'https://mastodon.social/@chrisa', 'https://www.reddit.com/user/chrisabraham/', 'https://muckrack.com/chrisabraham', 'https://www.huffpost.com/author/chris-abraham', 'https://biznology.com/author/chrisabraham/', 'https://rheingold.com/Associates/team_abraham.html', 'https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20', 'https://chrisabraham.substack.com/', 'https://hillmole.com/']
 
 # GA loads on first interaction or 4 seconds after load, like the sibling sites.
 GA = """<script>
@@ -106,7 +109,7 @@ def author_ref(key):
     return ref
 
 
-AUTHOR_REF = {"@type": "Person", "@id": SITE_URL + "/about.html#chris", "name": AUTHOR, "url": SITE_URL + "/about.html"}
+AUTHOR_REF = {"@type": "Person", "@id": PERSON["@id"], "name": AUTHOR, "url": PERSON["url"]}
 
 SPECULATION = ('<script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, '
                '{"not": {"href_matches": ["/*.txt", "/*.xml", "/*.opml"]}}]}, "eagerness": "moderate"}]}</script>')
@@ -1113,8 +1116,7 @@ def write(path, text):
 
 def main():
     site = json.loads((SRC / "site.json").read_text(encoding="utf-8"))
-    PERSON["sameAs"] = [x["url"] for g in site["elsewhere"] for x in g["links"]
-                        if "calendly" not in x["url"] and "slowjogging" not in x["url"]]
+    PERSON["sameAs"] = SAME_AS  # the fleet list; the Elsewhere page still lists every link
     posts = load_posts()
     canonical_categories(posts)
     # Narrate before the body mutations below: narration reads the raw body.
