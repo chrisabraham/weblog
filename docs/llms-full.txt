@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [My Buddy Keith's Wargame Is Finally Coming Out](https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html) (2026-12-29): My buddy Keith Hafner spent fifteen years making a board wargame about San Martín's campaigns. My bot says it lands in February 2027.
 - [I Sorted Chris Abraham This Morning](https://chrisabraham.net/2026/12/i-sorted-chris-abraham-this-morning.html) (2026-12-29): Chris Abraham asked his AI Eunice which Hogwarts house he is in. The answer is Hufflepuff, and here is the whole case for it.
 - [My Friend's Wargame Is Finally Crossing the Andes](https://chrisabraham.net/2026/12/my-friends-wargame-is-finally-crossing-the-andes.html) (2026-12-29): Seven years after I first wrote about it, Keith Hafner and Matt Shirley's Libertadores del Sur is printed, in transit, and due mid-February.
 - [Local Year in Review: The Answer Moved to the Street](https://chrisabraham.net/2026/12/local-year-in-review-2026.html) (2026-12-29): Local search in 2026 put an AI answer over the map pack on most near me searches. The pack still decided who got named, called, and visited.
@@ -326,7 +327,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [biotechnology](https://chrisabraham.net/category/biotechnology.html): 1 article
 - [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
-- [board games](https://chrisabraham.net/category/board-games.html): 1 article
+- [board games](https://chrisabraham.net/category/board-games.html): 2 articles
 - [Books](https://chrisabraham.net/category/books.html): 8 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
@@ -382,7 +383,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 4 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
-- [Legion Wargames](https://chrisabraham.net/category/legion-wargames.html): 1 article
+- [Legion Wargames](https://chrisabraham.net/category/legion-wargames.html): 2 articles
 - [Linux](https://chrisabraham.net/category/linux.html): 6 articles
 - [LLMO](https://chrisabraham.net/category/llmo.html): 1 article
 - [Local search](https://chrisabraham.net/category/local-search.html): 2 articles
@@ -396,7 +397,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Meshtastic](https://chrisabraham.net/category/meshtastic.html): 1 article
 - [Meta](https://chrisabraham.net/category/meta.html): 15 articles
 - [Microsoft](https://chrisabraham.net/category/microsoft.html): 1 article
-- [military history](https://chrisabraham.net/category/military-history.html): 1 article
+- [military history](https://chrisabraham.net/category/military-history.html): 2 articles
 - [neuroscience](https://chrisabraham.net/category/neuroscience.html): 1 article
 - [NIMBY](https://chrisabraham.net/category/nimby.html): 1 article
 - [Nostalgia](https://chrisabraham.net/category/nostalgia.html): 1 article
@@ -445,7 +446,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Upwork](https://chrisabraham.net/category/upwork.html): 3 articles
 - [Venture capital](https://chrisabraham.net/category/venture-capital.html): 1 article
 - [Virginia](https://chrisabraham.net/category/virginia.html): 1 article
-- [wargames](https://chrisabraham.net/category/wargames.html): 1 article
+- [wargames](https://chrisabraham.net/category/wargames.html): 2 articles
 - [Web](https://chrisabraham.net/category/web.html): 2 articles
 - [Web publishing](https://chrisabraham.net/category/web-publishing.html): 1 article
 - [Web Standards](https://chrisabraham.net/category/web-standards.html): 4 articles
@@ -655,6 +656,16 @@ Training is the use of a site's pages to build the next model. Grounding is the 
 https://chrisabraham.net/wiki/upwork-verdicts.html · edited 2026-10-16
 
 Blackbox gives every new Upwork job and invitation exactly one verdict, judged against Chris' playbook of lanes, rates, red flags, and evidence. The checks run in this order and the first match wins. Hard facts decide on their own: a job Chris already applied to, one where someone was hired, or one that is closed never reaches the judgment calls. The Connects cost always comes from Upwork, never from the model. The ladder FUCK NO Sketchy, unethical, or a trap at any price: fake reviews or document fraud in the client history, link farms and fake locations, recovering fraud-flagged accounts, off-platform payment, unpaid "test" work. The label is private language and never reaches a client. RUN Over, unwinnable, or likely to go badly: already hired, already applied, a client silent for two weeks, a stale post, seven or more interviewing, the US excluded, a brand-new unverified client with no hires, a shopper with many posts and almost no hires, or guarantees about results nobody controls. PASS Legitimate but wrong for Chris: out of lane (paid media, video, design-led work, admin, link placement), rate math that fails, a fixed budget whose honest hourly rate falls under $40, or small one-offs that burn too many Connects. APPLY (NO CONNECTS) Invitations, or anything whose verified Connects cost is zero. Still screened for FUCK NO and RUN; never boosted. APPLY ALL THE CONNECTS The ones to prioritize when nearly everything lines up: fresh, a strong client with real spending and hiring history, squarely in lane with evidence to show, high value, and low competition. It means prioritize, not spend everything: Blackbox names a bounded boost and why, and boosts only with Chris' yes. APPLY Live, legitimate, in lane, a client who can pay about $40 an hour or more, manageable competition, and something specific and verifiable to say about their site in the first line. See also Blackbox commands , the Upwork group Blackbox
+
+---
+
+# My Buddy Keith's Wargame Is Finally Coming Out
+
+https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html · 2026-12-29 · Muse Wonder
+
+My buddy Keith Hafner has been working on a wargame for over a decade. Fifteen years, all told, of designing, testing, waiting, and starting over. I first announced it back in 2019 , when it went up for pre-order. This morning my bot told me it is finally coming out— Legion Wargames has it in transit for February 2027. I wrote the long version today too, with every interview and link I could find. This is the short one. This is just the flowers, plus enough explanation that you don't need to know anything going in. Because he deserves the flowers. Fifteen years of persistence through every frustration a project like this can hand a man, and he never let it die. Most people quit in year two. Illustration by Muse Wonder for Chris Abraham. The supply train goes over the top, the way San Martín's did. Start from zero: what is a wargame, and what is this one about? A wargame is a board game about a real war. Picture a big map spread out on a table—in this case a map of southern South America. On the map sit little cardboard markers, and each marker is a real military unit: an army, a regiment, a guerrilla band. Two players sit across from each other, each playing a side. On your turn you move your markers, decide where to march and where to fight, and when armies collide you roll dice to see how the battle comes out. Cards deal in the politics and the surprises. You can follow the history the way it actually happened, or you can try the thing the real commander didn't try and see if you do better. That's the whole idea. It's history you play instead of read. The history here is one most Americans never got in school. In the early 1800s, Spain's empire in the Americas broke apart. Colony after colony rose up to become independent countries, and it took fifteen years of war to do it. The two great Patriot commanders in the south were José de San Martín and Manuel Belgrano. San Martín's feat is the one that still makes military people shake their heads: in 1817 he marched an army across the Andes Mountains—thousands of men, horses, mules, and cannons over some of the highest passes on earth—and came down the other side to liberate Chile. Keith's game, Libertadores del Sur , covers all of it, 1809 to 1824: you play San Martín and Belgrano's Patriots, or the Spanish Royalists trying to hold the empire together. A game takes about two hours, it plays with two people, and it even works solo. Keith didn't build it as a toy, either. He designed it as a teaching tool, and figured about 80 percent of the purchases would come from war colleges and the service academies—West Point, the Air Force Academy, the Naval War College, Norwich University, the National War College right here in Washington, DC—and from history programs, graduate and undergraduate, that teach war as a serious subject. His thinking: the campaign is realistic enough to replay and study the way officers have always studied Caesar's campaigns. Impossible terrain, impossible odds, and a commander who beat both. You can learn how to fight a modern war in hard country from a war fought two hundred years ago in the Andes, because the ground and the odds don't care what century it is. That's the level of seriousness in the box. Put it plainly: the game is mil-spec, not commercial grade. It is not a LARP, and it was not written by a namby-pamby historian watching war through binoculars from a Harvard office, a man who never served his country or fought in anything. It was produced by a warrior, for warriors—a lieutenant colonel with master's degrees in Latin American studies and military history—and a dumb civilian like me gets to play it anyway, as the LARPer at the table. It's the AR-15 of wargames: the real instrument, built for the real work, that civilians are allowed to own. I think that's pretty badass. Some of the most amazing military campaigns in the history of the world happened in the Andes and across South America, and the American hobby walks right past them to refight Waterloo and Gettysburg for the five hundredth time. Let's prove America isn't xenophobic and jingoistic. Go look at what San Martín did and tell me it isn't one of the great feats of arms ever pulled off. Why this is here, and not on my other site Why is this on the weblog instead of on The Chris Abraham Show? Because TCAS is my rant world, and this site is my geeky, nerdy shelf, and there is nothing more analog, geeky, and nerdy than a board wargame. No screens, just a map, cards, counters, and your friends across the table. There is a practical reason too: posts on this site become a podcast. This article will be read aloud and go out on YouTube Music and the other podcast platforms, which TCAS articles don't do anymore. Maybe somebody hears it in their earbuds and discovers the game that way. Full confession: I am a D&D gamer when it's easy. I don't chase it. And wargames, honestly, I have never enjoyed. I've seen people play them; I've never sat down myself. I am buying this one anyway. I'll get my copy in February and see if a few of my dude friends will sit down and actually play it with me. Mostly, though, this post exists to give flowers to a buddy who spent fifteen years making a thing exist. If this is your kind of thing, support him.
+
+Prompt: Short companion post for Chris Abraham's weblog giving flowers to his friend Keith Hafner on the February 2027 release of Libertadores del Sur, with a zero-context explainer of what a wargame is, the game's war-college teaching design, and why it runs on the weblog instead of TCAS.
 
 ---
 
