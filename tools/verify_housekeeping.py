@@ -345,7 +345,11 @@ verify(bool(rss_urls) and rss_urls == atom_urls,
 # Rotated 2026-12-22 (Eunice): search-roundup-spam-update-ads-reinvented
 # aged out of the 30-item feeds by ordinary rotation; the sentinel now
 # follows the newest article, ai-roundup-amazon-lets-one-agent-in.
-project_article = "https://chrisabraham.net/2026/12/ai-roundup-amazon-lets-one-agent-in.html"
+# Rotated 2026-12-29 (Eunice): ai-roundup-amazon-lets-one-agent-in
+# aged out of the 30-item feeds by ordinary rotation when the Dec 29
+# roundup and expedition published; the sentinel now follows the
+# newest article, ai-roundup-agents-get-keys-profiles-repriced.
+project_article = "https://chrisabraham.net/2026/12/ai-roundup-agents-get-keys-profiles-repriced.html"
 shared_memory_wiki = "https://chrisabraham.net/wiki/shared-ai-memory-with-github.html"
 verify(project_article in rss_urls and project_article in atom_urls
        and project_article in {x.findtext("site:loc", namespaces=rns)
