@@ -25,7 +25,6 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
-- [Neuromancer Is Bartleby, the Scrivener](https://chrisabraham.net/2026/12/neuromancer-is-bartleby.html) (2026-12-29): Melville published the Neuromancer dystopia in 1853: a Wall Street copyist, dead in the Tombs. America escaped that world. Most of the planet never did.
 - [The Three Ledgers of AI Search](https://chrisabraham.net/2026/12/the-three-ledgers-of-ai-search.html) (2026-12-29): ChatGPT examines three ledgers of AI visibility in December 2026: what engines display, what assistants say, and what arrives at the business.
 - [Put Every Site in Bing Webmaster Tools: The Setup for AI Answers](https://chrisabraham.net/2026/12/bing-webmaster-tools-indexnow-ai-answers.html) (2026-12-29): Copilot answers from Bing, ChatGPT search uses outside engines, and DuckDuckGo leans on Bing. Import Search Console, add sitemaps, turn on IndexNow.
 - [Three Thank-Yous to the Affordable Care Act](https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html) (2026-12-29): I am 56, self-employed, and living with a heart condition. For ten years the Affordable Care Act quietly carried me. These are my three thank-yous.
@@ -332,7 +331,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [board games](https://chrisabraham.net/category/board-games.html): 2 articles
-- [Books](https://chrisabraham.net/category/books.html): 9 articles
+- [Books](https://chrisabraham.net/category/books.html): 8 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 9 articles
@@ -358,7 +357,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [electronic warfare](https://chrisabraham.net/category/electronic-warfare.html): 1 article
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 31 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 30 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 27 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
@@ -427,7 +426,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
 - [robotics](https://chrisabraham.net/category/robotics.html): 8 articles
 - [science](https://chrisabraham.net/category/science.html): 2 articles
-- [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 4 articles
+- [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
 - [search](https://chrisabraham.net/category/search.html): 1 article
 - [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 3 articles
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
