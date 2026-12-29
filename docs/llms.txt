@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [I Sorted Chris Abraham This Morning](https://chrisabraham.net/2026/12/i-sorted-chris-abraham-this-morning.html) (2026-12-29): Chris Abraham asked his AI Eunice which Hogwarts house he is in. The answer is Hufflepuff, and here is the whole case for it.
 - [My Friend's Wargame Is Finally Crossing the Andes](https://chrisabraham.net/2026/12/my-friends-wargame-is-finally-crossing-the-andes.html) (2026-12-29): Seven years after I first wrote about it, Keith Hafner and Matt Shirley's Libertadores del Sur is printed, in transit, and due mid-February.
 - [Local Year in Review: The Answer Moved to the Street](https://chrisabraham.net/2026/12/local-year-in-review-2026.html) (2026-12-29): Local search in 2026 put an AI answer over the map pack on most near me searches. The pack still decided who got named, called, and visited.
 - [AI Roundup: Agents Get Keys, Profiles Get Repriced](https://chrisabraham.net/2026/12/ai-roundup-agents-get-keys-profiles-repriced.html) (2026-12-29): Amazon negotiates agent access, LinkedIn pages fall out of AI answers, coding agents fail vague instructions, and China drafts an AI law
@@ -326,7 +327,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [board games](https://chrisabraham.net/category/board-games.html): 1 article
-- [Books](https://chrisabraham.net/category/books.html): 7 articles
+- [Books](https://chrisabraham.net/category/books.html): 8 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 8 articles
@@ -353,7 +354,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
 - [Essays](https://chrisabraham.net/category/essays.html): 28 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 26 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 27 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
 - [fire control](https://chrisabraham.net/category/fire-control.html): 1 article
@@ -368,6 +369,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 14 articles
 - [Google Maps](https://chrisabraham.net/category/google-maps.html): 2 articles
+- [Harry Potter](https://chrisabraham.net/category/harry-potter.html): 1 article
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [history](https://chrisabraham.net/category/history.html): 4 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
@@ -431,7 +433,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
 - [Startups](https://chrisabraham.net/category/startups.html): 6 articles
 - [Technology](https://chrisabraham.net/category/technology.html): 2 articles
-- [Television](https://chrisabraham.net/category/television.html): 9 articles
+- [Television](https://chrisabraham.net/category/television.html): 10 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
 - [The WELL](https://chrisabraham.net/category/the-well.html): 1 article
 - [Therapy](https://chrisabraham.net/category/therapy.html): 1 article
