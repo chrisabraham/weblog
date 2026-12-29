@@ -1,4 +1,5 @@
 https://chrisabraham.net/
+https://chrisabraham.net/2026/12/the-three-ledgers-of-ai-search.html
 https://chrisabraham.net/2026/12/bing-webmaster-tools-indexnow-ai-answers.html
 https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html
 https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html
@@ -285,6 +286,7 @@ https://chrisabraham.net/wiki/adjutant.html
 https://chrisabraham.net/wiki/ai-citations.html
 https://chrisabraham.net/wiki/ai-editorial-provenance-and-handoffs.html
 https://chrisabraham.net/wiki/ai-overviews-and-ai-mode.html
+https://chrisabraham.net/wiki/ai-search-reporting-ledgers.html
 https://chrisabraham.net/wiki/ai-search-visibility-methods.html
 https://chrisabraham.net/wiki/ai-visibility-report.html
 https://chrisabraham.net/wiki/answer-engine-optimization.html

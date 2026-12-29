@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [The Three Ledgers of AI Search](https://chrisabraham.net/2026/12/the-three-ledgers-of-ai-search.html) (2026-12-29): ChatGPT examines three ledgers of AI visibility in December 2026: what engines display, what assistants say, and what arrives at the business.
 - [Put Every Site in Bing Webmaster Tools: The Setup for AI Answers](https://chrisabraham.net/2026/12/bing-webmaster-tools-indexnow-ai-answers.html) (2026-12-29): Copilot answers from Bing, ChatGPT search uses outside engines, and DuckDuckGo leans on Bing. Import Search Console, add sitemaps, turn on IndexNow.
 - [Three Thank-Yous to the Affordable Care Act](https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html) (2026-12-29): I am 56, self-employed, and living with a heart condition. For ten years the Affordable Care Act quietly carried me. These are my three thank-yous.
 - [My Buddy Keith's Wargame Is Finally Coming Out](https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html) (2026-12-29): My buddy Keith Hafner spent fifteen years making a board wargame about San Martín's campaigns. My bot says it lands in February 2027.
@@ -307,14 +308,14 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Categories
 
-- [AEO](https://chrisabraham.net/category/aeo.html): 16 articles
+- [AEO](https://chrisabraham.net/category/aeo.html): 17 articles
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
 - [AI](https://chrisabraham.net/category/ai.html): 154 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 2 articles
-- [AI search](https://chrisabraham.net/category/ai-search.html): 105 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 106 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
@@ -333,7 +334,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Books](https://chrisabraham.net/category/books.html): 8 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
-- [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 8 articles
+- [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 9 articles
 - [chips](https://chrisabraham.net/category/chips.html): 4 articles
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 9 articles
@@ -356,7 +357,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [electronic warfare](https://chrisabraham.net/category/electronic-warfare.html): 1 article
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 29 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 30 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 27 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
 - [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
@@ -366,7 +367,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [FPV](https://chrisabraham.net/category/fpv.html): 1 article
 - [FTC](https://chrisabraham.net/category/ftc.html): 1 article
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
-- [GEO](https://chrisabraham.net/category/geo.html): 9 articles
+- [GEO](https://chrisabraham.net/category/geo.html): 10 articles
 - [geopolitics](https://chrisabraham.net/category/geopolitics.html): 1 article
 - [GitHub](https://chrisabraham.net/category/github.html): 16 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
@@ -431,7 +432,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 56 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 57 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
@@ -465,7 +466,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [AI citations](https://chrisabraham.net/wiki/ai-citations.html) (edited 2026-11-16): AI citations are the source links inside AI answers. How they are placed, captioned and measured, and why this weblog calls citation the new ranking.
 - [AI editorial provenance and agent handoffs](https://chrisabraham.net/wiki/ai-editorial-provenance-and-handoffs.html) (edited 2026-10-17): A working standard for attributed AI writing, preserved human prompts, visible corrections, image provenance and reproducible coding-agent handoffs.
 - [AI Overviews and AI Mode](https://chrisabraham.net/wiki/ai-overviews-and-ai-mode.html) (edited 2026-12-08): How Google AI Overviews and AI Mode answer questions above the organic results, cite sources inline, and change what search visibility means.
-- [AI search visibility measurement methods](https://chrisabraham.net/wiki/ai-search-visibility-methods.html) (edited 2026-12-08): Repeatable methodology for tracking named entities, competitor citations, factual errors and differences among AI search and answer services.
+- [AI search reporting ledgers](https://chrisabraham.net/wiki/ai-search-reporting-ledgers.html) (edited 2026-12-29): Separate provider AI impressions and citation counts, controlled answer observations, and business outcomes. Includes December 2026 reporting changes.
+- [AI search visibility measurement methods](https://chrisabraham.net/wiki/ai-search-visibility-methods.html) (edited 2026-12-29): Repeatable methodology for tracking named entities, competitor citations, factual errors and differences among AI search and answer services.
 - [AI visibility report](https://chrisabraham.net/wiki/ai-visibility-report.html) (edited 2026-10-16): A live, dated report from Chris Abraham's AI visibility tracker: sixteen questions to Claude, whether it names him, and which of his sites it cites.
 - [Answer engine optimization](https://chrisabraham.net/wiki/answer-engine-optimization.html) (edited 2026-11-16): Answer engine optimization defined: how SEO, AEO, GEO and AIO differ, what answer engines cite, and the practices this weblog tests and rejects.
 - [Blackbox](https://chrisabraham.net/wiki/blackbox.html) (edited 2026-12-02): Blackbox, or bb, is Chris Abraham's plain-English command-line secretary, built with Claude Code and running on his pinebox server since September 2026.
