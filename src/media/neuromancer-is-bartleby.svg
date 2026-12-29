@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+<title id="t">The dead wall and the dead channel</title>
+<desc id="d">A lone figure stands between a tall brick wall, the dead wall Bartleby stared at in his Wall Street office, and an old television showing the static of a dead channel, the sky over Case's Chiba City.</desc>
+<rect width="1200" height="900" fill="#101c2e"/>
+<g fill="#d8dee9"><circle cx="90" cy="60" r="3"/><circle cx="240" cy="110" r="2"/><circle cx="420" cy="50" r="3"/><circle cx="610" cy="90" r="2"/><circle cx="820" cy="55" r="3"/><circle cx="1010" cy="120" r="2"/><circle cx="1120" cy="60" r="3"/><circle cx="700" cy="150" r="2"/><circle cx="150" cy="180" r="2"/><circle cx="1080" cy="200" r="2"/></g>
+<g stroke="#26303d" stroke-width="6">
+<rect x="60" y="240" width="560" height="520" fill="#7c4232"/>
+<g fill="#8a4a38"><rect x="60" y="240" width="130" height="58"/><rect x="196" y="240" width="130" height="58"/><rect x="332" y="240" width="130" height="58"/><rect x="468" y="240" width="152" height="58"/>
+<rect x="60" y="304" width="64" height="58"/><rect x="130" y="304" width="130" height="58"/><rect x="266" y="304" width="130" height="58"/><rect x="402" y="304" width="130" height="58"/><rect x="538" y="304" width="82" height="58"/>
+<rect x="60" y="368" width="130" height="58"/><rect x="196" y="368" width="130" height="58"/><rect x="332" y="368" width="130" height="58"/><rect x="468" y="368" width="152" height="58"/>
+<rect x="60" y="432" width="64" height="58"/><rect x="130" y="432" width="130" height="58"/><rect x="266" y="432" width="130" height="58"/><rect x="402" y="432" width="130" height="58"/><rect x="538" y="432" width="82" height="58"/>
+<rect x="60" y="496" width="130" height="58"/><rect x="196" y="496" width="130" height="58"/><rect x="332" y="496" width="130" height="58"/><rect x="468" y="496" width="152" height="58"/>
+<rect x="60" y="560" width="64" height="58"/><rect x="130" y="560" width="130" height="58"/><rect x="266" y="560" width="130" height="58"/><rect x="402" y="560" width="130" height="58"/><rect x="538" y="560" width="82" height="58"/>
+<rect x="60" y="624" width="130" height="58"/><rect x="196" y="624" width="130" height="58"/><rect x="332" y="624" width="130" height="58"/><rect x="468" y="624" width="152" height="58"/>
+<rect x="60" y="688" width="64" height="72"/><rect x="130" y="688" width="130" height="72"/><rect x="266" y="688" width="130" height="72"/><rect x="402" y="688" width="130" height="72"/><rect x="538" y="688" width="82" height="72"/></g>
+</g>
+<g><rect x="760" y="300" width="380" height="290" rx="18" fill="#39424e" stroke="#0a0f16" stroke-width="6"/>
+<rect x="790" y="330" width="320" height="230" fill="#c8ccd2"/>
+<g fill="#5a6068"><rect x="806" y="346" width="10" height="10"/><rect x="838" y="362" width="8" height="8"/><rect x="872" y="342" width="12" height="12"/><rect x="910" y="366" width="8" height="8"/><rect x="946" y="348" width="10" height="10"/><rect x="982" y="370" width="8" height="8"/><rect x="1018" y="344" width="12" height="12"/><rect x="1058" y="364" width="8" height="8"/><rect x="822" y="392" width="8" height="8"/><rect x="862" y="404" width="10" height="10"/><rect x="1040" y="398" width="10" height="10"/><rect x="1080" y="392" width="8" height="8"/><rect x="830" y="500" width="10" height="10"/><rect x="900" y="516" width="8" height="8"/><rect x="970" y="504" width="10" height="10"/><rect x="1030" y="520" width="8" height="8"/><rect x="1076" y="498" width="10" height="10"/></g>
+<polyline points="790,445 850,445 875,410 905,480 930,445 1110,445" fill="none" stroke="#39424e" stroke-width="7"/>
+<rect x="930" y="590" width="16" height="60" fill="#39424e"/><rect x="880" y="650" width="120" height="14" fill="#39424e"/>
+<line x1="950" y1="300" x2="1010" y2="215" stroke="#39424e" stroke-width="7"/><circle cx="1014" cy="210" r="9" fill="#c8ccd2"/></g>
+<g fill="#0a0f16"><circle cx="690" cy="600" r="26"/><path d="M662 628 q28 -14 56 0 l10 132 l-76 0 z"/><rect x="668" y="758" width="14" height="60"/><rect x="700" y="758" width="14" height="60"/></g>
+<rect x="0" y="818" width="1200" height="82" fill="#0a0f16"/>
+</svg>
