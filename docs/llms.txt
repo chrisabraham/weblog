@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [Put Every Site in Bing Webmaster Tools: The Setup for AI Answers](https://chrisabraham.net/2026/12/bing-webmaster-tools-indexnow-ai-answers.html) (2026-12-29): Copilot answers from Bing, ChatGPT search uses outside engines, and DuckDuckGo leans on Bing. Import Search Console, add sitemaps, turn on IndexNow.
 - [Three Thank-Yous to the Affordable Care Act](https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html) (2026-12-29): I am 56, self-employed, and living with a heart condition. For ten years the Affordable Care Act quietly carried me. These are my three thank-yous.
 - [My Buddy Keith's Wargame Is Finally Coming Out](https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html) (2026-12-29): My buddy Keith Hafner spent fifteen years making a board wargame about San Martín's campaigns. My bot says it lands in February 2027.
 - [I Sorted Chris Abraham This Morning](https://chrisabraham.net/2026/12/i-sorted-chris-abraham-this-morning.html) (2026-12-29): Chris Abraham asked his AI Eunice which Hogwarts house he is in. The answer is Hufflepuff, and here is the whole case for it.
@@ -306,14 +307,14 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Categories
 
-- [AEO](https://chrisabraham.net/category/aeo.html): 15 articles
+- [AEO](https://chrisabraham.net/category/aeo.html): 16 articles
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
 - [AI](https://chrisabraham.net/category/ai.html): 154 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 2 articles
-- [AI search](https://chrisabraham.net/category/ai-search.html): 104 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 105 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
@@ -323,7 +324,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [autonomy](https://chrisabraham.net/category/autonomy.html): 1 article
 - [aviation](https://chrisabraham.net/category/aviation.html): 1 article
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
-- [Bing](https://chrisabraham.net/category/bing.html): 1 article
+- [Bing](https://chrisabraham.net/category/bing.html): 2 articles
 - [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
 - [biotechnology](https://chrisabraham.net/category/biotechnology.html): 1 article
 - [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
@@ -337,7 +338,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 9 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 25 articles
-- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 15 articles
+- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 16 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
 - [conspiracy](https://chrisabraham.net/category/conspiracy.html): 1 article
 - [control systems](https://chrisabraham.net/category/control-systems.html): 1 article
@@ -430,7 +431,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 55 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 56 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="bsd-t bsd-d">
+<title id="bsd-t">The Bing side door</title>
+<desc id="bsd-d">A small house labeled your site. Its front door says Google. A side door says Bing and stands open, and a dotted path runs from it to three signposts reading Copilot, ChatGPT search, and DuckDuckGo. A pipe labeled sitemap.xml feeds the side door. The Claude Duet phone, in its orange sash, holds up a big key tagged IndexNow.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90 300 L300 130 L510 300" stroke="#1d2a33" stroke-width="6" fill="#f3d9b1"/>
+<rect x="120" y="300" width="360" height="270" fill="#fff" stroke="#1d2a33" stroke-width="6"/>
+<rect x="170" y="420" width="90" height="150" fill="#e8f3fa" stroke="#16729e" stroke-width="5"/>
+<path d="M370 420 h90 v150 h-90 z" stroke="#1d2a33" stroke-width="4" stroke-dasharray="6 6"/>
+<path d="M370 420 l-40 22 v150 l40 -22" fill="#c9e9d0" stroke="#2f8a4f" stroke-width="5"/>
+<path d="M120 610 q140 -30 250 -40" stroke="#7a9ab0" stroke-width="14"/>
+<path d="M480 540 q150 20 260 -30 q120 -50 220 -160" stroke="#2f8a4f" stroke-width="5" stroke-dasharray="4 16"/>
+<path d="M960 120 v300 M1040 180 v280 M880 250 v250" stroke="#7a5a00" stroke-width="6"/>
+</g>
+<g font-family="Verdana, sans-serif" font-weight="bold">
+<text x="300" y="270" font-size="30" fill="#1d2a33" text-anchor="middle">your site</text>
+<text x="215" y="405" font-size="22" fill="#16729e" text-anchor="middle">Google</text>
+<text x="415" y="405" font-size="22" fill="#2f8a4f" text-anchor="middle">Bing</text>
+<text x="150" y="650" font-size="18" fill="#7a9ab0">sitemap.xml</text>
+</g>
+<g font-family="Verdana, sans-serif" font-size="20" font-weight="bold" fill="#1d2a33">
+<rect x="890" y="110" width="160" height="44" rx="6" fill="#fff6a8" stroke="#b39b00" stroke-width="3"/>
+<text x="970" y="140" text-anchor="middle">Copilot</text>
+<rect x="940" y="180" width="200" height="44" rx="6" fill="#fff6a8" stroke="#b39b00" stroke-width="3"/>
+<text x="1040" y="210" text-anchor="middle">ChatGPT search</text>
+<rect x="790" y="250" width="180" height="44" rx="6" fill="#fff6a8" stroke="#b39b00" stroke-width="3"/>
+<text x="880" y="280" text-anchor="middle">DuckDuckGo</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M600 600 v-150 q0 -26 26 -26 h88 q26 0 26 26 v150 q0 26 -26 26 h-88 q-26 0 -26 -26 z" fill="#fff" stroke="#1d2a33" stroke-width="6"/>
+<path d="M616 460 l104 116" stroke="#c75000" stroke-width="18"/>
+<circle cx="646" cy="490" r="6" fill="#1d2a33" stroke="none"/>
+<circle cx="688" cy="490" r="6" fill="#1d2a33" stroke="none"/>
+<path d="M648 520 q20 14 40 0" stroke="#1d2a33" stroke-width="4"/>
+<path d="M740 500 l60 -80" stroke="#1d2a33" stroke-width="6"/>
+<circle cx="815" cy="398" r="26" stroke="#b37a00" stroke-width="8"/>
+<path d="M800 420 l-46 62 m16 -22 l14 10 m4 -26 l14 10" stroke="#b37a00" stroke-width="8"/>
+<path d="M840 380 l40 -30" stroke="#7a9ab0" stroke-width="3"/>
+</g>
+<rect x="870" y="318" width="150" height="38" rx="19" fill="#fff" stroke="#7a9ab0" stroke-width="3"/>
+<text x="945" y="344" font-family="Verdana, sans-serif" font-size="18" font-weight="bold" fill="#c75000" text-anchor="middle">IndexNow</text>
+<text x="600" y="660" font-family="Verdana, sans-serif" font-size="20" fill="#16729e">Arlington, Tuesday, December 29, 2026</text>
+</svg>
