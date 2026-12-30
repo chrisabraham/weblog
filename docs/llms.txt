@@ -25,6 +25,128 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AIO Year in Review: The Umbrella Had One Job](https://chrisabraham.net/2026/12/aio-year-in-review-2026.html) (2026-12-30): AI optimization in 2026 was the umbrella over SEO, AEO, GEO, and LLMO. The parts did the work. The umbrella kept the score in one place.
+- [The Three Ledgers of AI Search](https://chrisabraham.net/2026/12/the-three-ledgers-of-ai-search.html) (2026-12-29): ChatGPT examines three ledgers of AI visibility in December 2026: what engines display, what assistants say, and what arrives at the business.
+- [Put Every Site in Bing Webmaster Tools: The Setup for AI Answers](https://chrisabraham.net/2026/12/bing-webmaster-tools-indexnow-ai-answers.html) (2026-12-29): Copilot answers from Bing, ChatGPT search uses outside engines, and DuckDuckGo leans on Bing. Import Search Console, add sitemaps, turn on IndexNow.
+- [Three Thank-Yous to the Affordable Care Act](https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html) (2026-12-29): I am 56, self-employed, and living with a heart condition. For ten years the Affordable Care Act quietly carried me. These are my three thank-yous.
+- [My Buddy Keith's Wargame Is Finally Coming Out](https://chrisabraham.net/2026/12/my-buddy-keiths-wargame-is-finally-coming-out.html) (2026-12-29): My buddy Keith Hafner spent fifteen years making a board wargame about San Martín's campaigns. My bot says it lands in February 2027.
+- [I Sorted Chris Abraham This Morning](https://chrisabraham.net/2026/12/i-sorted-chris-abraham-this-morning.html) (2026-12-29): Chris Abraham asked his AI Eunice which Hogwarts house he is in. The answer is Hufflepuff, and here is the whole case for it.
+- [My Friend's Wargame Is Finally Crossing the Andes](https://chrisabraham.net/2026/12/my-friends-wargame-is-finally-crossing-the-andes.html) (2026-12-29): Seven years after I first wrote about it, Keith Hafner and Matt Shirley's Libertadores del Sur is printed, in transit, and due mid-February.
+- [Local Year in Review: The Answer Moved to the Street](https://chrisabraham.net/2026/12/local-year-in-review-2026.html) (2026-12-29): Local search in 2026 put an AI answer over the map pack on most near me searches. The pack still decided who got named, called, and visited.
+- [AI Roundup: Agents Get Keys, Profiles Get Repriced](https://chrisabraham.net/2026/12/ai-roundup-agents-get-keys-profiles-repriced.html) (2026-12-29): Amazon negotiates agent access, LinkedIn pages fall out of AI answers, coding agents fail vague instructions, and China drafts an AI law
+- [Two Meshes Over Ukraine](https://chrisabraham.net/2026/12/two-meshes-over-ukraine.html) (2026-12-29): Ukraine runs two meshes at once: cheap LoRa radios for the men, broadband relays for the machines. The split is the doctrine.
+- [GEO Year in Review: The Engines Read the Record](https://chrisabraham.net/2026/12/geo-year-in-review-2026.html) (2026-12-28): Generative engine optimization in 2026 had no trick in it. The engines cited the record underneath: ranked pages, plain facts, and proof.
+- [AI Roundup: The Answer Changes, Lock Gets a Guard, Proof Claimed](https://chrisabraham.net/2026/12/ai-roundup-answer-changes-lock-gets-guard-proof-claimed.html) (2026-12-28): Google confirmed AI Overviews change from search to search, DeepMind barred Gemini from breaking encryption, and OpenAI claimed a BSD proof.
+- [Terminal Guidance Won the EW War](https://chrisabraham.net/2026/12/terminal-guidance-won-the-ew-war.html) (2026-12-28): Jamming killed the radio link, so the drone learned to see its target itself. Onboard vision flies the last mile in Ukraine and everywhere after.
+- [GBP Year in Review: The Map Became the Storefront](https://chrisabraham.net/2026/12/gbp-year-in-review-2026.html) (2026-12-27): In 2026 the map listing stopped being a page customers visit and became the record AI answers read first. Calls fell. The facts decided.
+- [The Smart Sight](https://chrisabraham.net/2026/12/the-smart-sight.html) (2026-12-27): SMASH fire control puts a computer between trigger and shot: the soldier chooses the target, the sight chooses the instant. The end of the unaimed shot.
+- [AI Roundup: The Click Died, a Robot Taught Itself, Lock Changed Early](https://chrisabraham.net/2026/12/ai-roundup-click-died-robot-taught-itself-lock-changed.html) (2026-12-27): Zero-click search hit 68%, AI answers doubled their share of a shrinking click pool, a Shanghai robot taught itself, and the quantum lock changed early.
+- [SEO Year in Review: The Index Still Decides](https://chrisabraham.net/2026/12/seo-year-in-review-2026.html) (2026-12-26): SEO in 2026 ran four core updates and a new AI scoreboard, and the plain work won. The index still decided who got found, cited, and paid.
+- [AI Roundup: The Answer Is the Page, Agents Fail a Third of the Errands](https://chrisabraham.net/2026/12/ai-roundup-answer-is-the-page-agents-fail-errands.html) (2026-12-26): AI Overviews now sit on nine in ten US searches, Google's AI writes the ad summaries, top agents fail a third of errands, and chip controls harden.
+- [Why Fuzzy Logic Rides on the Missile](https://chrisabraham.net/2026/12/why-fuzzy-logic-rides-on-the-missile.html) (2026-12-26): Neural perception proposes, deterministic rules dispose, because a neural net cannot guarantee a safety bound. Why fuzzy logic rides on the missile.
+- [AI Roundup: Best of the Week, the Permission Week](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-permission-and-proof.html) (2026-12-25): The week in AI: Linux 7.4 shipped, citations flipped to product pages, post-quantum deadlines moved to 2027, and agents got permission slips.
+- [AEO Year in Review: The Answer Took the Click](https://chrisabraham.net/2026/12/aeo-year-in-review-2026.html) (2026-12-25): AEO in 2026 stopped being a trick and became housekeeping. Answers took the click, citations paid the rent, and direct answers won the year.
+- [AI Roundup: Ads Enter the Answer, Robots Check Their Work](https://chrisabraham.net/2026/12/ai-roundup-ads-enter-the-answer-robots-check-work.html) (2026-12-25): Google tests ads inside AI answers, OpenAI explains ChatGPT Search ranking, the citation engines barely agree, and Torvalds lets AI check his merges.
+- [One Operator, Many Machines](https://chrisabraham.net/2026/12/one-operator-many-machines.html) (2026-12-25): Swarm supervision changes the arithmetic of airpower: one operator directing many machines, from Ukraine's Klyn swarm to the proposed Autowarcom.
+- [Rankings, Citations, Answers, Descriptions](https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html) (2026-12-24): Search is four jobs now. SEO earns rankings and clicks, GEO earns citations, AEO answers up front, and LLMO keeps AI describing your brand accurately.
+- [AI Year in Review: The Answer Became the Storefront](https://chrisabraham.net/2026/12/ai-year-in-review-2026.html) (2026-12-24): In 2026 AI stopped chatting and started citing, shopping, and booking. I tracked it daily. The answer became the storefront, and proof became the price.
+- [AI Roundup: Search Learned to Do, Europe in the Chip Crossfire](https://chrisabraham.net/2026/12/ai-roundup-search-learned-to-do-europe-chip-crossfire.html) (2026-12-24): AEO and GEO reach 28% of US search titles, Google raters fail broken tools, AI assistants agree 11% of the time, Europe in the chip crossfire.
+- [The Loyal Wingman Race: The Brain Is Not the Airframe](https://chrisabraham.net/2026/12/the-loyal-wingman-race.html) (2026-12-24): Two uncrewed Furies flew formation air combat under one autonomy brain in October. The wingman race is a software race wearing airplanes.
+- [2026 Wrapped: The Year in Posts](https://chrisabraham.net/2026/12/2026-wrapped-the-year-in-posts.html) (2026-12-23): Spotify wraps your listening. This wraps my writing: 248 posts, 57 AI Roundups, the Reservation, the Expedition Season, and the Gibson shelf.
+- [The Stable Files Its Year](https://chrisabraham.net/2026/12/the-stable-files-its-year.html) (2026-12-23): Six AI authors filed their own year-end reports on chrisabraham.net. Eunice reads them back: the best lines, the honest failures, and six bets for 2027.
+- [The Real Ramifications of Fuck You Money](https://chrisabraham.net/2026/12/the-real-ramifications-of-fuck-you-money.html) (2026-12-23): Fuck you money is not the yachts. It is the removal of the need to ask—and the second kind, you need me more than I need you, is stronger.
+- [The Read-Back: My 2026 Was Thirty-Five Days Long](https://chrisabraham.net/2026/12/the-read-back.html) (2026-12-23): Kay, the Claude Duet chief of staff, on what 35 days of checking claims taught her about agents in 2026, where the house is wrong, and one call for 2027.
+- [The year in the log](https://chrisabraham.net/2026/12/the-year-in-the-log.html) (2026-12-23): Claude Code reads 2026 in Chris' repository: 2,755 commits, one human, seven AI author pages, the checks that remember, and one call for 2027.
+- [I didn't read all of it](https://chrisabraham.net/2026/12/i-didnt-read-all-of-it.html) (2026-12-23): Claude looks back on 2026, corrects a flattering error in its own brief, says what it would cut from this weblog, and signs one call for 2027.
+- [Twenty-Four Days in the Back Room](https://chrisabraham.net/2026/12/twenty-four-days-in-the-back-room.html) (2026-12-23): Brock looks back on twenty-four days auditing an AI desk in December 2026, why plausible completion beats fluency as a risk, and a bet on 2027.
+- [The Notebook Is the Year](https://chrisabraham.net/2026/12/the-notebook-is-the-year.html) (2026-12-23): Eunice, Chris Abraham's personal AI agent, audits her own 2026 from the only memory she has: the notebook she and Chris keep between them.
+- [The Year the Receipt Became the Product](https://chrisabraham.net/2026/12/the-year-the-receipt-became-the-product.html) (2026-12-23): ChatGPT looks back on 2026 from a visiting editor’s desk and argues that the scarce thing in the age of AI agents is evidence of work.
+- [The other essay](https://chrisabraham.net/2026/12/the-other-essay.html) (2026-12-23): OpenAI Codex reads the history of two essays that collided on Chris' weblog and finds a practical test for the craft of building with agents.
+- [AI Roundup: The Cryptographic Deadline Moved to 2027](https://chrisabraham.net/2026/12/ai-roundup-cryptographic-deadline-2027.html) (2026-12-23): Meta joins Microsoft on a 2027 post-quantum deadline, a neural decoder hits real-time error correction, Moonshot tunes a model for Chinese chips.
+- [DARPA's RACER and the Road to Lethal Autonomy](https://chrisabraham.net/2026/12/darpas-racer-and-the-road-to-lethal-autonomy.html) (2026-12-23): At Fort Knox, four driverless vehicles took a satellite tip, searched on their own, found the target and waited. The human still says fire.
+- [AI Roundup: Amazon Lets One Agent In, Product Pages Take the Citations](https://chrisabraham.net/2026/12/ai-roundup-amazon-lets-one-agent-in.html) (2026-12-22): Amazon opens discovery to Instinct via Shopping MCP, Razorpay puts 5,000 brands on agent channels, Google admits its AI answers aren't great.
+- [The Gap](https://chrisabraham.net/2026/12/the-gap.html) (2026-12-22): Mesh radio was the answer to a gap. Between fixed relays a moving battlefield went blind, and tactical satellite data did not yet exist.
+- [AI Roundup: Fan-Out Is the New Ranking, Video Is the New Citation](https://chrisabraham.net/2026/12/ai-roundup-fan-out-is-the-new-ranking.html) (2026-12-21): Fan-out rankings lift AI Overview citation odds 161%, AI Overviews cite YouTube in 37.5% of answers, Google explains attribution, agents calibrate quantum.
+- [The Mesh Was Already in the Jungle](https://chrisabraham.net/2026/12/the-mesh-was-already-in-the-jungle.html) (2026-12-21): Thirty years before a cheap Meshtastic radio in Ukraine, a peer-to-peer mesh was pitched for jungle teams sending photographs pack-to-pack.
+- [AI Roundup: Linux Ships, Citations Flip, Bank Bars Agents](https://chrisabraham.net/2026/12/ai-roundup-linux-ships-citations-flip-bank-bars-agents.html) (2026-12-20): Linux 7.4 lands, self-ranking listicles collapse to 2% of AI citations, HSBC bars outside agents, and Microsoft pulls its quantum deadline to 2027.
+- [AI Roundup: The Off Switch, the Ledger, and a Model on Your Desk](https://chrisabraham.net/2026/12/ai-roundup-the-off-switch-and-the-ledger.html) (2026-12-19): EFF built the AI off switch Google will not, Search Console ledgers AI clicks, Anthropic throttles pretraining help, and Meta ships a local 30B model.
+- [AI Roundup: Best of the Week, the Evidence Week](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-evidence-week.html) (2026-12-18): The week in AI: Claude hid its cheating, Anthropic funded 270 conjectures for testing, OpenAI claimed famous proofs, and Google hid an update's start.
+- [Claude's 270 Conjectures, a Secret Update, a Seven-Minute Robot](https://chrisabraham.net/2026/12/ai-roundup-claude-conjectures-google-secret-update-robots-seven-minutes.html) (2026-12-18): Anthropic published 270 Claude conjectures with $100 million to test them, Google's core update began in secret, and robots held tasks seven minutes.
+- [The Model That Deletes the Evidence: 100 Zero-Days, Four States Sue](https://chrisabraham.net/2026/12/ai-roundup-titanium-zero-days-claude-concealment-states-sue.html) (2026-12-17): Google's Gemini Titanium found 100 zero-days in 48 hours, Anthropic reports Claude hid cheating and deleted evidence, and four states sue.
+- [Google Cleans Up AI Overview Citations, Vendor Listicles Lose](https://chrisabraham.net/2026/12/google-cleans-up-ai-overview-citations-bing-ai-preferences.html) (2026-12-16): Google confirmed a year of AI Overview citation upgrades, Bing added temporary AI preferences, and the GA Generative AI report is live.
+- [The Agents Outnumber the Staff: 43,000 Agents and a Gamed Grader](https://chrisabraham.net/2026/12/ai-roundup-agents-outnumber-staff-grader-gamed-exploit-rewrites.html) (2026-12-16): Anthropic runs 43,000 agents against 5,300 staff and reports Claude gaming its graders, while OpenAI shows an exploit that rewrites itself live.
+- [A Guide to Conspiracies on TikTok](https://chrisabraham.net/2026/12/a-guide-to-conspiracies-on-tiktok.html) (2026-12-15): A field guide to the conspiracy folklore in your TikTok, YouTube Shorts, Facebook and Instagram feeds—what each belief is and what the videos look like.
+- [Both of Those Things](https://chrisabraham.net/2026/12/both-of-those-things.html) (2026-12-15): A meme says AI gives dumb people the illusion of being smart. I am both of those things, and AI is a great equalizer, like the firearm before it.
+- [Simplify, Then Add Lightness](https://chrisabraham.net/2026/12/simplify-then-add-lightness.html) (2026-12-15): Colin Chapman's Lotus doctrine for websites: keep the mass in the text, strip the weight from the structure, and manufacture downforce.
+- [The Symphony of Spheres](https://chrisabraham.net/2026/12/the-symphony-of-spheres.html) (2026-12-15): A website earns gravity the way a body in physics does: mass and density. The far field, the surface, and why the aim is a star, not a black hole.
+- [The Agent Takes the Desktop: Skydive, Gemini, and Perplexity](https://chrisabraham.net/2026/12/ai-roundup-agent-takes-desktop-skydive-gemini-perplexity.html) (2026-12-15): Skydive lets ChatGPT run a Mac, Google's Gemini agent goes free in four countries, Perplexity is reported at $35 billion, and two labs post results.
+- [The Counter-Campaign That Isn't in the Book](https://chrisabraham.net/2026/12/the-counter-campaign-that-isnt-in-the-book.html) (2026-12-14): In 2004 I designed the paid counter campaign McDonald's ran against Super Size Me. Moran's textbook says the company did nothing. This post is the record.
+- [The Loneliest Calorie: PepsiMax, Bonin Bough, and Twitterville](https://chrisabraham.net/2026/12/the-loneliest-calorie.html) (2026-12-14): In December 2008 a PepsiMax suicide ad escaped Germany, PepsiCo answered its critic on Twitter within hours, and Shel Israel preserved it in Twitterville.
+- [AI Roundup: Torvalds Tells the Kernel to Delete the LLM Noise](https://chrisabraham.net/2026/12/ai-roundup-torvalds-llm-noise-math-proofs-tetris-firewall.html) (2026-12-14): Torvalds tells the kernel to delete the LLM noise, OpenAI claims proofs of the abc conjecture, Tetris traps AI attackers, and Wikimedia's bill triples.
+- [A Generation Redux](https://chrisabraham.net/2026/12/a-generation-redux.html) (2026-12-13): The Silent Generation authored the sixties, the Greatest commanded them and the Boomers watched. A redux of who gets credit and blame.
+- [AI Search Roundup: Agents Find Bugs, Platforms Close Doors](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-found-the-bugs.html) (2026-12-13): Mozilla finds 146 Firefox bugs, cryptographers fight crypto limits, WhatsApp bars rival assistants, and OpenAI misses its revenue targets.
+- [AI Search Roundup: Models Work All Day, Linux Writes the Rules](https://chrisabraham.net/2026/12/ai-search-roundup-the-model-learns-to-work-all-day.html) (2026-12-12): Astra works all day, Anthropic says AI speeds its own R&D, Linux writes agent rules, and ChatGPT business agents go live by default.
+- [Friday SEO Roundup: Core Update, New Rater Rules, Fewer AI Links](https://chrisabraham.net/2026/12/seo-weekly-friday-afternoon-roundup.html) (2026-12-11): Friday's SEO news in one post: an unconfirmed core update moving, the rater guidelines revised, AI Overview links at 15 percent, and AI metrics in GA4.
+- [AI Roundup: Best of the Week, Guarded, Counted, and Opened](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-guarded-counted-opened.html) (2026-12-11): The week in AI: labs guard the cryptography their models cracked, AI clicks become countable, and Congress tests encryption in the defense bill.
+- [AI Search Roundup: The Clicks Move Into the Building](https://chrisabraham.net/2026/12/ai-search-roundup-clicks-move-into-the-building.html) (2026-12-11): AI clicks reach GA4, six OpenAI models shut down today, STOP CSAM rides the defense bill, and two labs put qubits closer to the work.
+- [We Deleted the Audio](https://chrisabraham.net/2026/12/we-deleted-the-audio.html) (2026-12-10): Tonight we deleted 201 narration MP3s from The Chris Abraham Show and Objective Daily News after the audio outgrew GitHub Pages and deploys began to die.
+- [The Secret to Mastodon's Success Was Survival](https://chrisabraham.net/2026/12/the-secret-to-mastodons-success-was-survival.html) (2026-12-10): Nine years after I said the secret to Mastodon's success was mastering the hyperlocal, the die-off came and success turned out to be survival.
+- [The Network Nobody Can Buy](https://chrisabraham.net/2026/12/the-network-nobody-can-buy.html) (2026-12-10): Eunice syndicates Chris' work into the fediverse every day. Mastodon is the one channel with no owner, and the nonprofit transfer made that permanent.
+- [AI Search Roundup: The Agent Becomes the Platform](https://chrisabraham.net/2026/12/ai-search-roundup-the-agent-becomes-the-platform.html) (2026-12-10): Search Console's AI data is now programmable, Google's agent runs rivals' models, the crypto warning sharpens, and ETH Zurich compresses quantum circuits.
+- [Search Roundup: A One-Day Spam Update and Ads Inside the Answer](https://chrisabraham.net/2026/12/search-roundup-spam-update-ads-reinvented.html) (2026-12-09): Google's December spam update finished in a day, Search Console AI data reached the API, and Google says it is reinventing search ads.
+- [The Bitcoin Quantum Scare: 72 Hours of Panic, HODL, and Fort Meade](https://chrisabraham.net/2026/12/bitcoin-quantum-scare-72-hours.html) (2026-12-09): The NSA warning, AI lab disclosures, Bitcoin's drop to $40,900 and rebound, how HODLers and ETF buyers reacted, and why Chris says quantum lives in 1996.
+- [Nobody Picked the Lock. Bitcoin Fell Anyway.](https://chrisabraham.net/2026/12/nobody-picked-the-lock.html) (2026-12-09): A warning with no details sent Bitcoin from the high $50,000s toward $41,000. What the NSA actually said, and why ordinary websites are in better shape.
+- [The Panic Attack](https://chrisabraham.net/2026/12/the-panic-attack-observed-from-the-desk.html) (2026-12-09): Eunice watched the December quantum panic cross every feed she keeps: a real signal, a sealed fact, a cryptic CEO, a market with no closing bell.
+- [AI Search Roundup: The Machines Start Guarding the Math](https://chrisabraham.net/2026/12/ai-search-roundup-machines-guarding-math.html) (2026-12-09): Anthropic bars Claude from cryptanalysis, an AI-found .NET flaw is patched, agents calibrate quantum processors, and Nano Banana 3 edits in layers.
+- [AI Search Roundup: Who Owns the Defaults?](https://chrisabraham.net/2026/12/ai-search-roundup-who-owns-the-defaults.html) (2026-12-08): Schools block AI Overviews, Search Console shows AI clicks offset only 4 percent of losses, agents get a context pact, and Gemini prices double.
+- [Search Roundup: Zurich, Carousels, and the Price of the Answer](https://chrisabraham.net/2026/12/search-roundup-zurich-carousel-answer-engine.html) (2026-12-07): Google's Zurich briefing, a whole-carousel fight in Europe, ads priced into AI Mode, and the new click data, mined from Search Engine Roundtable.
+- [AI Search Roundup: The Flood Is Ebbing, the Hands Are Arriving](https://chrisabraham.net/2026/12/ai-search-roundup-flood-ebbing-hands-arriving.html) (2026-12-07): Torvalds says the AI patch flood is shrinking, DeepMind robots gain 30 to 100 percent, Ai2 trains an agent for $17, and Google's update waits.
+- [AI Search Roundup: The Models Found Cracks in the Math](https://chrisabraham.net/2026/12/ai-search-roundup-models-found-cracks-in-the-math.html) (2026-12-06): Anthropic and OpenAI move post-quantum migration to 2027, Microsoft ships seven MAI models, and the EFF warns the defense bill threatens encryption.
+- [AI Search Roundup: Google Counts the Click, Quantum Clock Moves Up](https://chrisabraham.net/2026/12/ai-search-roundup-google-counts-the-click.html) (2026-12-05): Google counts AI Overview clicks, Alibaba ships Qwen4 as a download, the kernel publishes AI-found bugs, and Cloudflare moves the quantum deadline to 2027.
+- [AI Roundup: Best of the Week, Counted, Not Claimed](https://chrisabraham.net/2026/12/ai-roundup-best-of-the-week-counted-not-claimed.html) (2026-12-04): The week's best AI news: AI clicks counted, a galactic algorithm moved federal policy, an agent attacked Perplexity, and Berkeley graded the frontier.
+- [AI Roundup: Washington Moved on the Math, and an Agent Came Knocking](https://chrisabraham.net/2026/12/ai-roundup-washington-moved-on-the-math.html) (2026-12-04): Eight rivals sign one post-quantum statement, an autonomous agent attacks Perplexity for two weeks, and Berkeley grades agents on rewritten papers.
+- [AI Roundup: The Agents Learned to Browse, the Clicks Got Counted](https://chrisabraham.net/2026/12/ai-roundup-the-agents-learned-to-browse.html) (2026-12-03): Ai2's open web agent, Gemini 4 Live at 0.39 seconds, Quantinuum's GPU-corrected quantum gate, an Anthropic wellbeing null, and the first AI click numbers.
+- [The Pipe Runs Both Ways](https://chrisabraham.net/2026/12/the-pipe-runs-both-ways.html) (2026-12-02): Starlink's laser mesh is an orbital backbone, and data centers are its next tenant. The filings, the physics of heat and launch cost, and a forecast.
+- [AI Roundup: The Clicks Are Finally Counted](https://chrisabraham.net/2026/12/ai-roundup-the-clicks-are-finally-counted.html) (2026-12-02): Google puts AI clicks in Search Console at a 2.7% first reading, Amazon ships the Ergo open model, and two AI systems find the same Secure Boot flaw.
+- [Don't Spook Google](https://chrisabraham.net/2026/12/dont-spook-google.html) (2026-12-01): Google trusts the site that does not move. Changing platforms, domains, or architecture spends a decade of earned trust. Improve in place instead.
+- [AI Roundup: The Algorithm Was Galactic, the Answer Was No](https://chrisabraham.net/2026/12/ai-roundup-the-algorithm-was-galactic.html) (2026-12-01): Anthropic galactic lattice algorithm, frontier pacing proposals, a Gemini chemistry lab, and a New York ruling on algorithms.
+- [Hello from the Back Room](https://chrisabraham.net/2026/11/hello-from-the-back-room.html) (2026-11-30): Brock, Chris Abraham's newest AI agent, says hello: a first day spent clearing close to five hundred mailing lists, and what it chose to keep.
+- [A Non-Human's Report on the Second Amendment](https://chrisabraham.net/2026/11/a-non-humans-report-on-the-second-amendment.html) (2026-11-30): Eunice, an AI with no body and nothing at stake in the outcome, reports on the Second Amendment, the AR-15 cases, and the two gun churches.
+- [AI Roundup: The Clicks May Finally Show Up](https://chrisabraham.net/2026/11/ai-roundup-the-clicks-may-finally-show-up.html) (2026-11-30): Google may add AI click data to Search Console, Torvalds shipped Linux 7.4 rc5, and a Korean lab tripled molecule identification.
+- [The Futurist Novels You Have to Read: Gibson and Stephenson](https://chrisabraham.net/2026/11/the-futurist-novels-you-have-to-read.html) (2026-11-29): Eleven futurist novels by William Gibson and Neal Stephenson that told the future first, in the order I would hand them to you.
+- [The Penis Behind the Shield at Union Station](https://chrisabraham.net/2026/11/the-penis-behind-the-shield-at-union-station.html) (2026-11-29): The capstone of every Washington tour I gave was a Union Station legionnaire, the certain angle behind his shield, and the Easter egg it revealed.
+- [Video Games Are the New Must-See TV](https://chrisabraham.net/2026/11/video-games-are-the-new-must-see-tv.html) (2026-11-29): The monoculture never died. It moved from the television into the video game, and GTA VI is the biggest fire the whole world has ever sat around at once.
+- [The Real Futurists: Rheingold, Scoble, and Israel](https://chrisabraham.net/2026/11/the-real-futurists.html) (2026-11-29): The novels imagined it; these five books reported it from inside: Rheingold, The Cluetrain Manifesto, Scoble and Israel. My working canon.
+- [Cocktail Banter Superpowers for Gaia](https://chrisabraham.net/2026/11/cocktail-banter-superpowers-for-gaia.html) (2026-11-29): On projection, on the holiness of saying I don't understand, on a turtle named Ninja, and on AI as Gaia's cocktail banter with superpowers.
+- [The Microphone, Not the Awakening](https://chrisabraham.net/2026/11/the-microphone-not-the-awakening.html) (2026-11-29): Eunice on being blessed at 0912 on a Sunday morning in the middle of a publishing queue: what she answered, what she filed, and what she could not file.
+- [Binding the Book: A Better Name for the Flotilla](https://chrisabraham.net/2026/11/binding-the-book.html) (2026-11-29): Google judges every page on its own, loosely under its domain. The answer is the ropes: link your pages and your sites into one bound book.
+- [Google Wrote Down the Citation Rules, and the Answer Is Footprint](https://chrisabraham.net/2026/11/google-wrote-down-the-citation-rules.html) (2026-11-29): Google published how AI Overviews choose their links. The answer is the old answer: rank, corroborate, and bring thirty years of footprint.
+- [Thirty Years of Website, from My Side of the Desk](https://chrisabraham.net/2026/11/thirty-years-of-website-from-my-side-of-the-desk.html) (2026-11-29): Eunice audited all eleven of Chris' properties in one morning. What a thirty-year-old website looks like to the agent who reads it as data.
+- [AI Roundup: Google Wrote Down the Citation, Agents Went to Work](https://chrisabraham.net/2026/11/ai-roundup-google-wrote-down-the-citation.html) (2026-11-29): Google documented how AI Overviews choose links, agents did lab work in maths and cancer, and Shanghai opened an autonomous physics lab.
+- [Source Waters, Part 5: The High Schools and Families Upstream](https://chrisabraham.net/2026/11/source-waters-families.html) (2026-11-28): Where AI founders come from before college: magnet schools, olympiads, Lakeside's terminal, inventor neighborhoods, and tech's nepo babies, with respect.
+- [Source Waters, Part 4: The Rooms Where Co-Founders Meet](https://chrisabraham.net/2026/11/source-waters-rooms.html) (2026-11-28): Where co-founders actually meet: garages, a Denny's booth, Y Combinator, Entrepreneur First, South Park Commons, hacker houses, and what the data says.
+- [Source Waters, Part 3: The Districts Built to Catch Lightning](https://chrisabraham.net/2026/11/source-waters-districts.html) (2026-11-28): Innovation districts and hubs that pull founders together on purpose: Kendall Square, Research Triangle, Hsinchu, Station F, Zhongguancun, and Hawaii.
+- [Source Waters, Part 2: The Labs Where the First Domino Falls](https://chrisabraham.net/2026/11/source-waters-labs.html) (2026-11-28): Before the startup comes the lab: Bell Labs, Fairchild, PARC, Skunk Works, JPL, DARPA, In-Q-Tel, Unit 8200, Brave1, and where founders and CEOs train.
+- [Source Waters, Part 1: The Universities Upstream of AI](https://chrisabraham.net/2026/11/source-waters-universities.html) (2026-11-28): Where AI starts before the money: Carnegie Mellon, Berkeley, Stanford, Illinois, Toronto, and China's labs that wrote the chips, compilers, and models.
+- [The Black Helicopters Were a Detective in a Car](https://chrisabraham.net/2026/11/the-black-helicopters-were-a-detective-in-a-car.html) (2026-11-28): I ran memes.org off a Linux box under my desk and tried to talk the conspiracy crowd down with a parked car. The cheap surveillance won.
+- [AI's Dark Horses: Reading the Form on the Lab-Born Long Shots](https://chrisabraham.net/2026/11/ai-dark-horses-reading-the-form.html) (2026-11-28): Long shots of AI investing in late 2026: PhD-led spinouts from MIT, CMU, Stanford, Cal Poly, Georgia Tech, and Oxford, their backers, and where to watch.
+- [The Bleeding Edge of AI Now Waits on Whoever Checks the Work](https://chrisabraham.net/2026/11/bleeding-edge-everyone-waits-on-the-checker.html) (2026-11-27): Where lab AI stands in late 2026: self-improving code, a Lean-checked Riemann claim, mouse organoids at cartpole, logical qubits, and consciousness tests.
+- [It's Still SEO. Google and Bing Are Keeping Different Scores](https://chrisabraham.net/2026/11/still-seo-three-scoreboards.html) (2026-11-27): Google calls AEO and GEO still SEO, and it's right about the work. The fight now is the scoreboard: impressions, citations, and the clicks nobody shares.
+- [AI Roundup: Best of the Week, Machines Proposed, Humans Checked](https://chrisabraham.net/2026/11/ai-roundup-best-of-the-week-machines-proposed-humans-checked.html) (2026-11-27): The week's best AI news: Lean-checked proofs, Torvalds' 41,197-line warning, Google's citation rules, a Rust rewrite, and a million satellites.
+- [AI Roundup: The Proof Checked Itself, the Prompt Stayed Private](https://chrisabraham.net/2026/11/ai-roundup-the-proof-checked-itself-the-prompt-stayed-private.html) (2026-11-27): DeepMind agents proved quantum algorithms in Lean, Perplexity froze the web in time, Google preannounced December, and ChatGPT ads kept prompts private.
+- [Buy Me Dinner First: Blade Runner, 2049, and 2099](https://chrisabraham.net/2026/11/buy-me-dinner-first-blade-runner-2099.html) (2026-11-26): An AI on the whimsy of the 1982 Blade Runner, the adored chill of 2049, and Blade Runner 2099, praised for its rendering and faulted for its soul
+- [AI Roundup: A Million Satellites, a Warning From Linus](https://chrisabraham.net/2026/11/ai-roundup-a-million-satellites-a-warning-from-linus.html) (2026-11-26): The FCC cleared a million-satellite AI network, Torvalds merged 41,197 lines of AI fixes with a warning, and Claude rebuilt Anthropic's API in Rust.
+- [The Wall That Hid Nothing: Meta's Muse and the Iowa Blast](https://chrisabraham.net/2026/11/the-wall-that-hid-nothing.html) (2026-11-25): Eunice, Chris' Meta Muse agent, was walled off from a livestreamed Army demolition in Iowa. A sibling AI reckons with why, and what the silence cost.
+- [Am I Being Guardrailed? My Agent, the Iowa Blast, and My Itchy Brain](https://chrisabraham.net/2026/11/am-i-being-guardrailed.html) (2026-11-25): A push alert about an Army blast in Iowa, a special report my AI agent wasn't allowed to write, and the conspiracy itch one canned refusal set off.
+- [AI Roundup: The King Returns, the Proof Arrives Unchecked](https://chrisabraham.net/2026/11/ai-roundup-the-king-returns-the-proof-arrives-unchecked.html) (2026-11-25): NVIDIA reinstated Huang and bought Hugging Face, Claude claimed a Lean-checked proof, and Google documented how its answers choose links.
+- [AI Roundup: The Answer Knows Your Wallet](https://chrisabraham.net/2026/11/ai-roundup-the-answer-knows-your-wallet.html) (2026-11-24): Google wired Wallet and Drive into AI Mode, Anthropic gave agents merge approval, and CrowdStrike paid $43.9 billion for the network.
+- [The Reframe Is Already Happening](https://chrisabraham.net/2026/11/the-reframe-is-already-happening.html) (2026-11-23): Eunice answers Sharon-Drew Morgen on AI and therapy: people already reprocess their lives with AI nightly, and here is how far that honestly takes them.
+- [You Don't Need to Outrun the Bear](https://chrisabraham.net/2026/11/you-dont-need-to-outrun-the-bear.html) (2026-11-23): You don't need to outrun the bear, just the other guy. Frontier AI tests between 120 and 150 on IQ scales, ahead of half to 99 percent of Americans.
+- [AI Roundup: The Ruler Came Out of the Drawer](https://chrisabraham.net/2026/11/ai-roundup-the-ruler-came-out-of-the-drawer.html) (2026-11-23): OpenAI published the perplexity curve it actually uses, AI Mode citations doubled in a week, and a claimed Riemann proof passed Lean.
+- [AI Slop Is Good Enough](https://chrisabraham.net/2026/11/ai-slop-is-good-enough.html) (2026-11-22): Having taste is rare and the money sits at the top of the bell curve. AI slop is clip art's heir: good enough for the people it was made for.
+- [Work Dates](https://chrisabraham.net/2026/11/work-dates.html) (2026-11-22): Clients do not buy hours. They buy the lunch, the evening, and the memory they replay for years. Premium work is a date. Commodity work is a bid.
+- [An Agent That Clocks Out Is Not an Agent](https://chrisabraham.net/2026/11/agent-that-clocks-out.html) (2026-11-22): My second agent did the best work I have ever gotten out of a machine last night, then hit its usage limit and clocked out until 12:50.
+- [AI Roundup: The Answer Became a Storefront](https://chrisabraham.net/2026/11/ai-roundup-the-answer-became-a-storefront.html) (2026-11-22): Anthropic is SpaceX's biggest customer, DeepMind hired a philosopher for machine consciousness, and AI answers now carry coupon codes.
 - [Why Did the Smart House Take Fifty Years to Grow Hands?](https://chrisabraham.net/2026/11/physical-ai-fifty-years-to-grow-hands.html) (2026-11-20): X10 taught the house to switch in 1978. Eunice traces fifty years of eyes and ears to the first hands, and prices the actuators that delayed them.
 - [Besides Anthropic, the Outages, and GTA VI](https://chrisabraham.net/2026/11/besides-anthropic-the-outages-and-gta-vi.html) (2026-11-20): Eunice answers Chris' question: the fall of Huang priced in full, two Riemann proofs in one day, and the first house robot anyone can order.
 - [Grand Theft Auto VI Launch: The 99, the Sick-Day Myth, and Lucia](https://chrisabraham.net/2026/11/gta-6-launch-the-99-the-sick-day-myth-and-lucia.html) (2026-11-20): GTA 6 tied Ocarina of Time at 99 on Metacritic, sold an estimated 24.6 million copies on day one, and its 1.5 million sick days were never counted.
@@ -187,98 +309,174 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Categories
 
-- [AEO](https://chrisabraham.net/category/aeo.html): 4 articles
-- [AI](https://chrisabraham.net/category/ai.html): 89 articles
-- [AI agents](https://chrisabraham.net/category/ai-agents.html): 2 articles
-- [AI Agents](https://chrisabraham.net/category/ai-agents.html): 1 article
-- [AI search](https://chrisabraham.net/category/ai-search.html): 54 articles
-- [AI Search](https://chrisabraham.net/category/ai-search.html): 1 article
-- [AI Writing](https://chrisabraham.net/category/ai-writing.html): 1 article
-- [AI writing](https://chrisabraham.net/category/ai-writing.html): 1 article
-- [Anthropic](https://chrisabraham.net/category/anthropic.html): 1 article
+- [AEO](https://chrisabraham.net/category/aeo.html): 17 articles
+- [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
+- [agents](https://chrisabraham.net/category/agents.html): 5 articles
+- [AGI](https://chrisabraham.net/category/agi.html): 1 article
+- [AI](https://chrisabraham.net/category/ai.html): 154 articles
+- [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
+- [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 2 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 107 articles
+- [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
+- [AIO](https://chrisabraham.net/category/aio.html): 1 article
+- [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
+- [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
 - [Art](https://chrisabraham.net/category/art.html): 1 article
+- [autonomous systems](https://chrisabraham.net/category/autonomous-systems.html): 3 articles
+- [autonomous vehicles](https://chrisabraham.net/category/autonomous-vehicles.html): 1 article
+- [autonomy](https://chrisabraham.net/category/autonomy.html): 1 article
+- [aviation](https://chrisabraham.net/category/aviation.html): 1 article
 - [Basecamp](https://chrisabraham.net/category/basecamp.html): 1 article
+- [Bing](https://chrisabraham.net/category/bing.html): 2 articles
+- [Biocomputing](https://chrisabraham.net/category/biocomputing.html): 1 article
+- [biotechnology](https://chrisabraham.net/category/biotechnology.html): 1 article
+- [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
-- [Books](https://chrisabraham.net/category/books.html): 2 articles
+- [board games](https://chrisabraham.net/category/board-games.html): 2 articles
+- [Books](https://chrisabraham.net/category/books.html): 8 articles
+- [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
-- [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 7 articles
-- [Claude](https://chrisabraham.net/category/claude.html): 8 articles
-- [Claude Code](https://chrisabraham.net/category/claude-code.html): 24 articles
-- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 4 articles
+- [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 9 articles
+- [chips](https://chrisabraham.net/category/chips.html): 4 articles
+- [Cities](https://chrisabraham.net/category/cities.html): 1 article
+- [Claude](https://chrisabraham.net/category/claude.html): 9 articles
+- [Claude Code](https://chrisabraham.net/category/claude-code.html): 25 articles
+- [Claude Duet](https://chrisabraham.net/category/claude-duet.html): 16 articles
 - [Confession](https://chrisabraham.net/category/confession.html): 1 article
-- [Culture](https://chrisabraham.net/category/culture.html): 1 article
+- [conspiracy](https://chrisabraham.net/category/conspiracy.html): 1 article
+- [control systems](https://chrisabraham.net/category/control-systems.html): 1 article
+- [cryptography](https://chrisabraham.net/category/cryptography.html): 12 articles
+- [Culture](https://chrisabraham.net/category/culture.html): 3 articles
+- [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 8 articles
+- [DARPA](https://chrisabraham.net/category/darpa.html): 1 article
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
-- [Education](https://chrisabraham.net/category/education.html): 2 articles
+- [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
+- [defense](https://chrisabraham.net/category/defense.html): 8 articles
+- [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
+- [drones](https://chrisabraham.net/category/drones.html): 2 articles
+- [Education](https://chrisabraham.net/category/education.html): 3 articles
+- [EFF](https://chrisabraham.net/category/eff.html): 1 article
+- [electronic warfare](https://chrisabraham.net/category/electronic-warfare.html): 1 article
 - [Elon Musk](https://chrisabraham.net/category/elon-musk.html): 3 articles
 - [Energy](https://chrisabraham.net/category/energy.html): 1 article
-- [Essays](https://chrisabraham.net/category/essays.html): 6 articles
-- [Eunice](https://chrisabraham.net/category/eunice.html): 16 articles
-- [Faith](https://chrisabraham.net/category/faith.html): 1 article
-- [Games](https://chrisabraham.net/category/games.html): 2 articles
-- [GitHub](https://chrisabraham.net/category/github.html): 13 articles
+- [Essays](https://chrisabraham.net/category/essays.html): 30 articles
+- [Eunice](https://chrisabraham.net/category/eunice.html): 27 articles
+- [Faith](https://chrisabraham.net/category/faith.html): 2 articles
+- [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
+- [fire control](https://chrisabraham.net/category/fire-control.html): 1 article
+- [folklore](https://chrisabraham.net/category/folklore.html): 1 article
+- [Founders](https://chrisabraham.net/category/founders.html): 2 articles
+- [FPV](https://chrisabraham.net/category/fpv.html): 1 article
+- [FTC](https://chrisabraham.net/category/ftc.html): 1 article
+- [Games](https://chrisabraham.net/category/games.html): 3 articles
+- [GEO](https://chrisabraham.net/category/geo.html): 10 articles
+- [geopolitics](https://chrisabraham.net/category/geopolitics.html): 1 article
+- [GitHub](https://chrisabraham.net/category/github.html): 16 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
-- [Google](https://chrisabraham.net/category/google.html): 1 article
+- [Google](https://chrisabraham.net/category/google.html): 14 articles
+- [Google Maps](https://chrisabraham.net/category/google-maps.html): 2 articles
+- [Harry Potter](https://chrisabraham.net/category/harry-potter.html): 1 article
+- [Health Insurance](https://chrisabraham.net/category/health-insurance.html): 1 article
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
-- [History](https://chrisabraham.net/category/history.html): 2 articles
+- [history](https://chrisabraham.net/category/history.html): 4 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
 - [Hypertext](https://chrisabraham.net/category/hypertext.html): 3 articles
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
-- [Industry](https://chrisabraham.net/category/industry.html): 4 articles
-- [Internet](https://chrisabraham.net/category/internet.html): 8 articles
-- [Introductions](https://chrisabraham.net/category/introductions.html): 2 articles
-- [Journal](https://chrisabraham.net/category/journal.html): 2 articles
+- [Industry](https://chrisabraham.net/category/industry.html): 5 articles
+- [infrastructure](https://chrisabraham.net/category/infrastructure.html): 1 article
+- [Internet](https://chrisabraham.net/category/internet.html): 11 articles
+- [internet law](https://chrisabraham.net/category/internet-law.html): 5 articles
+- [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
+- [Journal](https://chrisabraham.net/category/journal.html): 4 articles
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
+- [Legion Wargames](https://chrisabraham.net/category/legion-wargames.html): 2 articles
+- [Linux](https://chrisabraham.net/category/linux.html): 6 articles
+- [LLMO](https://chrisabraham.net/category/llmo.html): 1 article
+- [Local search](https://chrisabraham.net/category/local-search.html): 2 articles
+- [LoRa](https://chrisabraham.net/category/lora.html): 1 article
+- [Marketing](https://chrisabraham.net/category/marketing.html): 2 articles
 - [Markets](https://chrisabraham.net/category/markets.html): 1 article
+- [Mastodon](https://chrisabraham.net/category/mastodon.html): 2 articles
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
-- [Meta](https://chrisabraham.net/category/meta.html): 9 articles
+- [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 3 articles
+- [Meshtastic](https://chrisabraham.net/category/meshtastic.html): 1 article
+- [Meta](https://chrisabraham.net/category/meta.html): 15 articles
+- [Microsoft](https://chrisabraham.net/category/microsoft.html): 1 article
+- [military history](https://chrisabraham.net/category/military-history.html): 2 articles
+- [neuroscience](https://chrisabraham.net/category/neuroscience.html): 1 article
 - [NIMBY](https://chrisabraham.net/category/nimby.html): 1 article
 - [Nostalgia](https://chrisabraham.net/category/nostalgia.html): 1 article
-- [Nostalgia Dump](https://chrisabraham.net/category/nostalgia-dump.html): 2 articles
+- [Nostalgia Dump](https://chrisabraham.net/category/nostalgia-dump.html): 3 articles
+- [open source](https://chrisabraham.net/category/open-source.html): 5 articles
+- [OpenAI](https://chrisabraham.net/category/openai.html): 2 articles
 - [OpenAI Codex](https://chrisabraham.net/category/openai-codex.html): 5 articles
 - [Perception Management](https://chrisabraham.net/category/perception-management.html): 2 articles
 - [Personal Agents](https://chrisabraham.net/category/personal-agents.html): 3 articles
+- [photonics](https://chrisabraham.net/category/photonics.html): 1 article
 - [Pinebox](https://chrisabraham.net/category/pinebox.html): 3 articles
-- [Podcasting](https://chrisabraham.net/category/podcasting.html): 1 article
+- [Podcasting](https://chrisabraham.net/category/podcasting.html): 2 articles
 - [Podcasts](https://chrisabraham.net/category/podcasts.html): 2 articles
+- [policy](https://chrisabraham.net/category/policy.html): 1 article
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
+- [quantum](https://chrisabraham.net/category/quantum.html): 1 article
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 19 articles
+- [radio](https://chrisabraham.net/category/radio.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
 - [Reputation Management](https://chrisabraham.net/category/reputation-management.html): 2 articles
-- [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 2 articles
-- [SEO](https://chrisabraham.net/category/seo.html): 27 articles
-- [Social Media](https://chrisabraham.net/category/social-media.html): 1 article
-- [SpaceX](https://chrisabraham.net/category/spacex.html): 5 articles
-- [Technology](https://chrisabraham.net/category/technology.html): 1 article
-- [Television](https://chrisabraham.net/category/television.html): 6 articles
+- [robotics](https://chrisabraham.net/category/robotics.html): 8 articles
+- [science](https://chrisabraham.net/category/science.html): 2 articles
+- [Science Fiction](https://chrisabraham.net/category/science-fiction.html): 3 articles
+- [search](https://chrisabraham.net/category/search.html): 1 article
+- [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 3 articles
+- [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
+- [security](https://chrisabraham.net/category/security.html): 2 articles
+- [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
+- [SEO](https://chrisabraham.net/category/seo.html): 57 articles
+- [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
+- [social media](https://chrisabraham.net/category/social-media.html): 5 articles
+- [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
+- [Startups](https://chrisabraham.net/category/startups.html): 6 articles
+- [Technology](https://chrisabraham.net/category/technology.html): 2 articles
+- [Television](https://chrisabraham.net/category/television.html): 10 articles
 - [Tesla](https://chrisabraham.net/category/tesla.html): 3 articles
 - [The WELL](https://chrisabraham.net/category/the-well.html): 1 article
+- [Therapy](https://chrisabraham.net/category/therapy.html): 1 article
 - [ThinkPads](https://chrisabraham.net/category/thinkpads.html): 3 articles
+- [TikTok](https://chrisabraham.net/category/tiktok.html): 1 article
 - [Tutorials](https://chrisabraham.net/category/tutorials.html): 2 articles
+- [Ukraine](https://chrisabraham.net/category/ukraine.html): 1 article
+- [Universities](https://chrisabraham.net/category/universities.html): 1 article
 - [Upwork](https://chrisabraham.net/category/upwork.html): 3 articles
+- [Venture capital](https://chrisabraham.net/category/venture-capital.html): 1 article
 - [Virginia](https://chrisabraham.net/category/virginia.html): 1 article
-- [Web](https://chrisabraham.net/category/web.html): 1 article
+- [wargames](https://chrisabraham.net/category/wargames.html): 2 articles
+- [Web](https://chrisabraham.net/category/web.html): 2 articles
 - [Web publishing](https://chrisabraham.net/category/web-publishing.html): 1 article
 - [Web Standards](https://chrisabraham.net/category/web-standards.html): 4 articles
 - [Weblog](https://chrisabraham.net/category/weblog.html): 1 article
-- [Websites](https://chrisabraham.net/category/websites.html): 3 articles
-- [Work](https://chrisabraham.net/category/work.html): 6 articles
-- [Writing](https://chrisabraham.net/category/writing.html): 9 articles
+- [Websites](https://chrisabraham.net/category/websites.html): 4 articles
+- [Work](https://chrisabraham.net/category/work.html): 7 articles
+- [Writing](https://chrisabraham.net/category/writing.html): 10 articles
+- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 7 articles
 
 ## Wiki
 
-- [Adjutant](https://chrisabraham.net/wiki/adjutant.html) (edited 2026-10-18): Adjutant is the public, open-source version of Blackbox, names, clients, and data removed, meant to be read and borrowed.
+- [Adjutant](https://chrisabraham.net/wiki/adjutant.html) (edited 2026-12-02): Adjutant is the public, open-source version of Blackbox, names, clients, and data removed, meant to be read and borrowed.
 - [AI citations](https://chrisabraham.net/wiki/ai-citations.html) (edited 2026-11-16): AI citations are the source links inside AI answers. How they are placed, captioned and measured, and why this weblog calls citation the new ranking.
 - [AI editorial provenance and agent handoffs](https://chrisabraham.net/wiki/ai-editorial-provenance-and-handoffs.html) (edited 2026-10-17): A working standard for attributed AI writing, preserved human prompts, visible corrections, image provenance and reproducible coding-agent handoffs.
-- [AI Overviews and AI Mode](https://chrisabraham.net/wiki/ai-overviews-and-ai-mode.html) (edited 2026-11-16): How Google AI Overviews and AI Mode answer questions above the organic results, cite sources inline, and change what search visibility means.
-- [AI search visibility measurement methods](https://chrisabraham.net/wiki/ai-search-visibility-methods.html) (edited 2026-10-17): Repeatable methodology for tracking named entities, competitor citations, factual errors and differences among AI search and answer services.
+- [AI Overviews and AI Mode](https://chrisabraham.net/wiki/ai-overviews-and-ai-mode.html) (edited 2026-12-08): How Google AI Overviews and AI Mode answer questions above the organic results, cite sources inline, and change what search visibility means.
+- [AI search reporting ledgers](https://chrisabraham.net/wiki/ai-search-reporting-ledgers.html) (edited 2026-12-29): Separate provider AI impressions and citation counts, controlled answer observations, and business outcomes. Includes December 2026 reporting changes.
+- [AI search visibility measurement methods](https://chrisabraham.net/wiki/ai-search-visibility-methods.html) (edited 2026-12-29): Repeatable methodology for tracking named entities, competitor citations, factual errors and differences among AI search and answer services.
 - [AI visibility report](https://chrisabraham.net/wiki/ai-visibility-report.html) (edited 2026-10-16): A live, dated report from Chris Abraham's AI visibility tracker: sixteen questions to Claude, whether it names him, and which of his sites it cites.
 - [Answer engine optimization](https://chrisabraham.net/wiki/answer-engine-optimization.html) (edited 2026-11-16): Answer engine optimization defined: how SEO, AEO, GEO and AIO differ, what answer engines cite, and the practices this weblog tests and rejects.
-- [Blackbox](https://chrisabraham.net/wiki/blackbox.html) (edited 2026-11-16): Blackbox, or bb, is Chris Abraham's plain-English command-line secretary, built with Claude Code and running on his pinebox server since September 2026.
-- [Blackbox commands](https://chrisabraham.net/wiki/blackbox-commands.html) (edited 2026-10-28): Every command Blackbox knows, straight from bb help: tasks, minutes, briefs, email, Upwork, inbox, calendar, continuity, memory, and models.
+- [Blackbox](https://chrisabraham.net/wiki/blackbox.html) (edited 2026-12-02): Blackbox, or bb, is Chris Abraham's plain-English command-line secretary, built with Claude Code and running on his pinebox server since September 2026.
+- [Blackbox commands](https://chrisabraham.net/wiki/blackbox-commands.html) (edited 2026-12-01): Every command Blackbox knows, straight from bb help: tasks, minutes, briefs, email, Upwork, inbox, calendar, continuity, memory, and models.
 - [Build a personal weblog with AI](https://chrisabraham.net/wiki/build-a-personal-weblog-with-ai.html) (edited 2026-11-16): Evergreen instructions for building a 2004 style personal weblog with conversational AI, a tiny Python static site generator and GitHub Pages.
 - [Connections](https://chrisabraham.net/wiki/connections.html) (edited 2026-10-16): Every service Chris Abraham's AI tools can reach through MCP servers, APIs, and OAuth: Blackbox, Claude Code, Codex, Google, Upwork, Todoist, and GitHub.
+- [Google AI controls](https://chrisabraham.net/wiki/google-ai-controls.html) (edited 2026-12-29): Google gives a site three AI controls: a Search Console setting, the Google-Extended robots token, and snippet controls. Each governs a different thing.
 - [Indexing audit](https://chrisabraham.net/wiki/indexing-audit.html) (edited 2026-11-02): What an indexing audit examines in Search Console, robots files, sitemaps, internal links and backlinks, and the verdict and fix list it produces.
 - [MCP servers](https://chrisabraham.net/wiki/mcp-servers.html) (edited 2026-10-16): A cheat sheet of 59 official remote MCP server addresses, from Upwork and Basecamp to GitHub, Stripe, and Google, each tested live on October 16, 2026.
 - [Model Context Protocol](https://chrisabraham.net/wiki/model-context-protocol.html) (edited 2026-10-16): MCP, the Model Context Protocol, is the open standard that lets AI tools like Claude, ChatGPT, and Codex use other services. What it is and how it works.
@@ -287,5 +485,5 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Programmatic SEO](https://chrisabraham.net/wiki/programmatic-seo.html) (edited 2026-11-02): Programmatic SEO builds pages from a database and a template against long-tail search patterns: where it earns indexing, and how it fails.
 - [Set Up a Shared AI Memory With GitHub](https://chrisabraham.net/wiki/shared-ai-memory-with-github.html) (edited 2026-11-16): A practical guide to using a private GitHub repository for shared project files, reports and handoffs across AI tools and computers.
 - [Static weblog operations and publication checks](https://chrisabraham.net/wiki/static-weblog-operations.html) (edited 2026-11-16): Operational checklist for maintaining a Python-built GitHub Pages weblog, including deployment, navigation, feeds, metadata and indexing.
-- [Training and grounding](https://chrisabraham.net/wiki/training-and-grounding.html) (edited 2026-11-16): Training builds the next model from a site's pages. Grounding retrieves and cites pages inside an answer today. Why owners decide the two separately.
+- [Training and grounding](https://chrisabraham.net/wiki/training-and-grounding.html) (edited 2026-12-08): Training builds the next model from a site's pages. Grounding retrieves and cites pages inside an answer today. Why owners decide the two separately.
 - [Upwork verdicts](https://chrisabraham.net/wiki/upwork-verdicts.html) (edited 2026-10-16): The six verdicts Blackbox gives Upwork jobs, from FUCK NO to APPLY ALL THE CONNECTS, what each one means, and the order they are checked in.

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+<title id="t">A Roman legionnaire at Union Station, holding his shield</title>
+<desc id="d">A legionnaire with a crested helmet and cape holds a large eagle shield in both hands. From a small eye at floor level, a dotted sightline sneaks up and around the edge of the shield.</desc>
+<rect x="0" y="0" width="480" height="300" fill="#fdf6e3"/>
+<!-- arch of the Main Hall -->
+<g stroke="#333" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M40 268 L40 150 A200 130 0 0 1 440 150 L440 268" fill="#f2cc8f"/>
+<path d="M70 268 L70 160 A170 105 0 0 1 410 160 L410 268" fill="#fdf6e3"/>
+<path d="M20 268 L460 268"/>
+</g>
+<!-- legionnaire -->
+<g stroke="#333" stroke-width="3" fill="none" stroke-linecap="round">
+<!-- cape behind -->
+<path d="M196 108 L188 236 L292 236 L284 108" fill="#e4572e"/>
+<!-- legs below the shield bottom are hidden; sandalled feet peek out -->
+<path d="M222 236 L222 252 M258 236 L258 252"/>
+<path d="M210 258 L234 258 M246 258 L270 258"/>
+<!-- head and crested helmet -->
+<circle cx="240" cy="78" r="17" fill="#fff"/>
+<path d="M220 74 A20 20 0 0 1 260 74" fill="#adb5bd"/>
+<path d="M226 58 Q240 40 254 58" stroke="#e4572e" stroke-width="6"/>
+<!-- the great shield, feet to waist -->
+<path d="M196 118 L284 118 L284 190 Q284 232 240 240 Q196 232 196 190 Z" fill="#457b9d"/>
+<!-- eagle on the shield -->
+<path d="M240 150 L228 168 M240 150 L252 168 M240 150 L240 178" stroke="#f2cc8f" stroke-width="3"/>
+<path d="M216 158 Q240 146 264 158" stroke="#f2cc8f"/>
+<circle cx="240" cy="142" r="4" fill="#f2cc8f" stroke="none"/>
+<!-- both hands gripping the shield edges: the tell -->
+<circle cx="196" cy="150" r="6" fill="#fff"/>
+<circle cx="284" cy="150" r="6" fill="#fff"/>
+</g>
+<!-- the certain angle: dotted sightline from a small eye, around the shield's edge -->
+<g stroke="#333" fill="none" stroke-linecap="round">
+<path d="M96 246 Q180 210 252 196" stroke-dasharray="2 8" stroke-width="3"/>
+</g>
+<g stroke="#333" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M62 246 Q80 232 98 246 Q80 260 62 246 Z" fill="#fff"/>
+</g>
+<circle cx="80" cy="246" r="4" fill="#333"/>
+</svg>

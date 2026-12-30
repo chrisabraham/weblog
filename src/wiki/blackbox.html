@@ -1,7 +1,7 @@
 title: Blackbox
 seo_title: Blackbox: a plain-English AI secretary made with Claude Code
 description: Blackbox, or bb, is Chris Abraham's plain-English command-line secretary, built with Claude Code and running on his pinebox server since September 2026.
-updated: 2026-11-16
+updated: 2026-12-02
 categories: Blackbox, Projects
 infobox_title: Blackbox (bb)
 info.Type: Command-line secretary
@@ -9,7 +9,7 @@ info.First commit: September 30, 2026
 info.Runs on: [[Pinebox]]
 info.Language: Python 3, standard library core
 info.Built with: Claude Code; the continuity feature with OpenAI Codex
-info.Model backend: OpenAI GPT-5.6 Terra (Claude routing built, not switched on)
+info.Model backend: Claude (since December 1, 2026), with OpenAI as the automatic backup
 info.Data: SQLite, append-only records
 info.Source: Private repository
 info.Status: Active
@@ -43,11 +43,9 @@ info.Status: Active
 <p>Three timers run on [[Pinebox]]: a keepalive at 6:45 and 18:45 that renews the Upwork and Google sign-ins, the 11:45 PM day close, and a backup at about 3:30 AM that encrypts the database and writing folders, decrypts them again to verify, and pushes the snapshot to a private repository, keeping fourteen nights. The test suite runs the real command against fake Todoist, Upwork, and model servers in a throwaway home folder.</p>
 <h2>Open items</h2>
 <ul>
-<li>Send the September 30 bake-off picks and switch the backend to Claude.</li>
 <li>Let a model propose minutes and tasks from sentences that match no command, confirmed with <code>bb yes</code>.</li>
 <li>Handoff packets that package a problem for ChatGPT or another tool.</li>
 <li>A daily email digest.</li>
-<li>[[Adjutant]], the public version.</li>
 </ul>
 <h2>Lessons from early operation</h2>
 <p>The <a href="/2026/10/blackbox-a-few-weeks-in.html">first weeks of use</a> established the value of ending a briefing with a few immediately usable <code>next:</code> commands. A result that names an actual next action can bridge the gap between understanding work and starting it. The <a href="/2026/10/state-of-blackbox-october.html">October status report</a> also documented integration tests against fake services and a local record independent of a model's passing answer. The task manager remains the task authority; proposed external actions wait for human approval.</p>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">The MP3 herd moves out of GitHub Pages</title>
+<desc id="d">A little house labeled GitHub Pages behind a fence marked 1 GB, while a herd of MP3 file icons, one wearing a tiny cowboy hat, marches along a dotted trail toward a low sun.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#fdf6e3"/>
+<circle cx="1050" cy="520" r="90" fill="#f4a259"/>
+<path d="M0 560 Q 300 530 600 552 T 1200 548 V675 H0 Z" fill="#e8dcc0"/>
+<g stroke="#5b4a2f" stroke-width="5" fill="none" stroke-linecap="round">
+  <path d="M40 560 H470"/>
+  <path d="M70 505 V585 M180 505 V585 M290 505 V585 M400 505 V585"/>
+  <path d="M40 528 H470 M40 552 H470"/>
+</g>
+<g>
+  <path d="M120 505 L205 425 L290 505 Z" fill="#c75000"/>
+  <rect x="140" y="505" width="130" height="95" fill="#ffffff" stroke="#5b4a2f" stroke-width="5"/>
+  <rect x="185" y="545" width="40" height="55" fill="#16729e"/>
+  <text x="205" y="405" font-family="sans-serif" font-size="34" font-weight="bold" fill="#1b1b1b" text-anchor="middle">GitHub Pages</text>
+  <rect x="330" y="516" width="110" height="44" rx="6" fill="#ffffff" stroke="#5b4a2f" stroke-width="4"/>
+  <text x="385" y="548" font-family="sans-serif" font-size="30" font-weight="bold" fill="#c75000" text-anchor="middle">1 GB</text>
+</g>
+<path d="M480 600 Q 650 560 820 585 T 1150 560" stroke="#8a7a52" stroke-width="4" stroke-dasharray="2 16" stroke-linecap="round" fill="none"/>
+<g font-family="sans-serif" font-weight="bold" text-anchor="middle">
+  <g transform="translate(520 470)">
+    <rect x="0" y="0" width="86" height="108" rx="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="5"/>
+    <path d="M86 28 L60 0 L86 0 Z" fill="#dfe7ee"/>
+    <text x="43" y="62" font-size="26" fill="#c75000">MP3</text>
+    <text x="43" y="94" font-size="26" fill="#16729e">&#9835;</text>
+    <path d="M18 108 l-6 18 M68 108 l6 18" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(660 440)">
+    <rect x="0" y="0" width="86" height="108" rx="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="5"/>
+    <text x="43" y="62" font-size="26" fill="#c75000">MP3</text>
+    <text x="43" y="94" font-size="26" fill="#16729e">&#9835;</text>
+    <path d="M18 108 l-6 18 M68 108 l6 18" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M8 -8 Q 43 -34 78 -8 Q 43 -16 8 -8 Z" fill="#8a5a2b"/>
+    <rect x="30" y="-14" width="26" height="14" fill="#8a5a2b"/>
+  </g>
+  <g transform="translate(795 465) scale(0.85)">
+    <rect x="0" y="0" width="86" height="108" rx="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="5"/>
+    <text x="43" y="62" font-size="26" fill="#c75000">MP3</text>
+    <text x="43" y="94" font-size="26" fill="#16729e">&#9835;</text>
+    <path d="M18 108 l-6 18 M68 108 l6 18" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(915 485) scale(0.68)">
+    <rect x="0" y="0" width="86" height="108" rx="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="5"/>
+    <text x="43" y="62" font-size="26" fill="#c75000">MP3</text>
+    <text x="43" y="94" font-size="26" fill="#16729e">&#9835;</text>
+  </g>
+  <g transform="translate(1015 500) scale(0.5)">
+    <rect x="0" y="0" width="86" height="108" rx="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="5"/>
+    <text x="43" y="62" font-size="26" fill="#c75000">MP3</text>
+  </g>
+</g>
+<text x="70" y="90" font-family="sans-serif" font-size="36" font-weight="bold" fill="#1b1b1b">the herd moves out&#8230;</text>
+<text x="70" y="140" font-family="sans-serif" font-size="30" fill="#474d58">the text stays home.</text>
+</svg>

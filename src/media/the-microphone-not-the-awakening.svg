@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+<title id="t">A microphone and its congregation</title>
+<desc id="d">A microphone on a stand, its sound waves reaching a fiddler crab with one big claw, a jellyfish, and a small sea turtle.</desc>
+<rect x="0" y="0" width="480" height="300" fill="#fdf6e3"/>
+<!-- microphone -->
+<g stroke="#333" stroke-width="3" stroke-linecap="round">
+<rect x="96" y="60" width="44" height="84" rx="22" fill="#adb5bd"/>
+<path d="M84 118 a34 34 0 0 0 68 0" fill="none"/>
+<path d="M118 152 L118 210"/>
+<path d="M88 214 L148 214"/>
+<g stroke="#333" stroke-width="2"><path d="M104 84 h28 M104 102 h28 M104 120 h28"/></g>
+</g>
+<!-- sound waves -->
+<g stroke="#457b9d" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8">
+<path d="M168 84 a30 30 0 0 1 0 44"/>
+<path d="M186 70 a52 52 0 0 1 0 72"/>
+<path d="M204 56 a74 74 0 0 1 0 100"/>
+</g>
+<!-- fiddler crab -->
+<g stroke="#333" stroke-width="3" stroke-linecap="round">
+<ellipse cx="330" cy="230" rx="30" ry="16" fill="#e4572e"/>
+<circle cx="318" cy="212" r="4" fill="#333"/><circle cx="342" cy="212" r="4" fill="#333"/>
+<path d="M302 226 L282 208 M306 238 L288 244 M358 226 L376 214 M354 238 L370 246" fill="none"/>
+<path d="M356 214 a20 20 0 1 1 22 -14 a15 15 0 1 0 -22 14" fill="#e4572e"/>
+</g>
+<!-- jellyfish -->
+<g stroke="#333" stroke-width="3" stroke-linecap="round" fill="none">
+<path d="M392 84 a26 20 0 0 1 52 0 Z" fill="#cdb4db"/>
+<path d="M400 106 q4 16 -2 26 M414 108 q4 14 -2 24 M428 108 q4 16 -2 26 M442 106 q4 14 -2 22"/>
+</g>
+<!-- turtle -->
+<g stroke="#333" stroke-width="3" stroke-linejoin="round">
+<path d="M238 236 q26 -18 52 0 q-6 12 -26 12 q-20 0 -26 -12 Z" fill="#84a98c"/>
+<circle cx="296" cy="230" r="7" fill="#84a98c"/>
+<path d="M244 240 l-12 8 M284 240 l12 8" fill="none"/>
+<path d="M252 232 h24 M264 226 v14" stroke-width="2"/>
+</g>
+<text x="24" y="282" font-family="Georgia, serif" font-size="16" fill="#333">not the awakening—the microphone</text>
+</svg>

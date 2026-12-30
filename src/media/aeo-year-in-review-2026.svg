@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">AEO in 2026 doodle: one question, one answer box, three cited sources</title>
+<desc id="d">A hand-drawn style question at the top feeds one large answer box, and three citation cards stand underneath it, each with a check mark.</desc>
+<rect width="1200" height="675" fill="#fdfcf7"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M330 62 q270 -14 540 0 q14 120 0 128 q-270 14 -540 0 q-14 -120 0 -128 Z"/>
+<path d="M470 268 q130 -12 260 0 q12 150 0 300 q-130 12 -260 0 q-12 -150 0 -300 Z" fill="#fff8dc"/>
+<path d="M600 568 L600 606 M600 606 L560 640 M600 606 L640 640"/>
+<path d="M120 470 q110 -10 220 0 q10 110 0 118 q-110 10 -220 0 q-10 -110 0 -118 Z"/>
+<path d="M860 470 q110 -10 220 0 q10 110 0 118 q-110 10 -220 0 q-10 -110 0 -118 Z"/>
+<path d="M490 470 q110 -10 220 0 q10 110 0 118 q-110 10 -220 0 q-10 -110 0 -118 Z" fill="#eef6ee"/>
+<path d="M340 520 L470 520 M730 520 L860 520" stroke-dasharray="10 12"/>
+<path d="M168 512 l22 24 l44 -52 M538 512 l22 24 l44 -52 M908 512 l22 24 l44 -52" stroke="#2e7d32"/>
+</g>
+<g font-family="Verdana, Geneva, sans-serif" fill="#1a1a1a" text-anchor="middle">
+<text x="600" y="118" font-size="34" font-weight="bold">WHAT DOES IT COST?</text>
+<text x="600" y="158" font-size="24">one question, asked once</text>
+<text x="600" y="330" font-size="30" font-weight="bold">THE ANSWER</text>
+<text x="600" y="382" font-size="23">price, stated plainly,</text>
+<text x="600" y="416" font-size="23">on the page,</text>
+<text x="600" y="450" font-size="23">in the first lines</text>
+<text x="600" y="500" font-size="21" font-weight="bold">CITED</text>
+<text x="230" y="500" font-size="21" font-weight="bold">SOURCE</text>
+<text x="970" y="500" font-size="21" font-weight="bold">SOURCE</text>
+</g>
+</svg>

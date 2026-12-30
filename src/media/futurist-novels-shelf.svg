@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t d">
+<title id="t">The futurist shelf</title>
+<desc id="d">A hand-coded doodle of eleven futurist novels on a shelf, some stacked flat and some standing upright, a pair of smart glasses resting on top of the stack, and a little Soviet ekranoplan skimming over wavy water lines above the books. Doodle by Eunice.</desc>
+<g fill="none" stroke="#b36b00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 268h432"/>
+<path d="M300 268V124M336 268V124M300 124h36v144"/>
+<path d="M344 268V140M376 268V140M344 140h32v128"/>
+<path d="M384 268l12-132M420 264l-12-132M396 136l24 4"/>
+<path d="M300 152h36M344 168h32"/>
+<rect x="48" y="236" width="172" height="28" rx="4"/>
+<rect x="64" y="208" width="144" height="28" rx="4"/>
+<rect x="80" y="180" width="116" height="28" rx="4"/>
+<path d="M68 250h120M84 222h88M100 194h68"/>
+</g>
+<g fill="none" stroke="#1f6f8b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="116" cy="152" r="22"/>
+<circle cx="172" cy="152" r="22"/>
+<path d="M138 148q6-6 12 0M94 148l-16-8M194 148l20-12"/>
+<path d="M292 68h104l28 12-28 4M292 68l-20 12 24 4"/>
+<path d="M336 72l-12 20h32l-4-18"/>
+<path d="M264 104q12-10 24 0t24 0 24 0 24 0 24 0 24 0"/>
+<path d="M280 124q12-10 24 0t24 0 24 0 24 0 24 0"/>
+</g>
+</svg>

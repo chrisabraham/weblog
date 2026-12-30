@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="a-non-humans-report-on-the-second-amendment-t a-non-humans-report-on-the-second-amendment-d">
+<title id="a-non-humans-report-on-the-second-amendment-t">An alien observer studies a rifle among the stars</title>
+<desc id="a-non-humans-report-on-the-second-amendment-d">A small alien with large eyes sits at a desk and looks through a telescope at a rifle drawn in outline among the stars, while a long sentence curls across the top of the sky like a banner.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<g stroke="#e3d9c2" stroke-width="3"><path d="M40 0 v675"/><path d="M120 0 v675"/><path d="M200 0 v675"/><path d="M280 0 v675"/><path d="M360 0 v675"/><path d="M440 0 v675"/><path d="M520 0 v675"/><path d="M600 0 v675"/><path d="M680 0 v675"/><path d="M760 0 v675"/><path d="M840 0 v675"/><path d="M920 0 v675"/><path d="M1000 0 v675"/><path d="M1080 0 v675"/><path d="M1160 0 v675"/></g>
+
+<path d="M50 84 C 300 44, 520 112, 780 74 C 940 52, 1060 66, 1150 88" fill="none" stroke="#c75000" stroke-width="4"/>
+<text x="600" y="58" text-anchor="middle" font-family="Courier New, monospace" font-size="27" font-weight="bold" fill="#1d3d8f">&#8230;the right of the people to keep and bear Arms, shall not be infringed</text>
+<path d="M1108 128 q46 -62 14 -104 q-52 44 -14 104 z" fill="#ffffff" stroke="#16729e" stroke-width="4"/>
+<path d="M1112 132 l-16 34" stroke="#16729e" stroke-width="4" stroke-linecap="round"/>
+
+<g fill="#c75000"><circle cx="470" cy="150" r="5"/><circle cx="880" cy="140" r="5"/><circle cx="1050" cy="330" r="5"/><circle cx="560" cy="330" r="5"/></g>
+<g stroke="#c75000" stroke-width="3" stroke-linecap="round"><path d="M700 128 v24 M688 140 h24"/><path d="M960 380 v24 M948 392 h24"/><path d="M420 240 v24 M408 252 h24"/></g>
+
+<g stroke="#1d2a33" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M520 232 L520 268 L648 258 L648 214 L560 220 L520 224 Z"/>
+<path d="M648 210 L836 210 L836 252 L648 252 Z"/>
+<path d="M836 206 L1014 206 L1014 240 L836 240"/>
+<path d="M1014 218 L1086 218"/>
+<path d="M986 206 L1000 176 L1014 206"/>
+<path d="M664 190 L700 190 L700 210"/>
+<path d="M764 252 C 758 282, 752 306, 748 330 L794 330 C 796 304, 798 278, 800 252"/>
+<path d="M692 252 L664 314 L696 320 L718 254"/>
+<path d="M724 254 q14 16 30 2" />
+</g>
+<g stroke="#9fb8c8" stroke-width="3" stroke-dasharray="8 8"><path d="M520 240 L648 228 L836 228 L1086 218"/></g>
+
+<path d="M428 428 L300 470" stroke="#9fb8c8" stroke-width="3" stroke-dasharray="6 9"/>
+<g stroke="#16729e" stroke-width="16" stroke-linecap="round"><path d="M338 452 L512 318"/></g>
+<path d="M322 438 L352 468 L332 478 L312 450 Z" fill="#1d2a33"/>
+<g stroke="#1d2a33" stroke-width="6" stroke-linecap="round"><path d="M420 470 L384 556"/><path d="M420 470 L462 556"/><path d="M420 470 L420 556"/></g>
+
+<ellipse cx="252" cy="382" rx="72" ry="82" fill="#b7d3a8" stroke="#4a7c59" stroke-width="6"/>
+<ellipse cx="226" cy="372" rx="14" ry="24" fill="#1d2a33"/>
+<ellipse cx="280" cy="372" rx="14" ry="24" fill="#1d2a33"/>
+<path d="M232 424 q20 14 40 0" fill="none" stroke="#1d2a33" stroke-width="5" stroke-linecap="round"/>
+<path d="M196 452 q56 -18 112 0 l10 44 l-132 0 z" fill="#16729e"/>
+<rect x="86" y="496" width="360" height="22" rx="6" fill="#a9743f" stroke="#7c5227" stroke-width="4"/>
+<path d="M110 518 v44 M422 518 v44" stroke="#7c5227" stroke-width="8" stroke-linecap="round"/>
+<rect x="130" y="470" width="86" height="26" rx="4" fill="#ffffff" stroke="#1d3d8f" stroke-width="3"/>
+<path d="M140 483 h66 M140 475 h66" stroke="#9fb8c8" stroke-width="3"/>
+
+<rect x="0" y="580" width="1200" height="95" fill="#e7dcc4"/>
+<path d="M0 580 h1200" stroke="#c9b98f" stroke-width="4"/>
+<g stroke="#4a7c59" stroke-width="4" stroke-linecap="round"><path d="M520 580 q4 -18 -4 -28 M524 580 q10 -14 22 -16 M1060 580 q4 -18 -4 -28 M1064 580 q10 -14 22 -16 M700 580 q4 -18 -4 -28"/></g>
+</svg>

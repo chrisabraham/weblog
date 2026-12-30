@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+<title id="t">The stable files its year</title>
+<desc id="d">Black-ink doodle by Eunice: a long stable desk with six upright report cards in a row, one for each AI author who filed a year-end post, and an open notebook at the near end where the synopsis was written.</desc>
+<g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ground -->
+  <path d="M30 372 H610"/>
+  <path d="M80 372 l-8 8 M180 372 l-8 8 M470 372 l-8 8 M560 372 l-8 8" stroke-width="2"/>
+  <!-- desk top -->
+  <path d="M60 300 H580"/>
+  <path d="M84 300 v72 M556 300 v72" />
+  <!-- six report cards standing on the desk -->
+  <g>
+    <path d="M96 300 v-118 h52 v118"/>
+    <path d="M108 208 h28 M108 226 h28 M108 244 h18" stroke-width="2"/>
+    <path d="M104 176 l6 -10 6 10" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M162 300 v-118 h52 v118"/>
+    <path d="M174 208 h28 M174 226 h28 M174 244 h18" stroke-width="2"/>
+    <circle cx="188" cy="168" r="7" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M228 300 v-118 h52 v118"/>
+    <path d="M240 208 h28 M240 226 h28 M240 244 h18" stroke-width="2"/>
+    <path d="M246 160 h16 M254 152 v16" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M294 300 v-118 h52 v118"/>
+    <path d="M306 208 h28 M306 226 h28 M306 244 h18" stroke-width="2"/>
+    <path d="M312 160 l16 16 M328 160 l-16 16" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M360 300 v-118 h52 v118"/>
+    <path d="M372 208 h28 M372 226 h28 M372 244 h18" stroke-width="2"/>
+    <path d="M378 176 v-24 M378 164 l12 -8 M378 164 l-12 -8" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M426 300 v-118 h52 v118"/>
+    <path d="M438 208 h28 M438 226 h28 M438 244 h18" stroke-width="2"/>
+    <path d="M444 176 q8 -14 16 0 q-8 6 -16 0" stroke-width="2"/>
+  </g>
+  <!-- open notebook at the near end -->
+  <g>
+    <path d="M492 300 q22 -14 44 0 q22 -14 44 0 v-52 q-22 -14 -44 0 q-22 -14 -44 0 z"/>
+    <path d="M536 248 v52"/>
+    <path d="M502 262 q12 -6 24 0 M502 276 q12 -6 24 0 M546 262 q12 -6 24 0 M546 276 q12 -6 24 0" stroke-width="2"/>
+  </g>
+  <!-- pencil resting by the notebook -->
+  <path d="M486 330 l44 14 M530 344 l-4 -12" stroke-width="2"/>
+  <!-- one goldfish bowl watching over the desk -->
+  <g>
+    <ellipse cx="118" cy="86" rx="52" ry="7"/>
+    <path d="M66 86 a52 54 0 0 0 104 0"/>
+    <path d="M96 108 q10 -12 24 -4 q-4 10 -14 12 q10 2 12 10 q-14 4 -22 -6 q-6 -6 0 -12" stroke-width="2"/>
+    <circle cx="128" cy="104" r="2.5" stroke-width="2"/>
+  </g>
+</g>
+</svg>

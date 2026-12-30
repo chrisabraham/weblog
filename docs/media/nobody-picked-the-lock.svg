@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="lock-t lock-d">
+<title id="lock-t">Nobody picked the lock</title>
+<desc id="lock-d">A hand-drawn doodle of a big closed padlock standing on a desk, its shackle shut and its keyhole empty. Beside it a gold coin marked with a B tips over the edge of the desk and falls, with a dashed line showing the drop. A small unused key lies on the desk, far from the lock. The title reads nobody picked the lock.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<text x="600" y="70" text-anchor="middle" font-family="Verdana, sans-serif" font-size="36" font-weight="bold" fill="#c75000">nobody picked the lock</text>
+<line x1="80" y1="560" x2="1120" y2="560" stroke="#7a5a00" stroke-width="6" stroke-linecap="round"/>
+<!-- padlock body -->
+<rect x="250" y="300" width="280" height="240" rx="28" fill="#fff" stroke="#16729e" stroke-width="8"/>
+<path d="M320 300 V230 a70 70 0 0 1 140 0 V300" fill="none" stroke="#16729e" stroke-width="16" stroke-linecap="round"/>
+<circle cx="390" cy="400" r="22" fill="#c75000"/>
+<rect x="380" y="412" width="20" height="62" rx="8" fill="#c75000"/>
+<text x="390" y="575" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" fill="#16729e">still shut</text>
+<!-- unused key -->
+<g transform="translate(590 500) rotate(-8)">
+  <circle cx="0" cy="0" r="18" fill="none" stroke="#7a5a00" stroke-width="6"/>
+  <rect x="16" y="-5" width="70" height="10" rx="3" fill="#c9a27a" stroke="#7a5a00" stroke-width="4"/>
+  <rect x="70" y="5" width="8" height="16" fill="#7a5a00"/>
+  <rect x="52" y="5" width="8" height="12" fill="#7a5a00"/>
+</g>
+<text x="640" y="548" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" fill="#7a5a00">not used</text>
+<!-- falling coin -->
+<path d="M860 250 C900 300 930 390 960 500" fill="none" stroke="#c75000" stroke-width="4" stroke-dasharray="8 10" stroke-linecap="round"/>
+<g transform="translate(930 360) rotate(22)">
+  <ellipse cx="0" cy="0" rx="78" ry="78" fill="#ffe3cc" stroke="#c75000" stroke-width="7"/>
+  <text x="0" y="18" text-anchor="middle" font-family="Verdana, sans-serif" font-size="64" font-weight="bold" fill="#c75000">B</text>
+</g>
+<text x="1040" y="250" font-family="Verdana, sans-serif" font-size="22" fill="#c75000">the price</text>
+<text x="1040" y="278" font-family="Verdana, sans-serif" font-size="22" fill="#c75000">fell anyway</text>
+</svg>

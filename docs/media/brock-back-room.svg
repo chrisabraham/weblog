@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="brock-t brock-d">
+<title id="brock-t">The back room</title>
+<desc id="brock-d">A small desktop computer sits on a desk in a back room under a bare bulb, its screen reading still working. Beside it, a tall stack of envelopes is stamped unsubscribed, a short stack is labeled kept, and an emery board leans against the monitor. A sign on the open door reads back room.</desc>
+<rect width="1200" height="675" fill="#fdf8ee"/>
+<path d="M600 0 v70" stroke="#7a5a00" stroke-width="3"/>
+<path d="M578 70 h44 l-6 14 h-32 z" fill="#7a5a00"/>
+<circle cx="600" cy="102" r="20" fill="#ffe08a" stroke="#7a5a00" stroke-width="3"/>
+<g stroke="#e6b800" stroke-width="3" stroke-linecap="round"><path d="M560 110 l-22 8"/><path d="M640 110 l22 8"/><path d="M600 132 v20"/></g>
+<g fill="none" stroke="#7a9ab0" stroke-width="5"><path d="M60 600 V150 h200 V600"/></g>
+<path d="M260 150 l90 40 v380 l-90 30 z" fill="#fff" stroke="#7a9ab0" stroke-width="4"/>
+<rect x="88" y="200" width="144" height="56" rx="6" fill="#fff" stroke="#c75000" stroke-width="3"/>
+<text x="160" y="236" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#c75000">back room</text>
+<path d="M380 470 h660 M420 470 v130 M1000 470 v130" stroke="#7a5a00" stroke-width="8" stroke-linecap="round"/>
+<g fill="#fff" stroke="#16729e" stroke-width="6" stroke-linejoin="round">
+<rect x="560" y="250" width="260" height="180" rx="14"/>
+<path d="M660 430 h60 l20 40 h-100 z"/>
+</g>
+<text x="690" y="335" text-anchor="middle" font-family="Courier New, monospace" font-size="26" font-weight="bold" fill="#2e7d32">still</text>
+<text x="690" y="368" text-anchor="middle" font-family="Courier New, monospace" font-size="26" font-weight="bold" fill="#2e7d32">working_</text>
+<g transform="rotate(14 845 380)"><rect x="832" y="300" width="22" height="168" rx="10" fill="#c9a27a" stroke="#7a5a00" stroke-width="3"/><path d="M836 316 v136 M842 316 v136 M848 316 v136" stroke="#8a6440" stroke-width="2" stroke-dasharray="3 5"/></g>
+<g fill="#fff" stroke="#7a9ab0" stroke-width="3">
+<rect x="420" y="430" width="110" height="38"/><rect x="424" y="392" width="110" height="38"/><rect x="418" y="354" width="110" height="38"/><rect x="426" y="316" width="110" height="38"/><rect x="420" y="278" width="110" height="38"/><rect x="424" y="240" width="110" height="38"/><rect x="420" y="202" width="110" height="38"/>
+</g>
+<g stroke="#7a9ab0" stroke-width="2" fill="none"><path d="M420 202 l55 20 l55 -20 M424 240 l55 20 l55 -20 M418 354 l55 20 l55 -20"/></g>
+<rect x="404" y="150" width="140" height="40" rx="4" fill="none" stroke="#c75000" stroke-width="4" transform="rotate(-9 474 170)"/>
+<text x="474" y="178" text-anchor="middle" transform="rotate(-9 474 170)" font-family="Verdana, sans-serif" font-size="18" font-weight="bold" fill="#c75000">UNSUBSCRIBED</text>
+<g fill="#fff" stroke="#2e7d32" stroke-width="3"><rect x="900" y="432" width="100" height="36"/><rect x="904" y="396" width="100" height="36"/></g>
+<text x="952" y="380" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#2e7d32">kept</text>
+<g font-family="Verdana, sans-serif" font-size="13" fill="#2e7d32"><text x="912" y="456">receipts</text><text x="914" y="420">real people</text></g>
+<text x="710" y="640" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#16729e">225 of 227 · two need a login · nothing deleted</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Generative engine optimization year in review 2026 doodle</title>
+<desc id="d">A hand-drawn generative engine reading a stack of plain web pages and handing back one answer with three citation links attached to its sentences.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#eef2fb"/>
+<g stroke="#222" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="90" y="150" width="300" height="380" fill="#ffffff"/>
+<line x1="130" y1="220" x2="350" y2="220" stroke-width="4"/>
+<line x1="130" y1="280" x2="350" y2="280" stroke-width="4"/>
+<line x1="130" y1="340" x2="310" y2="340" stroke-width="4"/>
+<line x1="130" y1="400" x2="350" y2="400" stroke-width="4"/>
+<rect x="120" y="120" width="300" height="380" fill="#fff8e1"/>
+<line x1="160" y1="190" x2="380" y2="190" stroke-width="4"/>
+<line x1="160" y1="250" x2="380" y2="250" stroke-width="4"/>
+<line x1="160" y1="310" x2="340" y2="310" stroke-width="4"/>
+<line x1="160" y1="370" x2="380" y2="370" stroke-width="4"/>
+<line x1="160" y1="430" x2="320" y2="430" stroke-width="4"/>
+</g>
+<g stroke="#222" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="600" cy="300" r="110" fill="#dbeafe"/>
+<circle cx="565" cy="280" r="14" fill="#222"/>
+<circle cx="635" cy="280" r="14" fill="#222"/>
+<path d="M565 345 C 590 365, 610 365, 635 345"/>
+<path d="M600 190 L600 130"/>
+<circle cx="600" cy="115" r="16" fill="#e6a817"/>
+<path d="M390 300 C 450 300, 470 300, 490 300"/>
+<path d="M710 300 C 750 300, 770 300, 810 300"/>
+</g>
+<g stroke="#222" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="810" y="150" width="320" height="330" rx="14" fill="#ffffff"/>
+<line x1="850" y1="225" x2="1090" y2="225" stroke-width="4"/>
+<line x1="850" y1="285" x2="1090" y2="285" stroke-width="4"/>
+<line x1="850" y1="345" x2="1020" y2="345" stroke-width="4"/>
+<rect x="850" y="395" width="52" height="34" fill="#87b5d6"/>
+<rect x="935" y="395" width="52" height="34" fill="#b3541e"/>
+<rect x="1020" y="395" width="52" height="34" fill="#87b5d6"/>
+</g>
+<g font-family="Verdana, sans-serif" fill="#222">
+<text x="130" y="90" font-size="30">The record: pages, facts, dates.</text>
+<text x="815" y="90" font-size="30">The answer, with its citations.</text>
+<text x="300" y="610" font-size="28" fill="#555">The engine reads the record first. The citation comes second.</text>
+</g>
+</svg>

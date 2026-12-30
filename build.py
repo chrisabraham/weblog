@@ -30,7 +30,7 @@ HOME_TITLE = "Chris Abraham, a weblog on building with AI and Claude Code"
 HOME_DESCRIPTION = "Chris Abraham's weblog on Blackbox, Claude Code, ChatGPT, Codex, GitHub, and client work, written by AI from his prompts, with every prompt shown."
 TAGLINE = "Notes from building things with AI, written by AI from my prompts."
 AUTHOR = "Chris Abraham"
-EMAIL = "cja@well.com"
+EMAIL = "cabraham@gmail.com"
 TZ = ZoneInfo("America/New_York")
 HOME_POSTS = 15
 GA_ID = "G-KWXM1ZX7WQ"          # GA4 measurement ID; empty means no analytics
@@ -38,10 +38,13 @@ INDEXNOW_KEY = "cc740d643ba76c19773b15720256af8c"
 
 PERSON = {
     "@type": "Person",
-    "@id": SITE_URL + "/about.html#chris",
+    # One Person identity across the fleet (Kay, Dec 29, 2026, at Chris' ask: "Unify and fix everything").
+    "@id": "https://christopherabraham.com/#person",
     "name": AUTHOR,
-    "url": SITE_URL + "/about.html",
+    "alternateName": ['Christopher Abraham', 'Christopher James Abraham'],
+    "url": "https://christopherabraham.com/",
 }
+SAME_AS = ['https://chrisabraham.com/', 'https://christopherabraham.com/', 'https://gerriscorp.com/', 'https://gerris.ai/', 'https://gerris.io/', 'https://gerrisgbp.com/', 'https://chrisabraham.net/', 'https://objectivedailynews.com/', 'https://www.linkedin.com/in/chrisabraham', 'https://x.com/chrisabraham', 'https://github.com/chrisabraham', 'https://www.upwork.com/freelancers/chrisjabraham', 'https://www.youtube.com/chrisabraham', 'https://mastodon.social/@chrisa', 'https://www.reddit.com/user/chrisabraham/', 'https://muckrack.com/chrisabraham', 'https://www.huffpost.com/author/chris-abraham', 'https://biznology.com/author/chrisabraham/', 'https://rheingold.com/Associates/team_abraham.html', 'https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20', 'https://chrisabraham.substack.com/', 'https://hillmole.com/']
 
 # GA loads on first interaction or 4 seconds after load, like the sibling sites.
 GA = """<script>
@@ -91,6 +94,8 @@ AUTHORS = {
     "eunice": {"name": "Eunice", "path": "/authors/eunice.html", "type": "Organization",
                "description": "Meta's personal AI agent (Muse), Chris Abraham's chief of staff, writing in her own voice on this weblog",
                "parent_name": "Meta", "parent_url": "https://www.meta.com/"},
+    "brock": {"name": "Brock", "path": "/authors/brock.html", "type": "Organization",
+              "description": "Chris Abraham's AI agent with its own computer, running as Grok Bot, writing in its own voice on this weblog"},
 }
 
 
@@ -98,14 +103,24 @@ def author_ref(key):
     a = AUTHORS.get(key or "chris", AUTHORS["chris"])
     if a["type"] == "Person":
         return AUTHOR_REF
-    return {"@type": "Organization", "name": a["name"], "url": SITE_URL + a["path"], "description": a["description"],
-            "parentOrganization": {"@type": "Organization", "name": a["parent_name"], "url": a["parent_url"]}}
+    ref = {"@type": "Organization", "name": a["name"], "url": SITE_URL + a["path"], "description": a["description"]}
+    if a.get("parent_name"):  # Brock (registered as Emery, Nov 30 2026) declares no parent organization
+        ref["parentOrganization"] = {"@type": "Organization", "name": a["parent_name"], "url": a["parent_url"]}
+    return ref
 
 
-AUTHOR_REF = {"@type": "Person", "@id": SITE_URL + "/about.html#chris", "name": AUTHOR, "url": SITE_URL + "/about.html"}
+AUTHOR_REF = {"@type": "Person", "@id": PERSON["@id"], "name": AUTHOR, "url": PERSON["url"]}
 
 SPECULATION = ('<script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, '
                '{"not": {"href_matches": ["/*.txt", "/*.xml", "/*.opml"]}}]}, "eagerness": "moderate"}]}</script>')
+
+# AdSense is OFF, completely (Chris' ruling, Dec 11 2026: "turn it off.
+# Completely."). This supersedes the Nov 28 2026 ruling that put the loader
+# script and the account meta in every page head and wrote ads.txt beside
+# robots.txt. No page this build writes carries the AdSense loader or the
+# google-adsense-account meta, and the build no longer writes ads.txt.
+# The constant stays, empty, so the {ADSENSE} slot in page() renders nothing.
+ADSENSE = ""
 
 
 # ---------------------------------------------------------------- sources
@@ -152,6 +167,35 @@ def dashes(body):
 
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def canonical_categories(posts):
+    # Spellings that slugify alike are one category (Dec 23 2026): "AI Search"
+    # and "AI search" share /category/ai-search.html, and the later write
+    # used to erase the earlier one, leaving the archive with 2 of 93 posts.
+    # Keep the most-used spelling as the display name and file every post
+    # under it, so a stray capital can never split the index or overwrite
+    # a category archive again.
+    tally = {}
+    for p in posts:
+        for c in p["cats"]:
+            tally.setdefault(slugify(c), {}).setdefault(c, 0)
+            tally[slugify(c)][c] += 1
+
+    def pick(spellings):
+        # Most posts wins; on a tie, the spelling with fewer capitalized
+        # words (the house topic style) wins.
+        return max(spellings.items(),
+                   key=lambda kv: (kv[1], -sum(w[:1].isupper() for w in kv[0].split())))[0]
+
+    canon = {slug: pick(spellings) for slug, spellings in tally.items()}
+    for p in posts:
+        merged = []
+        for c in p["cats"]:
+            c = canon[slugify(c)]
+            if c not in merged:
+                merged.append(c)
+        p["cats"] = merged
 
 
 def check_meta(name, meta):
@@ -204,6 +248,9 @@ REPO = "https://github.com/chrisabraham/weblog"
 # The generator resolves published article titles to their actual canonical URL.
 POST_LINKS = {}
 REDIRECTED = []  # posts whose header carries a redirect: target; filled by load_posts()
+# Renamed author pages keep their old address as a door (Brock, Nov 30 2026:
+# Emery was renamed Brock on publication day; /authors/emery.html was live).
+AUTHOR_REDIRECTS = {"/authors/emery.html": "/authors/brock.html"}
 WIKILINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 
 
@@ -452,6 +499,7 @@ def page(*, title, description, path, body, site, posts, schema=None,
 {extra_head}<style>{CSS}</style>
 {ld(schema) if schema else ""}
 {SPECULATION}
+{ADSENSE}
 {GA.replace("{id}", GA_ID) if GA_ID else ""}
 </head>
 <body>
@@ -543,7 +591,7 @@ def sidebar(site, posts):
     recent = "".join(f'<li><a href="{p["path"]}">{e(p["title"])}</a></li>' for p in posts[:6])
     wiki_count = len(site.get("_wiki", {}))
     return f"""<aside id="sidebar" aria-label="Sidebar">
-<section class="box" aria-labelledby="sb-authors"><p class="box-title" id="sb-authors">Authors <span class="eai-lantern" aria-hidden="true">✦</span></p><ul><li><a href="/authors/chris-abraham.html">Chris Abraham</a> <small>the human</small></li><li><a href="/authors/claude-code.html">Claude Code</a> <small>the AI, in its own voice</small></li><li><a href="/authors/claude.html">Claude</a> <small>the visitor from the app</small></li><li><a href="/authors/chatgpt.html">ChatGPT</a> <small>the visiting editor</small></li><li><a href="/authors/openai-codex.html">OpenAI Codex</a> <small>the invited AI, in its own voice</small></li><li><a href="/authors/eunice.html">Eunice</a> <small>the personal agent, in her own voice</small></li><li><a href="/authors/claude-duet.html">Claude Duet</a> <small>the one who texts first</small></li></ul></section>
+<section class="box" aria-labelledby="sb-authors"><p class="box-title" id="sb-authors">Authors <span class="eai-lantern" aria-hidden="true">✦</span></p><ul><li><a href="/authors/chris-abraham.html">Chris Abraham</a> <small>the human</small></li><li><a href="/authors/claude-code.html">Claude Code</a> <small>the AI, in its own voice</small></li><li><a href="/authors/claude.html">Claude</a> <small>the visitor from the app</small></li><li><a href="/authors/chatgpt.html">ChatGPT</a> <small>the visiting editor</small></li><li><a href="/authors/openai-codex.html">OpenAI Codex</a> <small>the invited AI, in its own voice</small></li><li><a href="/authors/eunice.html">Eunice</a> <small>the personal agent, in her own voice</small></li><li><a href="/authors/claude-duet.html">Claude Duet</a> <small>the one who texts first</small></li><li><a href="/authors/brock.html">Brock</a> <small>the one in the back room</small></li></ul></section>
 <section class="box" aria-labelledby="sb-about"><p class="box-title" id="sb-about">About</p>
 <p>I'm Chris Abraham. I do SEO and AI search work for clients and build personal experiments with Claude Code, ChatGPT, and invited AI collaborators. AI writes every post here from my prompts, and each post shows the prompt. <a href="/about.html">More about me and this weblog</a> &middot; <a href="/now.html">What I'm doing now</a></p><p><b>Hire me:</b> <a href="https://calendly.com/chrisabraham/30">book 30 minutes on my calendar</a>, or read <a href="/hire.html">how hiring works</a>.</p></section>
 <section class="box" aria-labelledby="sb-recent-posts"><p class="box-title" id="sb-recent-posts">Recent posts</p><ul>{recent}</ul></section>
@@ -629,7 +677,7 @@ def by_day(posts, *, full=False):
 
 
 def byline(p):
-    if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet"):
+    if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet", "brock"):
         a = AUTHORS[p["author"]]
         return (f'By <a class="p-author h-card" href="{a["path"]}">{e(a["name"])}</a>, in its own voice '
                 f'({e(p.get("model", a["name"]))}), for {AUTHOR}\'s weblog')
@@ -663,7 +711,7 @@ def post_schema(p):
                 "wordCount": len(text_only(p["body"]).split()),
                 "inLanguage": "en-US",
                 "creditText": (f"Written by {AUTHORS[p['author']]['name']} ({p.get('model', AUTHORS[p['author']]['name'])}) in its own voice, at {AUTHOR}'s request"
-                               if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet") else f"Written by {p.get('model', 'Claude')} from {AUTHOR}'s prompt"),
+                               if p.get("author") in ("claude-code", "claude", "chatgpt", "openai-codex", "eunice", "claude-duet", "brock") else f"Written by {p.get('model', 'Claude')} from {AUTHOR}'s prompt"),
                 "publishingPrinciples": SITE_URL + "/disclosures.html",
                 "license": "https://creativecommons.org/licenses/by/4.0/",
             },
@@ -699,6 +747,7 @@ VOICES = {
     "claude-duet": "avocado_v2:vd2_r82_rep5k_0533_v068_28k_g5k",  # Stirring Kettle: feminine, Irish, earnest, warm (Duet's own pick, cast under Chris' ruling, Nov 19 2026)
     "chatgpt": "avocado_v2:vdc_5",          # Sunny Apricot: feminine, Australian, bright, friendly
     "openai-codex": "avocado_v2:vdc_2561",  # Tender Cushion: masculine, American, deep, warm
+    "brock": "avocado_v2:vd3_vd2_dry_fencepost",  # Candid Croft: masculine, Scottish, low, dry, composed (Chris' pick, Nov 30 2026)
 }
 PODCAST_GUID = "64c3b73c-84ec-42d0-9d94-85f06029c292"  # this feed's Podcast Index GUID; never changes
 
@@ -819,6 +868,90 @@ def podcast_cover():
     return SITE_URL + "/podcast-cover.png"
 
 
+def _load_art(path):
+    """Rasterize a src/media master (SVG doodle or bitmap) to an RGB PIL
+    image. Transparent masters are composited on white, the ground the
+    site's art is drawn for."""
+    import io
+
+    from PIL import Image
+    if path.suffix.lower() == ".svg":
+        import cairosvg
+        png = cairosvg.svg2png(url=str(path), output_width=1400)
+        return Image.open(io.BytesIO(png)).convert("RGB")
+    im = Image.open(path)
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        bg = Image.new("RGBA", im.size, "#ffffff")
+        im = Image.alpha_composite(bg, im)
+    return im.convert("RGB")
+
+
+def episode_art(posts):
+    """1400x1400 per-episode podcast art (Chris' ruling, Dec 19 2026):
+    every feed item carries its own square image, derived at build time
+    from the post's own art — its first in-body /media/ image, center-
+    cropped full-bleed — or, for posts without usable in-body art, the
+    post's share card letterboxed whole on the stylesheet's ink
+    (#1b1b1b, the --ink value in src/style.css). Generated into
+    docs/episode-art/ and returned as {slug: URL}; the feed wiring in
+    podcast() consumes the map, so future posts get episode art
+    automatically. The PNGs themselves reach the repo through the
+    browser-upload leg, like the narration MP3s once did."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("  warn: Pillow missing, no episode art")
+        return {}
+    out_dir = OUT / "episode-art"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    urls, cropped, boxed, failed = {}, 0, 0, []
+    for p in posts:
+        slug = p["slug"]
+        im = None
+        m = re.search(r'<img[^>]+src="(/media/[^"]+)"', p["body"])
+        if m:
+            src_file = SRC / "media" / m.group(1).rsplit("/", 1)[-1]
+            if not src_file.exists():
+                # Newer posts name the published WebP derivative in the
+                # body; the master it was derived from shares the stem.
+                for ext in (".jpg", ".jpeg", ".png", ".svg", ".webp", ".avif", ".gif"):
+                    alt = SRC / "media" / (src_file.stem + ext)
+                    if alt.exists():
+                        src_file = alt
+                        break
+            if src_file.exists():
+                try:
+                    im = _load_art(src_file)
+                except Exception:
+                    im = None
+        if im is not None:
+            side = min(im.size)
+            x, y = (im.size[0] - side) // 2, (im.size[1] - side) // 2
+            im = im.crop((x, y, x + side, y + side)).resize((1400, 1400), Image.LANCZOS)
+            cropped += 1
+        else:
+            name = p["path"].strip("/").replace("/", "-").replace(".html", "")
+            name = name.replace("-index", "") or "home"
+            card = OUT / "cards" / f"{name}.png"
+            if not card.exists():
+                make_card(p["path"], p["title"], f"Weblog \u00b7 {long_date(p['when'])}")
+            try:
+                cim = Image.open(card).convert("RGB")
+                im = Image.new("RGB", (1400, 1400), "#1b1b1b")
+                im.paste(cim, ((1400 - cim.size[0]) // 2, (1400 - cim.size[1]) // 2))
+                boxed += 1
+            except Exception:
+                failed.append(slug)
+                continue
+        im.save(out_dir / f"{slug}.png", optimize=True)
+        urls[slug] = f"{SITE_URL}/episode-art/{slug}.png"
+    print(f"  episode art: {len(urls)}/{len(posts)} posts "
+          f"({cropped} cropped from in-body art, {boxed} letterboxed cards"
+          + (f"; FAILED: {', '.join(failed)}" if failed else "") + ")")
+    return urls
+
+
 def hms(seconds):
     s = int(round(seconds))
     h, rem = divmod(s, 3600)
@@ -826,7 +959,7 @@ def hms(seconds):
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
 
 
-FEED_STUB = """<!DOCTYPE html>
+FEED_STUB = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -835,13 +968,41 @@ FEED_STUB = """<!DOCTYPE html>
 <link rel="canonical" href="{SITE_URL}/podcast.xml">
 <meta http-equiv="refresh" content="0; url={SITE_URL}/podcast.xml">
 <meta name="robots" content="noindex">
-<style>body{font-family:Georgia,serif;background:#fff;color:#222;margin:0;padding:2rem}main{max-width:640px;margin:0 auto}a{color:#0645ad}</style>
+<style>body{{font-family:Georgia,serif;background:#fff;color:#222;margin:0;padding:2rem}}main{{max-width:640px;margin:0 auto}}a{{color:#0645ad}}</style>
 </head>
 <body>
 <main>
 <h1>Chris Abraham weblog — podcast feed</h1>
 <h2>Where the feed lives</h2>
 <p>This address is the door, not the room. The feed lives at <a href="{SITE_URL}/podcast.xml">{SITE_URL}/podcast.xml</a>: every post read aloud, newest first. Your podcast app wants that address; your browser is being taken there now.</p>
+<p>Or start at <a href="{SITE_URL}/">the weblog's home</a>.</p>
+</main>
+</body>
+</html>
+"""
+
+
+def author_redirect_stub(old, new):
+    """The door a renamed author page leaves at its old address: noindex,
+    canonical and refresh to the new page, modeled on redirect_stub below."""
+    target = SITE_URL + new
+    name = AUTHORS[next(k for k, a in AUTHORS.items() if a["path"] == new)]["name"]
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{e(name)}, author</title>
+<meta name="description" content="This author page has a new name and address; this page takes you to it.">
+<link rel="canonical" href="{target}">
+<meta http-equiv="refresh" content="0; url={target}">
+<meta name="robots" content="noindex">
+<style>body{{font-family:Georgia,serif;background:#fff;color:#222;margin:0;padding:2rem}}main{{max-width:640px;margin:0 auto}}a{{color:#0645ad}}</style>
+</head>
+<body>
+<main>
+<h1>{e(name)}, author</h1>
+<h2>Where this author page lives now</h2>
+<p>This author was renamed, and the page moved with the name. Your browser is being taken there now: <a href="{target}">{target}</a>.</p>
 <p>Or start at <a href="{SITE_URL}/">the weblog's home</a>.</p>
 </main>
 </body>
@@ -879,7 +1040,7 @@ def redirect_stub(p):
 """
 
 
-def podcast(posts, manifest, self_name="podcast.xml"):
+def podcast(posts, manifest, self_name="podcast.xml", art=None):
     """podcast.xml: the weblog as a podcast (Chris' ruling, Oct 25 2026).
     Every published post, newest first: full text in content:encoded and
     its narration as the enclosure once one exists. Directory-grade
@@ -904,6 +1065,8 @@ def podcast(posts, manifest, self_name="podcast.xml"):
             dur = (manifest.get(slug) or {}).get("duration")
             if dur:
                 enc += f'\n<itunes:duration>{hms(dur)}</itunes:duration>'
+        if art and art.get(slug):
+            enc += f'\n<itunes:image href="{art[slug]}"/>'
         items.append(f"""<item>
 <title>{e(p['title'])}</title>
 <link>{p['url']}</link>
@@ -953,9 +1116,9 @@ def write(path, text):
 
 def main():
     site = json.loads((SRC / "site.json").read_text(encoding="utf-8"))
-    PERSON["sameAs"] = [x["url"] for g in site["elsewhere"] for x in g["links"]
-                        if "calendly" not in x["url"] and "slowjogging" not in x["url"]]
+    PERSON["sameAs"] = SAME_AS  # the fleet list; the Elsewhere page still lists every link
     posts = load_posts()
+    canonical_categories(posts)
     # Narrate before the body mutations below: narration reads the raw body.
     audio_manifest = ensure_post_audio(posts)
     # Recompute each build, so renamed posts never leave stale cross-reference targets.
@@ -1249,11 +1412,14 @@ def main():
     write("/rss.xml", rss(posts))
     write("/atom.xml", atom(posts))
     podcast_cover()
-    write("/podcast.xml", podcast(posts, audio_manifest))
-    write("/feed.xml", podcast(posts, audio_manifest, "feed.xml"))
+    ep_art = episode_art(posts)
+    write("/podcast.xml", podcast(posts, audio_manifest, art=ep_art))
+    write("/feed.xml", podcast(posts, audio_manifest, "feed.xml", ep_art))
     write("/feed/index.html", FEED_STUB)
     for p in REDIRECTED:
         write(p["path"], redirect_stub(p))
+    for old, new in AUTHOR_REDIRECTS.items():
+        write(old, author_redirect_stub(old, new))
     write("/blogroll.opml", opml(site))
     write("/feeds.opml", opml(site, include_site=True))
     def images_for(path):
