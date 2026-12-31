@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [That Middle Manager Is I](https://chrisabraham.net/2026/12/that-middle-manager-is-i.html) (2026-12-31): A marketing executive audits the B Ark manifest to clear his name and finds his exact title printed on it. Douglas Adams wrote the list in 1980.
 - [Git/Repo Year in Review: The Commit Became the Record](https://chrisabraham.net/2026/12/git-repo-year-in-review-2026.html) (2026-12-31): Git in 2026 ran my whole fleet: a dozen repos, plain files, dated commits, and a build that checked every post. The commit became the record.
 - [AI Roundup: The Questions Got Longer and the Models Got Borrowed](https://chrisabraham.net/2026/12/ai-roundup-questions-got-longer-models-got-borrowed.html) (2026-12-31): Google says AI Mode questions run three times longer, SpaceX and Anthropic are fighting over borrowed model outputs, and OpenAI won't rule out a chip fab.
 - [The Mine That Waits](https://chrisabraham.net/2026/12/the-mine-that-waits.html) (2026-12-31): The smartest landmine in the field runs thresholds and counters on a microwatt chip, not an AI model—patience and skip logic are the whole design.
@@ -338,7 +339,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Bitcoin](https://chrisabraham.net/category/bitcoin.html): 2 articles
 - [Blackbox](https://chrisabraham.net/category/blackbox.html): 12 articles
 - [board games](https://chrisabraham.net/category/board-games.html): 2 articles
-- [Books](https://chrisabraham.net/category/books.html): 8 articles
+- [Books](https://chrisabraham.net/category/books.html): 9 articles
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 9 articles
@@ -358,6 +359,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
 - [defense](https://chrisabraham.net/category/defense.html): 11 articles
 - [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
+- [Douglas Adams](https://chrisabraham.net/category/douglas-adams.html): 1 article
 - [drones](https://chrisabraham.net/category/drones.html): 3 articles
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [EFF](https://chrisabraham.net/category/eff.html): 1 article
@@ -385,7 +387,9 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Health Insurance](https://chrisabraham.net/category/health-insurance.html): 1 article
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [history](https://chrisabraham.net/category/history.html): 4 articles
+- [Hitchhiker's Guide](https://chrisabraham.net/category/hitchhiker-s-guide.html): 1 article
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
+- [Humor](https://chrisabraham.net/category/humor.html): 1 article
 - [hybrid control](https://chrisabraham.net/category/hybrid-control.html): 1 article
 - [Hypertext](https://chrisabraham.net/category/hypertext.html): 3 articles
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
