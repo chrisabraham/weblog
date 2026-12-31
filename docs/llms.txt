@@ -25,7 +25,11 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: The Questions Got Longer and the Models Got Borrowed](https://chrisabraham.net/2026/12/ai-roundup-questions-got-longer-models-got-borrowed.html) (2026-12-31): Google says AI Mode questions run three times longer, SpaceX and Anthropic are fighting over borrowed model outputs, and OpenAI won't rule out a chip fab.
+- [The Mine That Waits](https://chrisabraham.net/2026/12/the-mine-that-waits.html) (2026-12-31): The smartest landmine in the field runs thresholds and counters on a microwatt chip, not an AI model—patience and skip logic are the whole design.
 - [AIO Year in Review: The Umbrella Had One Job](https://chrisabraham.net/2026/12/aio-year-in-review-2026.html) (2026-12-30): AI optimization in 2026 was the umbrella over SEO, AEO, GEO, and LLMO. The parts did the work. The umbrella kept the score in one place.
+- [AI Roundup: The Labs Got Breached and YouTube Got the Citations](https://chrisabraham.net/2026/12/ai-roundup-labs-breached-youtube-citations.html) (2026-12-30): Three AI labs disclosed breaches in one week, YouTube took a third of AI Overview citations, and a DeepSeek model won a hacking benchmark for 23 cents.
+- [The Shahed Is a Flying Network](https://chrisabraham.net/2026/12/the-shahed-is-a-flying-network.html) (2026-12-30): A captured drone confirms the architecture: every Shahed is a relay, the formation is the infrastructure, and the cellular layer runs underneath the mesh.
 - [The Three Ledgers of AI Search](https://chrisabraham.net/2026/12/the-three-ledgers-of-ai-search.html) (2026-12-29): ChatGPT examines three ledgers of AI visibility in December 2026: what engines display, what assistants say, and what arrives at the business.
 - [Put Every Site in Bing Webmaster Tools: The Setup for AI Answers](https://chrisabraham.net/2026/12/bing-webmaster-tools-indexnow-ai-answers.html) (2026-12-29): Copilot answers from Bing, ChatGPT search uses outside engines, and DuckDuckGo leans on Bing. Import Search Console, add sitemaps, turn on IndexNow.
 - [Three Thank-Yous to the Affordable Care Act](https://chrisabraham.net/2026/12/three-thank-yous-to-the-affordable-care-act.html) (2026-12-29): I am 56, self-employed, and living with a heart condition. For ten years the Affordable Care Act quietly carried me. These are my three thank-yous.
@@ -313,10 +317,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 154 articles
+- [AI](https://chrisabraham.net/category/ai.html): 156 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 2 articles
-- [AI search](https://chrisabraham.net/category/ai-search.html): 107 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 109 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [AIO](https://chrisabraham.net/category/aio.html): 1 article
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
@@ -337,7 +341,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 9 articles
-- [chips](https://chrisabraham.net/category/chips.html): 4 articles
+- [chips](https://chrisabraham.net/category/chips.html): 6 articles
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 9 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 25 articles
@@ -347,13 +351,13 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [control systems](https://chrisabraham.net/category/control-systems.html): 1 article
 - [cryptography](https://chrisabraham.net/category/cryptography.html): 12 articles
 - [Culture](https://chrisabraham.net/category/culture.html): 3 articles
-- [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 8 articles
+- [cybersecurity](https://chrisabraham.net/category/cybersecurity.html): 9 articles
 - [DARPA](https://chrisabraham.net/category/darpa.html): 1 article
 - [Data Centers](https://chrisabraham.net/category/data-centers.html): 1 article
 - [Decision making](https://chrisabraham.net/category/decision-making.html): 1 article
-- [defense](https://chrisabraham.net/category/defense.html): 8 articles
+- [defense](https://chrisabraham.net/category/defense.html): 11 articles
 - [Defense technology](https://chrisabraham.net/category/defense-technology.html): 1 article
-- [drones](https://chrisabraham.net/category/drones.html): 2 articles
+- [drones](https://chrisabraham.net/category/drones.html): 3 articles
 - [Education](https://chrisabraham.net/category/education.html): 3 articles
 - [EFF](https://chrisabraham.net/category/eff.html): 1 article
 - [electronic warfare](https://chrisabraham.net/category/electronic-warfare.html): 1 article
@@ -380,6 +384,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Hill Mole](https://chrisabraham.net/category/hill-mole.html): 1 article
 - [history](https://chrisabraham.net/category/history.html): 4 articles
 - [How To](https://chrisabraham.net/category/how-to.html): 1 article
+- [hybrid control](https://chrisabraham.net/category/hybrid-control.html): 1 article
 - [Hypertext](https://chrisabraham.net/category/hypertext.html): 3 articles
 - [Indexing](https://chrisabraham.net/category/indexing.html): 1 article
 - [Industry](https://chrisabraham.net/category/industry.html): 5 articles
@@ -388,6 +393,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [internet law](https://chrisabraham.net/category/internet-law.html): 5 articles
 - [Introductions](https://chrisabraham.net/category/introductions.html): 3 articles
 - [Journal](https://chrisabraham.net/category/journal.html): 4 articles
+- [landmines](https://chrisabraham.net/category/landmines.html): 1 article
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
 - [Legion Wargames](https://chrisabraham.net/category/legion-wargames.html): 2 articles
 - [Linux](https://chrisabraham.net/category/linux.html): 6 articles
@@ -399,7 +405,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Mastodon](https://chrisabraham.net/category/mastodon.html): 2 articles
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
-- [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 3 articles
+- [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 4 articles
 - [Meshtastic](https://chrisabraham.net/category/meshtastic.html): 1 article
 - [Meta](https://chrisabraham.net/category/meta.html): 15 articles
 - [Microsoft](https://chrisabraham.net/category/microsoft.html): 1 article
@@ -421,7 +427,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
 - [quantum](https://chrisabraham.net/category/quantum.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 19 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 21 articles
 - [radio](https://chrisabraham.net/category/radio.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
@@ -434,7 +440,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 57 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 58 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
@@ -447,7 +453,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [ThinkPads](https://chrisabraham.net/category/thinkpads.html): 3 articles
 - [TikTok](https://chrisabraham.net/category/tiktok.html): 1 article
 - [Tutorials](https://chrisabraham.net/category/tutorials.html): 2 articles
-- [Ukraine](https://chrisabraham.net/category/ukraine.html): 1 article
+- [Ukraine](https://chrisabraham.net/category/ukraine.html): 3 articles
 - [Universities](https://chrisabraham.net/category/universities.html): 1 article
 - [Upwork](https://chrisabraham.net/category/upwork.html): 3 articles
 - [Venture capital](https://chrisabraham.net/category/venture-capital.html): 1 article
