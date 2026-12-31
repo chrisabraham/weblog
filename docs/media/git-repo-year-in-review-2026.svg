@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Git and repo year in review 2026 doodle</title>
+<desc id="d">A hand-drawn repository box feeding a branch line with four commit circles, ending in a plain web page, with a revert arrow looping back underneath.</desc>
+<rect x="0" y="0" width="1200" height="675" fill="#eef2fb"/>
+<g stroke="#222" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="90" y="230" width="240" height="180" fill="#ffffff"/>
+<path d="M90 285 C 160 270, 260 270, 330 285"/>
+<path d="M90 350 C 160 335, 260 335, 330 350"/>
+<line x1="430" y1="320" x2="790" y2="320"/>
+<circle cx="470" cy="320" r="26" fill="#e6a817"/>
+<circle cx="580" cy="320" r="26" fill="#dbeafe"/>
+<circle cx="690" cy="320" r="26" fill="#ffffff"/>
+<circle cx="790" cy="320" r="26" fill="#e6a817"/>
+<path d="M790 320 C 850 320, 870 280, 920 260"/>
+<rect x="920" y="170" width="200" height="250" fill="#ffffff"/>
+<line x1="950" y1="220" x2="1090" y2="220"/>
+<line x1="950" y1="270" x2="1090" y2="270"/>
+<line x1="950" y1="320" x2="1040" y2="320"/>
+<line x1="950" y1="370" x2="1070" y2="370"/>
+<path d="M690 380 C 690 470, 500 490, 430 430 C 420 420, 415 410, 412 400"/>
+<path d="M412 400 L 395 430 L 430 435"/>
+</g>
+<g font-family="Verdana, sans-serif" fill="#222" text-anchor="middle">
+<text x="600" y="95" font-size="34">Git/Repo: the commit is the record</text>
+<text x="210" y="215" font-size="26">the repo</text>
+<text x="210" y="330" font-size="21" fill="#555">plain files</text>
+<text x="630" y="285" font-size="24">commits</text>
+<text x="1020" y="145" font-size="26">the page</text>
+<text x="560" y="540" font-size="24" fill="#555">revert: the undo that is also on the record</text>
+<text x="600" y="610" font-size="26" fill="#555">Push, build, check, publish. Every step dated.</text>
+</g>
+</svg>

@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [Git/Repo Year in Review: The Commit Became the Record](https://chrisabraham.net/2026/12/git-repo-year-in-review-2026.html) (2026-12-31): Git in 2026 ran my whole fleet: a dozen repos, plain files, dated commits, and a build that checked every post. The commit became the record.
 - [AI Roundup: The Questions Got Longer and the Models Got Borrowed](https://chrisabraham.net/2026/12/ai-roundup-questions-got-longer-models-got-borrowed.html) (2026-12-31): Google says AI Mode questions run three times longer, SpaceX and Anthropic are fighting over borrowed model outputs, and OpenAI won't rule out a chip fab.
 - [The Mine That Waits](https://chrisabraham.net/2026/12/the-mine-that-waits.html) (2026-12-31): The smartest landmine in the field runs thresholds and counters on a microwatt chip, not an AI model—patience and skip logic are the whole design.
 - [AIO Year in Review: The Umbrella Had One Job](https://chrisabraham.net/2026/12/aio-year-in-review-2026.html) (2026-12-30): AI optimization in 2026 was the umbrella over SEO, AEO, GEO, and LLMO. The parts did the work. The umbrella kept the score in one place.
@@ -375,7 +376,8 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Games](https://chrisabraham.net/category/games.html): 3 articles
 - [GEO](https://chrisabraham.net/category/geo.html): 10 articles
 - [geopolitics](https://chrisabraham.net/category/geopolitics.html): 1 article
-- [GitHub](https://chrisabraham.net/category/github.html): 16 articles
+- [Git](https://chrisabraham.net/category/git.html): 1 article
+- [GitHub](https://chrisabraham.net/category/github.html): 17 articles
 - [GitHub Pages](https://chrisabraham.net/category/github-pages.html): 1 article
 - [Google](https://chrisabraham.net/category/google.html): 14 articles
 - [Google Maps](https://chrisabraham.net/category/google-maps.html): 2 articles
@@ -466,7 +468,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Websites](https://chrisabraham.net/category/websites.html): 4 articles
 - [Work](https://chrisabraham.net/category/work.html): 7 articles
 - [Writing](https://chrisabraham.net/category/writing.html): 10 articles
-- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 7 articles
+- [Year in Review](https://chrisabraham.net/category/year-in-review.html): 8 articles
 
 ## Wiki
 
