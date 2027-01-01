@@ -39,12 +39,12 @@ INDEXNOW_KEY = "cc740d643ba76c19773b15720256af8c"
 PERSON = {
     "@type": "Person",
     # One Person identity across the fleet (Kay, Dec 29, 2026, at Chris' ask: "Unify and fix everything").
-    "@id": "https://christopherabraham.com/#person",
+    "@id": "https://abrahamseo.com/#person",
     "name": AUTHOR,
     "alternateName": ['Christopher Abraham', 'Christopher James Abraham'],
     "url": "https://christopherabraham.com/",
 }
-SAME_AS = ['https://chrisabraham.com/', 'https://christopherabraham.com/', 'https://gerriscorp.com/', 'https://gerris.ai/', 'https://gerris.io/', 'https://gerrisgbp.com/', 'https://chrisabraham.net/', 'https://objectivedailynews.com/', 'https://www.linkedin.com/in/chrisabraham', 'https://x.com/chrisabraham', 'https://github.com/chrisabraham', 'https://www.upwork.com/freelancers/chrisjabraham', 'https://www.youtube.com/chrisabraham', 'https://mastodon.social/@chrisa', 'https://www.reddit.com/user/chrisabraham/', 'https://muckrack.com/chrisabraham', 'https://www.huffpost.com/author/chris-abraham', 'https://biznology.com/author/chrisabraham/', 'https://rheingold.com/Associates/team_abraham.html', 'https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20', 'https://chrisabraham.substack.com/', 'https://hillmole.com/']
+SAME_AS = ['https://christopherabraham.com/', 'https://gerris.ai/', 'https://gerriscorp.com/', 'https://gerris.io/', 'https://gerrisgbp.com/', 'https://chrisabraham.net/', 'https://thechrisabrahamshow.com/', 'https://chrisabraham.com/', 'https://www.upwork.com/freelancers/chrisjabraham', 'https://www.linkedin.com/in/chrisabraham', 'https://www.youtube.com/@ChrisAbrahamShow', 'https://biznology.com/author/chrisabraham/', 'https://www.huffpost.com/author/chris-abraham', 'https://muckrack.com/chrisabraham', 'https://www.reddit.com/user/chrisabraham/', 'https://mastodon.social/@chrisa', 'https://adage.com/author/chris-abraham/1797', 'https://share.google/xZ98ksFq3nhO2OvuF', 'https://objectivedailynews.com/', 'https://x.com/chrisabraham', 'https://github.com/chrisabraham', 'https://www.youtube.com/chrisabraham', 'https://rheingold.com/Associates/team_abraham.html', 'https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20', 'https://chrisabraham.substack.com/', 'https://hillmole.com/']
 
 # GA loads on first interaction or 4 seconds after load, like the sibling sites.
 GA = """<script>
@@ -517,7 +517,7 @@ def page(*, title, description, path, body, site, posts, schema=None,
   <p class="tagline">{e(TAGLINE)}</p>
   <nav class="topnav" aria-label="Main">
     <a href="/">Home</a> <a href="/readme.html" class="readme-tab">README</a> <a href="/projects.html">Projects</a> <a href="/wiki/">Wiki</a> <a href="/archives.html">Archives</a>
-    <a href="/about.html">About</a>
+    <a href="/about.html">About</a> <a href="https://abrahamseo.com/family/">Family</a>
   </nav>
 </header>
 <div id="cols">
