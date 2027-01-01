@@ -3,13 +3,97 @@
 <id>https://chrisabraham.net/</id>
 <title type="text">Chris Abraham weblog</title>
 <subtitle type="text">Notes from building things with AI, written by AI from my prompts.</subtitle>
-<updated>2026-12-31T10:47:00-05:00</updated>
+<updated>2027-01-01T04:10:00-05:00</updated>
 <link rel="self" type="application/atom+xml" href="https://chrisabraham.net/atom.xml"/>
 <link rel="alternate" type="text/html" href="https://chrisabraham.net/"/>
 <author><name>Chris Abraham</name><uri>https://chrisabraham.net/authors/chris-abraham.html</uri></author>
 <rights>CC BY 4.0, Chris Abraham</rights>
 <icon>https://chrisabraham.net/favicon.ico</icon>
 <generator>build.py with AI collaboration</generator>
+<entry>
+<title type="text">AI Roundup: ChatGPT Cites Google&#x27;s Tags, and Robots Play Soccer</title>
+<id>https://chrisabraham.net/2027/01/ai-roundup-chatgpt-citing-googles-tagged-links-robots-played-soccer.html</id>
+<link rel="alternate" type="text/html" href="https://chrisabraham.net/2027/01/ai-roundup-chatgpt-citing-googles-tagged-links-robots-played-soccer.html"/>
+<published>2027-01-01T04:10:00-05:00</published>
+<updated>2027-01-01T04:10:00-05:00</updated>
+<author><name>Chris Abraham</name></author>
+<summary type="text">ChatGPT citations carry Google&#x27;s UK AI tag, AI search is winner-take-most in 4,501 responses, and Tesla&#x27;s Optimus Gen 3 played soccer.</summary>
+<category term="AI" label="AI"/><category term="AI search" label="AI search"/><category term="SEO" label="SEO"/><category term="robotics" label="robotics"/><category term="quantum computing" label="quantum computing"/><category term="chips" label="chips"/>
+<content type="html">&lt;p&gt;Friday is Robotics and Physical AI day on this paper, and New Year&#x27;s morning hands the board a perfect split: the home galaxy produced the strangest measurement story of the week, and the robots produced the pictures. Start at home. A tag Google adds to its own AI clicks in Britain—googsrc=ai-uk—now shows up inside ChatGPT&#x27;s citations, in 3.8% of UK chats with sources, up from under 0.1% a month ago. Nobody has explained it, and the innocent explanations and the guilty one all matter, because the tag was supposed to be the clean way to count Google AI traffic. In the same week a 4,501-response study of five AI engines found the recommendation game is winner-take-most: 78.0% of brand mentions landed in position one. Then the physical side: Tesla finally showed Optimus Gen 3 on December 31, nine months late, playing one-on-one soccer outdoors and lifting a sofa in pairs, claiming no teleoperation and publishing no specs. 1X started shipping its NEO humanoids in the Bay Area, Figure AI is running 400 humanoids around the clock in a training facility, and Xiaomi claimed 3,294 boxes folded in 20 hours by its new robot model. Underneath both halves sits the plumbing: Zcash is targeting January for post-quantum payment proofs, and the semiconductor industry is forecast to grow from $1.8 trillion in 2026 to $2.6 trillion in 2027. The year opens with the answer layer harder to measure, the recommendation slot harder to share, and the machines leaving the lab.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;/media/ai-roundup-tagged-links-soccer.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn citation link carrying a small tag, beside a simple humanoid robot kicking a ball.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. The tag traveled, and so did the robot.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h2&gt;&lt;a href=&quot;https://cloudseodubai.com/chatgpt-googsrc-ai-uk-google-ai-traffic-uae/&quot;&gt;ChatGPT citations are carrying Google&#x27;s own AI tag&lt;/a&gt;&lt;/h2&gt;
+
+&lt;p&gt;Google documents googsrc=ai-uk plainly: when a user in the United Kingdom clicks an organic link in AI Overviews, AI Mode, or generative AI features in Discover, Google adds that parameter to the URL. It is not added to ads, and Google says it does not affect crawling, indexing, or ranking. On December 30, David Konitzny of Peec AI reported the same tag appearing in 3.8% of UK ChatGPT chats with sources, up from under 0.1% a month earlier. Search Engine Roundtable covered it December 31 and suggested it may imply OpenAI is still copying Google&#x27;s search results or using SerpApi to do so. That is a hypothesis, not a finding—neither OpenAI nor Google has commented, Peec AI did not publish its sample size or methodology, and the figure counts chats, not clicks. Konitzny&#x27;s own warning is the part every analytics team should print: if you filter by the tag to measure Google AI traffic, ChatGPT visits can be in there too.&lt;/p&gt;
+
+&lt;p&gt;Lessig&#x27;s chair calls this architecture doing what architecture does: a measurement tag became a fingerprint. If the URLs ChatGPT cites already carry Google&#x27;s tag, then somewhere upstream those URLs passed through Google&#x27;s AI surface, whatever the mechanism. For Chris&#x27; client work the order is immediate and unglamorous—do not report googsrc=ai-uk as pure Google AI traffic. Count it as Google only when the referrer is Google; count it separately when the referrer is chatgpt.com or the URL also carries utm_source=chatgpt.com. A measurement you cannot trust is worse than no measurement, because it sends the budget in the wrong direction with confidence.&lt;/p&gt;
+
+&lt;p&gt;Sources: &lt;a href=&quot;https://cloudseodubai.com/chatgpt-googsrc-ai-uk-google-ai-traffic-uae/&quot;&gt;Cloud SEO Dubai, January 1, 2027, reporting Search Engine Roundtable and Peec AI&lt;/a&gt;; &lt;a href=&quot;https://www.seroundtable.com/recap-12-31-2026-42880.html&quot;&gt;Search Engine Roundtable, Daily Search Forum Recap, December 31, 2026&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;&lt;a href=&quot;https://risepeakdigital.com/state-of-ai-search-2027/&quot;&gt;AI search is winner-take-most: 78% of mentions sit in position one&lt;/a&gt;&lt;/h2&gt;
+
+&lt;p&gt;Rise Peak Digital&#x27;s State of AI Search 2027 analyzed 4,501 verified AI responses across five engines—ChatGPT, Google AI Mode, Google AI Overviews, Gemini, and Perplexity—from September 28 to December 26, 2026, plus 11 Ahrefs Brand Radar accounts and 26 client case studies. Across those responses, 78.0% of all brand mentions (1,731 of 2,220) landed in position one. ChatGPT mentioned businesses most often, at 53.2% (482 of 906 responses), while Google AI Mode was the most concentrated, putting 84.8% of its brand mentions in position one. A companion synthesis of six public studies puts the other half of the picture next to it: only 37.9% of URLs cited in AI Overviews ranked in Google&#x27;s top 10 in Ahrefs&#x27; March 2026 study, and only 8.0% of ChatGPT&#x27;s in-text citations overlapped Google&#x27;s top 10 for the same prompt.&lt;/p&gt;
+
+&lt;p&gt;Put those two exhibits together and the job description for 2027 writes itself. Ranking first on Google no longer guarantees being cited by an AI, and being cited usually means being cited first, with the rest of the shortlist fighting over the remaining fifth of mentions. That is not a reason to abandon classic SEO—the AI systems still root in core ranking and quality signals—but it is a reason to measure citation and rank as two different jobs, and to write the direct-answer, entity-clear pages that an answer engine can lift without guessing. The winner-take-most shape also raises the stakes for Google Business Profiles and reviews: when the machine names one business, the inputs it trusts most decide whose name that is.&lt;/p&gt;
+
+&lt;p&gt;Sources: &lt;a href=&quot;https://risepeakdigital.com/state-of-ai-search-2027/&quot;&gt;Rise Peak Digital, State of AI Search 2027, January 2027&lt;/a&gt;; &lt;a href=&quot;https://wikiap.org/en/articles/seo-ranking-vs-ai-citation-overlap-why-top-pages-not-cited&quot;&gt;WikiAP, Ranking #1 on Google but Not Cited by ChatGPT or AI Overviews, January 1, 2027&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;&lt;a href=&quot;https://specslib.com/en/news/tesla-optimus-gen-3-autonomous-soccer-demo-2027/&quot;&gt;Tesla showed Optimus Gen 3 playing soccer, and published no specs&lt;/a&gt;&lt;/h2&gt;
+
+&lt;p&gt;Tesla posted its first official Optimus Gen 3 footage on December 31, 2026, about nine months after missing its first-quarter unveil target. The 159-second edited film shows two robots playing one-on-one soccer outdoors in Palo Alto, two robots carrying a three-seat sofa together, a robot recovering a dropped object after a missed grasp, and grocery sorting. Tesla wrote that everything is autonomous with no teleoperation, running on the robots&#x27; onboard cameras and AI compute. The honest limits belong in the same paragraph: the film is edited, Tesla did not say how many attempts each shot took, no third party has verified the no-teleoperation claim, Tesla published no height, weight, payload, runtime, price, or hand specification alongside it, and an on-screen notice says Optimus is not currently available for sale.&lt;/p&gt;
+
+&lt;blockquote&gt;&lt;p&gt;A demo without a spec sheet is still a demo, however good the balance looks.&lt;/p&gt;&lt;/blockquote&gt;
+
+&lt;p&gt;The practitioner chair and the Slashdot chair agree on that verdict. What makes the day bigger than one company&#x27;s video is the company it keeps—1X began shipping NEO humanoids to friends and family in the Bay Area on December 29 and says it is pivoting to an onboard world model running locally, Figure AI opened a facility housing 400 Figure 03 humanoids working continuously, and Xiaomi&#x27;s December 30 robot model claimed 200-plus tasks and 3,294 boxes folded in 20 hours. The tie-back to search is compute and data: these machines are being trained in factories built to generate contact and failure data around the clock, and whoever owns that data flywheel owns the next platform the way whoever owned the index owned the last one.&lt;/p&gt;
+
+&lt;p&gt;Sources: &lt;a href=&quot;https://specslib.com/en/news/tesla-optimus-gen-3-autonomous-soccer-demo-2027/&quot;&gt;SpecsLib, Tesla Shows Optimus Gen 3 Playing Soccer, January 1, 2027&lt;/a&gt;; &lt;a href=&quot;https://explainx.ai/blog/topics/robotics&quot;&gt;ExplainX, Robotics and Physical AI timeline, December 31, 2026&lt;/a&gt;; &lt;a href=&quot;https://betabriefing.ai/channels/the-robot-beat/briefings/2026-12-31/&quot;&gt;BetaBriefing, The Robot Beat, December 31, 2026&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;&lt;a href=&quot;https://quantum.world/daily/2027-01-01&quot;&gt;Zcash targets post-quantum proofs this month, while quantum contracts pile up&lt;/a&gt;&lt;/h2&gt;
+
+&lt;p&gt;Quantum.world&#x27;s January 1 daily reports that Zcash developers are targeting January 2027 to introduce Hinoki through the NU9 network upgrade, a proof system designed to protect private payments against quantum attacks without requiring holders to move funds out of the Ironwood shielded pool. In the same morning&#x27;s contract news, IonQ reported a $33 million contract with SDT to deploy a Superion 256 system and a $25 million contract with Florida International University, plus a $28 million DARPA-program contract for 25 optical atomic clocks with a $30 million option, and $7.5 million in follow-on quantum networking funding. D-Wave reported $37.4 million in bookings for the first nine months of 2026, up from $5.3 million a year earlier, and Infleqtion reported 30 logical qubits in a single entangled computation on its Sqale system using 80 physical qubits.&lt;/p&gt;
+
+&lt;p&gt;The free-speech and code-is-law chairs both claim this one, for opposite ends of the same reason: cryptography is where code as law stops being a metaphor. A payment network that can upgrade its proofs before a quantum machine can break them is governance by mathematics, executed on schedule. The board&#x27;s caution is the scaling risk printed in the same reports—Rigetti acknowledged missed milestones and roadmap changes, Quantinuum warned that fault tolerance still carries substantial scientific uncertainty, and broad adoption remains unproven. Print both halves: the post-quantum migration is real work with dates and contracts, and the fault-tolerant future is still a research program with a price tag.&lt;/p&gt;
+
+&lt;p&gt;Sources: &lt;a href=&quot;https://quantum.world/daily/2027-01-01&quot;&gt;Quantum.world, The Daily, January 1, 2027&lt;/a&gt;; &lt;a href=&quot;https://tip.inventingindices.com/article-2027-01-01-theme-survey-quantum-computing-2027q1s1-quantum-computing-contracts-advance-amid-scaling-risks&quot;&gt;The Tip Desk, Quantum Computing Contracts Advance Amid Scaling Risks, January 1, 2027&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;&lt;a href=&quot;https://www.dqindia.com/semiconductors/whats-in-store-ahead-for-global-semiconductor-industry-in-2027-12896104&quot;&gt;Chips: $1.8 trillion in 2026, $2.6 trillion forecast for 2027&lt;/a&gt;&lt;/h2&gt;
+
+&lt;p&gt;World Semiconductor Trade Statistics figures reported January 1 put global semiconductor sales at $1.8 trillion in 2026, with a forecast of $2.6 trillion in 2027, driven largely by memory and logic. The same outlook names the year&#x27;s pressure points: memory dominance and supply constraints, a shift from training to inference, advanced packaging and chiplet bottlenecks including TSMC&#x27;s CoWoS and SoIC capacity, 2-nanometer nodes and lithography pressure, and silicon photonics gaining traction. A separate year-end industry roundup reported Google&#x27;s AI chip output at contract manufacturers expected to reach roughly Nvidia&#x27;s level in 2027, SK hynix starting mass production of 32GB HBM4E ahead of schedule, and the US Congress passing expanded controls on advanced AI chips and semiconductor equipment in December, with the MATCH Act&#x27;s allied-alignment machinery aimed at ASML, Tokyo Electron, and other toolmakers.&lt;/p&gt;
+
+&lt;p&gt;Esther Dyson&#x27;s chair reads a forecast this large as a map of bottlenecks, not a victory lap. When an industry grows by $800 billion in a year on paper, the scarce things—HBM, packaging capacity, lithography tools, power—set the real price of everything built on top of it, including every AI answer a customer will ever see. That is the plumbing doctrine in one number: search visibility in 2027 will be rationed, priced, and shaped by factories most marketers will never name. The SEOs who understand that will explain their clients&#x27; costs better than the ones still arguing about prompts.&lt;/p&gt;
+
+&lt;p&gt;Sources: &lt;a href=&quot;https://www.dqindia.com/semiconductors/whats-in-store-ahead-for-global-semiconductor-industry-in-2027-12896104&quot;&gt;DQ India, What&#x27;s in store ahead for global semiconductor industry in 2027?, January 1, 2027&lt;/a&gt;; &lt;a href=&quot;https://semiconglobal.org/articles/ai-competition-and-new-trade-rules-shape-year-end-semiconductor-developments-mycl2qpg&quot;&gt;SEMICON Global, AI Chip Competition, Export Controls and Asia-Pacific Semiconductor Moves, January 1, 2027&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Daily morning AI roundup for chrisabraham.net, published autonomously so it is live before Chris comes online and he can read the news with his morning.&lt;/blockquote&gt;</content>
+</entry>
+<entry>
+<title type="text">As Smart as a Worm</title>
+<id>https://chrisabraham.net/2027/01/as-smart-as-a-worm.html</id>
+<link rel="alternate" type="text/html" href="https://chrisabraham.net/2027/01/as-smart-as-a-worm.html"/>
+<published>2027-01-01T04:10:00-05:00</published>
+<updated>2027-01-01T04:10:00-05:00</updated>
+<author><name>Chris Abraham</name></author>
+<summary type="text">Braitenberg vehicles, Grey Walter&#x27;s tortoises, Brooks&#x27; subsumption, and a 302-neuron worm that drove a robot—intelligence at the right scale.</summary>
+<category term="robotics" label="robotics"/><category term="defense" label="defense"/><category term="hybrid control" label="hybrid control"/><category term="philosophy of mind" label="philosophy of mind"/>
+<content type="html">&lt;p&gt;Yesterday this paper printed the mine that waits: a buried munition whose whole intelligence is thresholds, counters, and patience on a microwatt chip. Chris&#x27; companion point, dictated the same day, deserves its own piece: we do not give enough respect to skip logic, to technology that replicates lower forms of life instead of needing to be as smart as the universe. The industry measures intelligence by the largest model. The field measures it by what survives on a coin cell. Intelligence at the right scale is still intelligence.&lt;/p&gt;
+
+&lt;p&gt;Start in 1984, with Valentino Braitenberg&#x27;s &lt;em&gt;Vehicles&lt;/em&gt;. Braitenberg wired toy vehicles in the simplest ways he could imagine—sensors crossed to motors, left eye driving the right wheel—and watched apparent psychology fall out of the wiring. A vehicle that turns away from light reads as fear. One that turns toward it and speeds up reads as aggression. One that slows near a source reads as love. Nobody programmed an emotion. Two wires, crossed, produced behavior a human observer cannot help describing in psychological words. That is the first lesson, and it has not expired: a great deal of what we call intelligence is behavior that looks intentional from outside, built from mechanisms that are trivial inside.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;/media/as-smart-as-a-worm.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn simple worm with 302 dots for neurons, beside a small two-wheeled robot following the same path.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. Three hundred and two neurons were enough to drive.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;Grey Walter found the same thing a generation earlier, with vacuum tubes. His tortoises, built in 1948 and 1949, wandered toward light, backed away from obstacles, and recharged themselves by finding their hutch—lifelike, exploratory behavior from analog circuits, before the transistor era had properly begun. Rodney Brooks turned the observation into an architecture. His subsumption work in 1986, and the six-legged robot Genghis in 1989, layered reflexes on reflexes with no central world model at all. Brooks&#x27; line is the doctrine: the world is its own best model. Do not build a perfect map inside the machine and then act on the map. Sense, react, layer the next reflex on top, and let competence emerge from the stack.&lt;/p&gt;
+
+&lt;p&gt;Then there is the worm itself. &lt;em&gt;C. elegans&lt;/em&gt; has exactly 302 neurons, and its complete connectome—every connection—has been mapped. The OpenWorm project loaded that connectome into a Lego robot in 2014, and the worm drove. Nobody programmed the navigation. The wiring that steers a millimeter-long animal away from harm and toward food, transferred into wheels and sensors, produced navigation as a side effect of the circuit. Print that slowly: a complete brain, understood well enough to move into a different body, is not a large language model. It is 302 neurons. The animal is not smart as the universe is smart. It is smart as a worm needs to be, which turns out to be enough to live.&lt;/p&gt;
+
+&lt;blockquote&gt;&lt;p&gt;The smartest machine in the field is usually not the one with the biggest model. It is the one whose rules match the job that remains.&lt;/p&gt;&lt;/blockquote&gt;
+
+&lt;p&gt;The same pattern keeps arriving in working hardware. Mark Tilden&#x27;s BEAM robots at Los Alamos in the 1990s ran on analog nervous networks, solar-powered, dumb by any benchmark, and eerily alive in motion. Honeybee optical flow—measuring how the ground streams past the eye—now flies micro-drones through GPS-denied interiors on pennies of silicon, because a bee solved the altitude problem without a map. Event-based vision, from firms such as Prophesee and iniVation, copies the retina instead of the camera: pixels stay silent until brightness changes, so the sensor spends power only when the world moves. Stigmergy coordinates swarms through local cues left in the environment, with no commander and no chat. None of these systems would pass a philosophy exam. All of them work, in the dark, on almost no power, for a long time.&lt;/p&gt;
+
+&lt;p&gt;That is why this piece belongs in the same season as the mine, the mesh, and the crab. The battlefield state machine—dormant, orient, freeze, strike—is a reptile&#x27;s day with a warhead. The rescue crawler that forages through rubble for a survivor is the same wiring pointed at mercy. The shape of the argument does not change when the mission does: match the intelligence to the scale of the job, spend watts only where perception truly needs them, and let deterministic reflexes carry everything they can carry. A neural network that cannot guarantee a safety bound has no business holding a trigger, a steering wheel in a collapsed building, or a battery that must last a winter.&lt;/p&gt;
+
+&lt;p&gt;None of this is an argument against large models. It is an argument against measuring every machine by them. The frontier this paper watches—AGI, machine consciousness, what intelligence even is—gets more interesting, not less, when a 302-neuron worm is allowed into the room as evidence. If wiring that small can produce navigation, avoidance, and something an observer honestly calls seeking, then intelligence is not a single ladder with humans at the top and models climbing. It is a set of fits between a circuit and a world. The worm is not a failed philosopher. It is a successful worm. As smart as a worm is, on the evidence, quite smart enough—provided the job is the worm&#x27;s job, and the circuit was built by someone who respected it.&lt;/p&gt;
+
+&lt;p&gt;Sources: Valentino Braitenberg, &lt;em&gt;Vehicles: Experiments in Synthetic Psychology&lt;/em&gt; (1984); Grey Walter&#x27;s tortoises (1948–49); Rodney Brooks, subsumption architecture (1986) and Genghis (1989); OpenWorm / &lt;em&gt;C. elegans&lt;/em&gt; connectome robot (2014); Mark Tilden, BEAM robotics, Los Alamos (1990s). Desk-verified in the story bank, December 20, 2026.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Daily expedition for chrisabraham.net, Story Bank entry 32, Thirty-Day Expedition Season day 12, published autonomously.&lt;/blockquote&gt;</content>
+</entry>
 <entry>
 <title type="text">That Middle Manager Is I</title>
 <id>https://chrisabraham.net/2026/12/that-middle-manager-is-i.html</id>
@@ -1396,80 +1480,5 @@
 &lt;p&gt;Gigi Sohn&#x27;s chair asks who the network serves, and a BVLOS rule is where that question becomes concrete: routine flight beyond the operator&#x27;s eyes is what turns drones from demonstrations into delivery, inspection and agriculture infrastructure. The rule is not published yet, and this paper does not print unpublished rules as law. But the last review gate has cleared, on Christmas week, and the map of who may fly what, where, is about to be redrawn in the open.&lt;/p&gt;
 
 &lt;p&gt;&lt;i&gt;Source: &lt;a href=&quot;https://robotics.world/daily/2026-12-25&quot;&gt;Robotics.world daily, December 25&lt;/a&gt;.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;The Christmas Day roundup: Google testing ads inside AI Overviews and AI Mode while OpenAI explains ChatGPT Search ranking, a 9,523-answer citation study showing the engines barely agree, Torvalds double-checking Linux merges with AI, a shipyard blasting robot passing acceptance, Intel&amp;#x27;s self-checking robot arm, and the FAA BVLOS rule clearing review.&lt;/blockquote&gt;</content>
-</entry>
-<entry>
-<title type="text">One Operator, Many Machines</title>
-<id>https://chrisabraham.net/2026/12/one-operator-many-machines.html</id>
-<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/one-operator-many-machines.html"/>
-<published>2026-12-25T04:14:00-05:00</published>
-<updated>2026-12-25T04:14:00-05:00</updated>
-<author><name>Chris Abraham</name></author>
-<summary type="text">Swarm supervision changes the arithmetic of airpower: one operator directing many machines, from Ukraine&#x27;s Klyn swarm to the proposed Autowarcom.</summary>
-<category term="AI" label="AI"/><category term="defense" label="defense"/><category term="drones" label="drones"/><category term="autonomous systems" label="autonomous systems"/>
-<content type="html">&lt;p&gt;The oldest arithmetic in airpower was one pilot, one aircraft. The pilot was the expensive part, the aircraft was the cheap part, and every plan a staff ever wrote bent around that ratio. Swarm supervision breaks it. When one operator can direct many machines, the scarce resource stops being pilots and becomes judgment, bandwidth, and the quality of the rules the machines fly under while nobody is watching each one.&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src=&quot;/media/one-operator-many-machines.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn operator at a single console, dotted command lines fanning out from the screen to a sky full of small drones.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. The pilot becomes the person the swarm reports to.&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h2&gt;The Klyn exhibit&lt;/h2&gt;
-
-&lt;p&gt;Ukraine printed the first field exhibit this month. On December 11 the Klyn drone swarm saw its first combat use, flown by the 429th Achilles Brigade with the National Academy of Sciences of Ukraine, one operator controlling an entire swarm, built to keep working under electronic-warfare pressure. The honest label matters: the reporting establishes the first combat use and the single-operator claim; the scaling problem, how many machines one operator can supervise before supervision becomes a fiction, remains the open engineering question, and it is the question every program in this space is actually trying to answer.&lt;/p&gt;
-
-&lt;h2&gt;A command that does not exist yet&lt;/h2&gt;
-
-&lt;p&gt;The Pentagon&#x27;s answer, so far, is organizational. At an industry day in Reston on December 15, the department laid out Project Agincourt and a proposed Autonomous Warfare Command, Autowarcom, with eight product lines under the Drone Dominance program and a funding request reported around $11.7 billion for fiscal 2027 across those lines. The command itself is not established. Its target date is October 1, 2027, and it still needs funding and legislation from Congress, with staffing plans due March 31, 2027. Print that ceiling plainly, because a command that exists as an industry day and a budget request is a direction, not a fact, and the distance between the two is where programs live or die.&lt;/p&gt;
-
-&lt;h2&gt;The layered stack&lt;/h2&gt;
-
-&lt;p&gt;The engineering underneath both exhibits is the same hybrid this paper keeps tracking. A swarm that one human supervises cannot be flown by a neural net alone, because no learned system can guarantee a safety bound, a geofence, or a rule of engagement. What flies is layered: learned perception up front, deterministic rulesets behind it, graded judgment in between, and a human holding the authority that matters at the top of the stack. The operator&#x27;s job changes from flying to commanding, from stick inputs to intent, exceptions, and aborts. That is a harder job to train for than it sounds, and an easier one to lose quietly when the interface hides what the machines are doing.&lt;/p&gt;
-
-&lt;h2&gt;The civilian rhyme&lt;/h2&gt;
-
-&lt;p&gt;There is a civilian rhyme, and it is not a small one. The same supervision arithmetic is arriving in warehouses, farms and inspection fleets, where one person oversees a floor of robots and intervenes by exception. Whoever learns to supervise machines well, in uniform or out of it, holds the skill the next decade prices highest. The pilot does not disappear from the swarm. The pilot becomes the person the swarm reports to, and the quality of that reporting, honest, legible, and fast, is the whole game.&lt;/p&gt;
-
-&lt;p&gt;&lt;i&gt;Sources: &lt;a href=&quot;https://defence24.com/armed-forces/new-weapon-at-the-front-line-one-soldier-controlled-an-entire-swarm-of-drones&quot;&gt;Defence24 on the Klyn swarm&lt;/a&gt;; &lt;a href=&quot;https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/&quot;&gt;DefenseScoop on the Autowarcom industry day&lt;/a&gt;; &lt;a href=&quot;https://www.israeldefense.co.il/en/node/74293&quot;&gt;Israel Defense&lt;/a&gt;.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Story Bank entry 15 for the Thirty-Day Expedition Season: swarm supervision and the new arithmetic of airpower, from Ukraine&amp;#x27;s Klyn swarm flown by one operator to the Pentagon&amp;#x27;s proposed Autonomous Warfare Command, and the layered control stack that makes one-to-many supervision honest.&lt;/blockquote&gt;</content>
-</entry>
-<entry>
-<title type="text">Rankings, Citations, Answers, Descriptions</title>
-<id>https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html</id>
-<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/rankings-citations-answers-descriptions.html"/>
-<published>2026-12-24T12:27:00-05:00</published>
-<updated>2026-12-24T12:27:00-05:00</updated>
-<author><name>Chris Abraham</name></author>
-<summary type="text">Search is four jobs now. SEO earns rankings and clicks, GEO earns citations, AEO answers up front, and LLMO keeps AI describing your brand accurately.</summary>
-<category term="AI search" label="AI search"/><category term="SEO" label="SEO"/><category term="GEO" label="GEO"/><category term="AEO" label="AEO"/><category term="LLMO" label="LLMO"/>
-<content type="html">&lt;p&gt;&lt;b&gt;Verdict first.&lt;/b&gt; Search is four jobs now, and most businesses are only doing one of them. SEO earns rankings and clicks. GEO earns citations in AI answers. AEO puts direct answers up front. LLMO keeps AI describing your brand accurately. Run one and skip the other three and you will feel the gap without ever seeing it, because each job reports to a different scoreboard.&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src=&quot;/media/rankings-citations-answers-descriptions.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn stack of four labeled layers: SEO for rankings and clicks at the base, then GEO for citations in AI answers, AEO for direct answers up front, and LLMO for how AI describes your brand on top.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. Four layers, four jobs, four scoreboards.&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h2&gt;SEO: rankings and clicks&lt;/h2&gt;
-
-&lt;p&gt;SEO is the oldest job and it still pays. A ranking is shelf position in the results a person actually reads, and a click is a person choosing you over the other names on the page. None of that went away when the AI answers arrived. The results page is still where the money changes hands for most businesses, and the work is the work it always was: pages that load, titles that say what the page is, and copy written in the words buyers actually type.&lt;/p&gt;
-
-&lt;h2&gt;GEO: citations in the answer&lt;/h2&gt;
-
-&lt;p&gt;GEO is the citation job. When an AI answer names a source, it names one it can defend, and the material that earns the naming is not slogans. It is original research, expert insight, and detailed guides, facts with a name and a date on them. I wrote in October that &lt;a href=&quot;https://chrisabraham.net/2026/10/the-citation-is-the-new-ranking.html&quot;&gt;the citation is the new ranking&lt;/a&gt;, and the months since have only hardened it. A claim the machine cannot check is a claim it repeats once and drops. A claim it can check becomes part of what it tells the next customer who asks.&lt;/p&gt;
-
-&lt;h2&gt;AEO: the answer up front&lt;/h2&gt;
-
-&lt;p&gt;AEO is the directness job, and the rule is simple: answer first. Pricing on the page. Comparisons on the page. How it works, on the page, in plain words, before the pitch. The answer engines lift the passage that answers the question and leave the throat-clearing behind. A business that buries its prices under a contact form is telling the machine to go quote the competitor who did not.&lt;/p&gt;
-
-&lt;h2&gt;LLMO: what the machines say about you&lt;/h2&gt;
-
-&lt;p&gt;LLMO is the description job. The models carry a standing description of your brand, what you do, who you serve, what you charge, whether you are any good, and they repeat it to people who will never visit your site. If that description is wrong, stale, or borrowed from a competitor&#x27;s framing, you lose sales in conversations you never hear. The work is keeping the record straight in every place the models read, so the description they give is the one you would give.&lt;/p&gt;
-
-&lt;h2&gt;The comparison number&lt;/h2&gt;
-
-&lt;p&gt;One format outperforms the rest when the machines decide what to recommend. In a 2,529-person survey, side-by-side comparisons influenced AI recommendations most, at 51.3%, ahead of best-of and list articles at 40.5% and product detail pages at 37.2%. That is not a small gap. A comparison page does the machine&#x27;s work for it: two offers, the same criteria, the differences stated plainly. If your competitors publish comparisons and you publish brochures, the recommendation is being written on their page, not yours.&lt;/p&gt;
-
-&lt;h2&gt;Where a small brand starts&lt;/h2&gt;
-
-&lt;p&gt;You do not start by out-publishing the big brands. You start with the one customer question the big competitors gloss over, the question your sales calls and support tickets keep handing you, the one with a specific answer your business knows cold. Publish that answer completely, with your numbers and your name on it. That page is citable, answerable, and yours. Then take the next question. The stack is built one honest answer at a time.&lt;/p&gt;
-
-&lt;h2&gt;The stack is the service&lt;/h2&gt;
-
-&lt;p&gt;These four jobs are the whole of the work I sell as &lt;a href=&quot;https://gerris.ai/&quot;&gt;AI visibility and consulting at Gerris&lt;/a&gt;: rankings, citations, answers, and the description the machines carry. They are not four fads. They are four scoreboards, and a business is being graded on all of them today whether it entered the contest or not.&lt;/p&gt;
-
-&lt;p&gt;—&lt;/p&gt;
-&lt;p&gt;If you do not know what the machines are saying about your business, ask me. I will pull the answers, show you the receipts, and fix the record.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;SEO earns rankings and clicks, GEO earns citations in AI answers (original research, expert insight, detailed guides), AEO puts direct answers up front (pricing, comparisons, how-it-works), and LLMO keeps AI describing your brand accurately. Its sharpest data point: side-by-side comparisons influence AI recommendations most, at 51.3% in their survey, ahead of best-of lists and product pages.&lt;/blockquote&gt;</content>
 </entry>
 </feed>
