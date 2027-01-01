@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [AI Roundup: Best of the Week, the Unmeasurable Answer](https://chrisabraham.net/2027/01/ai-roundup-best-of-the-week-unmeasurable-answer.html) (2027-01-01): The week in AI: answers changed from search to search, ChatGPT carried Google's tag, three labs disclosed breaches, and chip money went circular.
 - [AI Roundup: ChatGPT Cites Google's Tags, and Robots Play Soccer](https://chrisabraham.net/2027/01/ai-roundup-chatgpt-citing-googles-tagged-links-robots-played-soccer.html) (2027-01-01): ChatGPT citations carry Google's UK AI tag, AI search is winner-take-most in 4,501 responses, and Tesla's Optimus Gen 3 played soccer.
 - [As Smart as a Worm](https://chrisabraham.net/2027/01/as-smart-as-a-worm.html) (2027-01-01): Braitenberg vehicles, Grey Walter's tortoises, Brooks' subsumption, and a 302-neuron worm that drove a robot—intelligence at the right scale.
 - [That Middle Manager Is I](https://chrisabraham.net/2026/12/that-middle-manager-is-i.html) (2026-12-31): A marketing executive audits the B Ark manifest to clear his name and finds his exact title printed on it. Douglas Adams wrote the list in 1980.
@@ -321,10 +322,10 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [agentic commerce](https://chrisabraham.net/category/agentic-commerce.html): 1 article
 - [agents](https://chrisabraham.net/category/agents.html): 5 articles
 - [AGI](https://chrisabraham.net/category/agi.html): 1 article
-- [AI](https://chrisabraham.net/category/ai.html): 157 articles
+- [AI](https://chrisabraham.net/category/ai.html): 158 articles
 - [AI agents](https://chrisabraham.net/category/ai-agents.html): 12 articles
 - [AI Overviews](https://chrisabraham.net/category/ai-overviews.html): 2 articles
-- [AI search](https://chrisabraham.net/category/ai-search.html): 110 articles
+- [AI search](https://chrisabraham.net/category/ai-search.html): 111 articles
 - [AI writing](https://chrisabraham.net/category/ai-writing.html): 2 articles
 - [AIO](https://chrisabraham.net/category/aio.html): 1 article
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
@@ -345,7 +346,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Brock](https://chrisabraham.net/category/brock.html): 4 articles
 - [Cars](https://chrisabraham.net/category/cars.html): 1 article
 - [ChatGPT](https://chrisabraham.net/category/chatgpt.html): 9 articles
-- [chips](https://chrisabraham.net/category/chips.html): 7 articles
+- [chips](https://chrisabraham.net/category/chips.html): 8 articles
 - [Cities](https://chrisabraham.net/category/cities.html): 1 article
 - [Claude](https://chrisabraham.net/category/claude.html): 9 articles
 - [Claude Code](https://chrisabraham.net/category/claude-code.html): 25 articles
@@ -404,7 +405,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [landmines](https://chrisabraham.net/category/landmines.html): 1 article
 - [Language](https://chrisabraham.net/category/language.html): 2 articles
 - [Legion Wargames](https://chrisabraham.net/category/legion-wargames.html): 2 articles
-- [Linux](https://chrisabraham.net/category/linux.html): 6 articles
+- [Linux](https://chrisabraham.net/category/linux.html): 7 articles
 - [LLMO](https://chrisabraham.net/category/llmo.html): 1 article
 - [Local search](https://chrisabraham.net/category/local-search.html): 2 articles
 - [LoRa](https://chrisabraham.net/category/lora.html): 1 article
@@ -436,7 +437,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Process](https://chrisabraham.net/category/process.html): 2 articles
 - [Publishing](https://chrisabraham.net/category/publishing.html): 1 article
 - [quantum](https://chrisabraham.net/category/quantum.html): 1 article
-- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 22 articles
+- [quantum computing](https://chrisabraham.net/category/quantum-computing.html): 23 articles
 - [radio](https://chrisabraham.net/category/radio.html): 1 article
 - [Reading](https://chrisabraham.net/category/reading.html): 3 articles
 - [Reputation](https://chrisabraham.net/category/reputation.html): 3 articles
@@ -449,7 +450,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
-- [SEO](https://chrisabraham.net/category/seo.html): 59 articles
+- [SEO](https://chrisabraham.net/category/seo.html): 60 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
 - [social media](https://chrisabraham.net/category/social-media.html): 5 articles
 - [SpaceX](https://chrisabraham.net/category/spacex.html): 6 articles
