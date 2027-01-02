@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f7f3ea"/>
+  <!-- man dictating into phone -->
+  <g stroke="#2b3a67" stroke-width="5" stroke-linecap="round" fill="none">
+    <circle cx="215" cy="240" r="42" fill="#eef1f8"/>
+    <path d="M160 420 q10 -110 55 -118 q45 8 55 118z" fill="#d9c9a3"/>
+    <rect x="268" y="300" width="26" height="52" rx="8" fill="#3a3f4a"/>
+  </g>
+  <!-- sound waves -->
+  <g stroke="#e8a33d" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M330 290 q28 22 0 48"/>
+    <path d="M368 272 q44 42 0 84"/>
+    <path d="M406 254 q60 60 0 120"/>
+  </g>
+  <!-- press -->
+  <g stroke="#2b3a67" stroke-width="5" stroke-linecap="round">
+    <rect x="520" y="230" width="220" height="150" rx="12" fill="#eef1f8"/>
+    <rect x="545" y="258" width="170" height="18" rx="9" fill="#8fa3cc"/>
+    <rect x="545" y="292" width="170" height="18" rx="9" fill="#8fa3cc"/>
+    <path d="M560 380 l0 60 140 0 0 -60" fill="#ffffff"/>
+    <line x1="580" y1="410" x2="680" y2="410"/>
+    <line x1="580" y1="428" x2="660" y2="428"/>
+  </g>
+  <!-- page stack -->
+  <g stroke="#2b3a67" stroke-width="5" stroke-linecap="round">
+    <path d="M800 470 l150 0 0 -120 -150 0z" fill="#ffffff"/>
+    <path d="M818 452 l150 0 0 -120 -150 0z" fill="#ffffff"/>
+    <g stroke-width="4">
+      <line x1="838" y1="368" x2="948" y2="368"/>
+      <line x1="838" y1="392" x2="948" y2="392"/>
+      <line x1="838" y1="416" x2="920" y2="416"/>
+    </g>
+  </g>
+  <!-- ground -->
+  <path d="M80 540 q520 40 1040 0" stroke="#2b3a67" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- small elephant with red pen -->
+  <g stroke="#2b3a67" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 600 q-5 -42 24 -50 q32 -8 42 18 q20 -5 24 14 q3 16 -11 24 l3 20 -11 0 -5 -16 -27 0 -3 16 -11 0z" fill="#b9c4de"/>
+    <path d="M210 580 q18 5 13 24 q-3 13 -14 11" fill="none"/>
+    <circle cx="164" cy="568" r="3.5" fill="#2b3a67" stroke="none"/>
+    <line x1="196" y1="600" x2="228" y2="576" stroke="#c0392b" stroke-width="6"/>
+  </g>
+</svg>
