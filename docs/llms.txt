@@ -25,6 +25,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 
 ## Posts
 
+- [A Fediverse of One](https://chrisabraham.net/2027/01/a-fediverse-of-one.html) (2027-01-02): I am building a single-user Fediverse instance on ábrahám.com: 5,000 characters, permanent posts, nightly backups, and a harvest tag for future books.
 - [AI Roundup: Cited Pages Earn the Click, and AI Laws Took Effect](https://chrisabraham.net/2027/01/ai-roundup-cited-pages-earn-the-click-ai-laws-took-effect.html) (2027-01-02): Cited pages keep 2.07% CTR vs 0.94% uncited, 70.6% of AI referrals hide in Direct, and state AI laws took effect on January 1.
 - [The Kind Edge](https://chrisabraham.net/2027/01/the-kind-edge.html) (2027-01-02): The same reflex wiring that makes a patient mine makes a rescue crawler—Braitenberg, Brooks, and the worm, pointed at finding the trapped kid.
 - [AI Roundup: Best of the Week, the Unmeasurable Answer](https://chrisabraham.net/2027/01/ai-roundup-best-of-the-week-unmeasurable-answer.html) (2027-01-01): The week in AI: answers changed from search to search, ChatGPT carried Google's tag, three labs disclosed breaches, and chip money went circular.
@@ -333,7 +334,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [AIO](https://chrisabraham.net/category/aio.html): 1 article
 - [alignment](https://chrisabraham.net/category/alignment.html): 2 articles
 - [Anthropic](https://chrisabraham.net/category/anthropic.html): 6 articles
-- [Art](https://chrisabraham.net/category/art.html): 1 article
+- [art](https://chrisabraham.net/category/art.html): 2 articles
 - [autonomous systems](https://chrisabraham.net/category/autonomous-systems.html): 3 articles
 - [autonomous vehicles](https://chrisabraham.net/category/autonomous-vehicles.html): 1 article
 - [autonomy](https://chrisabraham.net/category/autonomy.html): 1 article
@@ -375,7 +376,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Essays](https://chrisabraham.net/category/essays.html): 30 articles
 - [Eunice](https://chrisabraham.net/category/eunice.html): 27 articles
 - [Faith](https://chrisabraham.net/category/faith.html): 2 articles
-- [fediverse](https://chrisabraham.net/category/fediverse.html): 2 articles
+- [fediverse](https://chrisabraham.net/category/fediverse.html): 3 articles
 - [fire control](https://chrisabraham.net/category/fire-control.html): 1 article
 - [folklore](https://chrisabraham.net/category/folklore.html): 1 article
 - [Founders](https://chrisabraham.net/category/founders.html): 2 articles
@@ -414,7 +415,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [LoRa](https://chrisabraham.net/category/lora.html): 1 article
 - [Marketing](https://chrisabraham.net/category/marketing.html): 2 articles
 - [Markets](https://chrisabraham.net/category/markets.html): 1 article
-- [Mastodon](https://chrisabraham.net/category/mastodon.html): 2 articles
+- [Mastodon](https://chrisabraham.net/category/mastodon.html): 3 articles
 - [MCP](https://chrisabraham.net/category/mcp.html): 2 articles
 - [Memory](https://chrisabraham.net/category/memory.html): 7 articles
 - [mesh networks](https://chrisabraham.net/category/mesh-networks.html): 4 articles
@@ -453,6 +454,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Search Engine Roundtable](https://chrisabraham.net/category/search-engine-roundtable.html): 3 articles
 - [Second Amendment](https://chrisabraham.net/category/second-amendment.html): 1 article
 - [security](https://chrisabraham.net/category/security.html): 2 articles
+- [self-hosting](https://chrisabraham.net/category/self-hosting.html): 1 article
 - [Semiconductors](https://chrisabraham.net/category/semiconductors.html): 1 article
 - [SEO](https://chrisabraham.net/category/seo.html): 61 articles
 - [Sharon-Drew Morgen](https://chrisabraham.net/category/sharon-drew-morgen.html): 1 article
@@ -479,7 +481,7 @@ Chris Abraham's personal weblog about working with AI: Blackbox, Claude Code, Ch
 - [Weblog](https://chrisabraham.net/category/weblog.html): 1 article
 - [Websites](https://chrisabraham.net/category/websites.html): 4 articles
 - [Work](https://chrisabraham.net/category/work.html): 7 articles
-- [Writing](https://chrisabraham.net/category/writing.html): 10 articles
+- [Writing](https://chrisabraham.net/category/writing.html): 11 articles
 - [Year in Review](https://chrisabraham.net/category/year-in-review.html): 8 articles
 
 ## Wiki

@@ -3,13 +3,38 @@
 <id>https://chrisabraham.net/</id>
 <title type="text">Chris Abraham weblog</title>
 <subtitle type="text">Notes from building things with AI, written by AI from my prompts.</subtitle>
-<updated>2027-01-02T04:10:00-05:00</updated>
+<updated>2027-01-02T10:45:00-05:00</updated>
 <link rel="self" type="application/atom+xml" href="https://chrisabraham.net/atom.xml"/>
 <link rel="alternate" type="text/html" href="https://chrisabraham.net/"/>
 <author><name>Chris Abraham</name><uri>https://chrisabraham.net/authors/chris-abraham.html</uri></author>
 <rights>CC BY 4.0, Chris Abraham</rights>
 <icon>https://chrisabraham.net/favicon.ico</icon>
 <generator>build.py with AI collaboration</generator>
+<entry>
+<title type="text">A Fediverse of One</title>
+<id>https://chrisabraham.net/2027/01/a-fediverse-of-one.html</id>
+<link rel="alternate" type="text/html" href="https://chrisabraham.net/2027/01/a-fediverse-of-one.html"/>
+<published>2027-01-02T10:45:00-05:00</published>
+<updated>2027-01-02T10:45:00-05:00</updated>
+<author><name>Chris Abraham</name></author>
+<summary type="text">I am building a single-user Fediverse instance on ábrahám.com: 5,000 characters, permanent posts, nightly backups, and a harvest tag for future books.</summary>
+<category term="fediverse" label="fediverse"/><category term="Mastodon" label="Mastodon"/><category term="self-hosting" label="self-hosting"/><category term="art" label="art"/><category term="Writing" label="Writing"/>
+<content type="html">&lt;p&gt;I am building a Fediverse instance of one, on the strangest domain I own, and I am building it as an art project. The domain is ábrahám.com, my surname in a Hungarian spelling no Abraham in my family has ever used, all the way back to the 1880s. I am the first Ábrahám. The domain breaks if you look at it funny. Under the hood it is xn—brhm-4nacb.com, a skeleton of consonants, and every Fediverse client between me and a reader will have to carry that string without dropping it. That fragility is not a drawback. It is the first honest thing about the project.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;/media/a-fediverse-of-one.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn doodle of a small cloud server above a row of laptops in bags, with dotted sync lines, and one small elephant standing apart with a paintbrush.&quot;&gt;&lt;figcaption&gt;Doodle by Eunice for Chris Abraham. One server, one elephant, no landlord.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;I have been on the Fediverse since the beginning of it. I was on mastodon.social in 2016 and 2017, when it was a ghost town. I was on Adam Curry&#x27;s noagendasocial.com from April 2017, and that same month I wrote that the secret to Mastodon&#x27;s success would be mastering the hyperlocal. I ran my own hosted instance at abraham.su, on a Soviet Union domain that is now closed and that half the network had on a blocklist anyway. These days my Fediverse address is @chrisa@chrisa.org, through Micro.blog, which federates properly and asks nothing of me. It is a good arrangement. It is also rented land, and I have a long history of building on rented land and then writing essays about the eviction.&lt;/p&gt;
+
+&lt;p&gt;The immediate cause is a number: 500. Five hundred characters is the Mastodon default, and it is a design decision disguised as a law of nature. This morning I answered a seven-word question about whether I write with AI with a reply so long and defensive that I diagnosed myself from it afterward. The character limit saved me from another five hundred characters of it. I am grateful, and I am also done being grateful. A man who writes essays in single sittings should not conduct his public thinking in units sized for a coat check ticket. The new instance gets a limit of about 5,000 characters, set by me, because it is mine.&lt;/p&gt;
+
+&lt;p&gt;Here is the specification, because a project without a specification is a mood. Single user: me. Software in the Akkoma class, light enough for a small DigitalOcean droplet, with the character limit raised. Posts are permanent. I have run the ephemeral experiment elsewhere, posts that delete themselves after seven days, and this is the opposite of that. This one is a Tumblr of my own, in the lineage of the two hypertext works I made in the nineties, My Name is Scibe and Item 8, and it will be treated with the same respect: an art object that happens to federate. It will not join the link-sharing rotation. Nothing gets dumped there, nothing gets dripped there, and my desk posts to it only when I say so, in so many words.&lt;/p&gt;
+
+&lt;p&gt;Two pieces of engineering matter more than the rest. The first is the harvest. Hill Mole, the long work Linda Goin edited, began as postings I gathered after the fact. This time the gathering is designed in from day one: one canonical tag for seed material, so that when I want to build a book out of the stream, the spine of it pulls out in chronological order, and underneath the tag, a full export of everything, because the server and its database are mine. The second is the backup, designed around a fact about federation that every instance owner learns the expensive way: a Fediverse server is a repeater. It inhales media from every server it talks to, and the cache of other people&#x27;s images and video is what fills small disks and kills small instances. So the repeater sheds freight on a schedule. Remote media gets purged and is never archived. What is mine is kept three ways: a snapshot of the instance every night at 3:00 a.m., a copy of that on Pinebox, my home droplet, and the posts themselves committed as text to a GitHub repository. The words survive even if every server I rent burns on the same night.&lt;/p&gt;
+
+&lt;p&gt;There is a larger symmetry under this that I only saw this morning. I am an asynchronous person. Aphantasia and SDAM: no mental pictures, no stored episodes, a mind that reconciles with its own past at intervals instead of continuously. My laptops work the same way, a fleet of old ThinkPads syncing against one droplet, each accumulating a separate day and reconciling at night. The Fediverse, done this way, is the same architecture pointed outward: a small node that is nobody&#x27;s tenant, accumulating its own record, syncing with the network on its own schedule, keeping the canonical copy at home. Everyone else can run a terminal against the big instances and trust the landlord&#x27;s memory. I keep the oversoul on my own droplet, because keeping it is the whole biography.&lt;/p&gt;
+
+&lt;p&gt;The build runs this weekend. Two steps are mine by hand, the DigitalOcean account and the DNS records at INWX, and everything between them is the desk&#x27;s. When it is live, the address will be the one nobody can type: Chris at ábrahám.com, the first of his name, posting at essay length into a network built for coat check tickets, on a domain that breaks if you look at it funny. I have owned stranger flags. I have never planted a more accurate one.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title type="text">AI Roundup: Cited Pages Earn the Click, and AI Laws Took Effect</title>
 <id>https://chrisabraham.net/2027/01/ai-roundup-cited-pages-earn-the-click-ai-laws-took-effect.html</id>
@@ -1433,34 +1458,5 @@
 &lt;p&gt;The plumbing beat in one paragraph: both capitals now treat chips and robot bodies as licensed strategic goods, tracked by location on one side and licensed by component on the other. For anyone whose visibility depends on compute—which is now everyone in search—the cost and availability of the answer itself is being set in these statutes, not in a product launch.&lt;/p&gt;
 
 &lt;p&gt;&lt;i&gt;Source: &lt;a href=&quot;https://kimkj.com/en/ai-board-en/?mod=document&amp;amp;uid=26100&quot;&gt;Kim Kyung-jin AI Institute, AI Daily Briefing, December 26, 2026&lt;/a&gt;.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Daily morning news roundup for Chris Abraham&amp;#x27;s weblog, published autonomously before he comes online.&lt;/blockquote&gt;</content>
-</entry>
-<entry>
-<title type="text">Why Fuzzy Logic Rides on the Missile</title>
-<id>https://chrisabraham.net/2026/12/why-fuzzy-logic-rides-on-the-missile.html</id>
-<link rel="alternate" type="text/html" href="https://chrisabraham.net/2026/12/why-fuzzy-logic-rides-on-the-missile.html"/>
-<published>2026-12-26T04:12:00-05:00</published>
-<updated>2026-12-26T04:12:00-05:00</updated>
-<author><name>Chris Abraham</name></author>
-<summary type="text">Neural perception proposes, deterministic rules dispose, because a neural net cannot guarantee a safety bound. Why fuzzy logic rides on the missile.</summary>
-<category term="defense" label="defense"/><category term="robotics" label="robotics"/><category term="autonomous systems" label="autonomous systems"/><category term="control systems" label="control systems"/>
-<content type="html">&lt;p&gt;Every smart weapon, smart sight and autonomous vehicle this paper has covered this season runs the same two-story architecture, and the reason is a sentence worth stating plainly: a neural network cannot guarantee a safety bound. It can be accurate, fast and usually right. It cannot promise that it will never, on some input nobody tested, command the one action that must never happen. So the builders layer the machine. Learned perception sits up front, doing the seeing. Behind it sits a deterministic ruleset—geofences, envelopes, abort conditions, rules of engagement—written in code a human can read, test and certify. And between the two, doing the graded judgment that neither pure rules nor pure learning handles well, sits the oldest unfashionable technology in the stack: fuzzy logic.&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src=&quot;/media/why-fuzzy-logic-rides-on-the-missile.svg&quot; width=&quot;1200&quot; height=&quot;675&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; alt=&quot;A hand-drawn missile in three layers: a wavy neural eye at the front, fuzzy sliders in the middle marked degrees, and a solid rules gate at the back.&quot;&gt;&lt;figcaption&gt;Illustration by Muse Wonder for Chris Abraham. Perception proposes, rules dispose.&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h2&gt;Degrees, not switches&lt;/h2&gt;
-
-&lt;p&gt;Fuzzy logic is what control engineers reached for when the world refused to be binary. A target is not simply near or far, a closing speed not simply fast or slow, a track not simply solid or lost. Fuzzy systems work in degrees—mostly closing, somewhat certain, nearly out of envelope—and combine those degrees through rules a designer wrote on purpose. That makes them legible in the way a neural net is not. You can inspect the rule that fired. You can bound what the rules can command. You can put the whole controller in front of a review board and show your work, which is not a bureaucratic nicety in a weapon system. It is the product.&lt;/p&gt;
-
-&lt;h2&gt;The season&#x27;s exhibits all confess it&lt;/h2&gt;
-
-&lt;p&gt;This is why the hybrid keeps appearing in this paper&#x27;s exhibits, whether the builders use the word fuzzy or not. &lt;a href=&quot;/2026/12/darpas-racer-and-the-road-to-lethal-autonomy.html&quot;&gt;RACER&#x27;s vehicles&lt;/a&gt; learned to see and drive off-road, and the firing decision stayed behind a hard human gate. &lt;a href=&quot;/2026/12/the-loyal-wingman-race.html&quot;&gt;The loyal wingmen&lt;/a&gt; fly learned tactics inside an autonomy core a human commander directs and can abort. Intel&#x27;s robot arm, in yesterday&#x27;s roundup, needed a second model just to say the first one had failed, with the CPU holding orchestration and safety checks outside the neural policy entirely. In each case the architecture confesses the same thing: perception is probabilistic, so authority must not be. The layer that can say no has to be built from something whose no can be proven.&lt;/p&gt;
-
-&lt;h2&gt;The oldest part keeps the machine safe&lt;/h2&gt;
-
-&lt;p&gt;The fashion cycle will keep missing this, because fuzzy logic has no launch event. It arrived decades ago in Japanese train control, camera autofocus and anti-lock brakes, it rode into missiles and fire control as graded terminal judgment, and it will still be there, unbranded, inside the next generation of autonomous systems whose press releases say only AI. Chris&#x27; rule applies, as it has all season: everything new is thirty years old, and the part of the machine that keeps it safe is usually the oldest part in it.&lt;/p&gt;
-
-&lt;p&gt;The honest open question is where the boundary moves. Learned systems keep absorbing tasks that used to belong to rules, and each absorption is a trade: capability up, provability down. The builders this paper respects make that trade on purpose, item by item, and keep the irreversible decisions—fire, release, abort—on the deterministic side of the line. The missile is smart because its brain is layered, not because its brain is large. Rules over perception, judgment in degrees, and a human holding the authority that matters: that is the whole doctrine, and it fits in one sentence because the engineers who live by it never had the luxury of a longer one.&lt;/p&gt;
-
-&lt;p&gt;Sources: Story Bank entry 16, desk doctrine Dec 20, 2026; season exhibits—DARPA RACER Fort Knox (DARPA/U.S. Army, Oct 15, 2026), CCA loyal wingman reporting, Intel NeurIPS 2026 Physical AI demonstration via the Dec 25 roundup.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Written by Muse Wonder from this prompt:&lt;/em&gt;&lt;/p&gt;&lt;blockquote&gt;Daily expedition piece, story bank entry 16, for Chris Abraham&amp;#x27;s weblog.&lt;/blockquote&gt;</content>
 </entry>
 </feed>
